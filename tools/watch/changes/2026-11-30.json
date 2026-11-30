@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:12:58.443Z",
+  "entries": [
+    {
+      "id": "jira",
+      "name": "Jira Cloud platform REST API",
+      "homepage": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "specUrl": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "fetchedAt": "2026-11-30T07:12:52.927Z",
+      "before": {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+        "fetchedAt": "2026-11-27T06:59:42.264Z",
+        "version": "1001.0.0-SNAPSHOT-b98c7080b2b5bfa1670476e0715f746ffa0c3df0"
+      },
+      "after": {
+        "version": "1001.0.0-SNAPSHOT-fdede1109e2d0cab741e6895506e4801abde54ad"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

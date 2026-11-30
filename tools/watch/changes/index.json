@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-11-28T06:55:01.366Z",
+  "generatedAt": "2026-11-30T07:12:58.449Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-11-30",
+      "apis": [
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "apis": [
