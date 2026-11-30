@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-23T08:32:38.955Z",
-  "week": "2026-W48",
+  "generatedAt": "2026-11-30T08:42:24.251Z",
+  "week": "2026-W49",
   "npm": {
     "apidrifter": {
-      "week": 17,
-      "month": 629
+      "week": 16,
+      "month": 645
     },
     "@apidrifter/core": {
-      "week": 23,
-      "month": 586
+      "week": 24,
+      "month": 610
     }
   },
   "github": {
     "stars": 24,
     "forks": 0,
-    "openIssues": 6,
+    "openIssues": 7,
     "watchers": 0
   },
   "traffic": null,
