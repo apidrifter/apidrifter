@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /rcra_rest_services.get_facilities",
+    "method": "GET",
+    "path": "/rcra_rest_services.get_facilities",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2026-12-01T08:44:45.205Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /rcra_rest_services.get_facility_info",
+    "method": "GET",
+    "path": "/rcra_rest_services.get_facility_info",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2026-12-01T08:45:08.065Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /rcra_rest_services.metadata",
+    "method": "GET",
+    "path": "/rcra_rest_services.metadata",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2026-12-01T08:45:09.169Z"
+  }
+]

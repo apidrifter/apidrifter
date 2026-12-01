@@ -1,0 +1,80 @@
+{
+  "generatedAt": "2026-12-01T08:45:28.872Z",
+  "month": "2026-12",
+  "totals": {
+    "apis": 3,
+    "withBody": 2,
+    "withHard": 2,
+    "body": 70,
+    "hard": 24,
+    "media": 0,
+    "errors": 1,
+    "server": 1,
+    "input": 3
+  },
+  "apis": [
+    {
+      "id": "gov-bc-ca-bcgnws",
+      "name": "BC Geographical Names Web Service - REST API (gov.bc.ca)",
+      "spec": "https://api.apis.guru/v2/specs/gov.bc.ca/bcgnws/3.x.x/openapi.json",
+      "baseUrl": "https://apps.gov.bc.ca/pub/bcgnws",
+      "specFormat": "openapi-3",
+      "operations": 14,
+      "sent": 13,
+      "ok": 13,
+      "observed": 13,
+      "counts": {
+        "body": 0,
+        "hard": 0,
+        "media": 0,
+        "errors": 0,
+        "server": 0,
+        "input": 3
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-06-21. 1 operations skipped for lack of example values.",
+      "ranAt": "2026-12-01T08:44:05.915Z"
+    },
+    {
+      "id": "contribly-com",
+      "name": "Contribly (contribly.com)",
+      "spec": "https://api.apis.guru/v2/specs/contribly.com/1.0.0/openapi.json",
+      "baseUrl": "https://api.contribly.com/1",
+      "specFormat": "openapi-3",
+      "operations": 44,
+      "sent": 14,
+      "ok": 11,
+      "observed": 14,
+      "counts": {
+        "body": 54,
+        "hard": 9,
+        "media": 0,
+        "errors": 1,
+        "server": 1,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2023-03-06. 12 operations skipped for lack of example values.",
+      "ranAt": "2026-12-01T08:44:20.130Z"
+    },
+    {
+      "id": "epa-gov-rcra",
+      "name": "U.S. EPA Enforcement and Compliance History Online (ECHO) - Resource Conservation and Recovery Act  (epa.gov)",
+      "spec": "https://api.apis.guru/v2/specs/epa.gov/rcra/2019.10.15/swagger.json",
+      "baseUrl": "https://echodata.epa.gov/echo",
+      "specFormat": "swagger-2.0",
+      "operations": 16,
+      "sent": 3,
+      "ok": 3,
+      "observed": 3,
+      "counts": {
+        "body": 16,
+        "hard": 15,
+        "media": 0,
+        "errors": 0,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-07-05. 5 operations skipped for lack of example values.",
+      "ranAt": "2026-12-01T08:44:45.205Z"
+    }
+  ]
+}

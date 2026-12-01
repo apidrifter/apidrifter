@@ -1,0 +1,123 @@
+[
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-accepted-but-invalid",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /names/changes"
+    },
+    "message": "request to \"GET /names/changes\" violated the spec but was accepted with 200",
+    "fix": {
+      "implementation": "Reject requests to GET /names/changes that violate the spec; see the request findings for this observation.",
+      "spec": "Loosen the spec for GET /names/changes to match what the implementation accepts, if that behavior is intended."
+    },
+    "observation": 6,
+    "actual": 200,
+    "request": {
+      "method": "GET",
+      "path": "/names/changes",
+      "query": {
+        "featureCategory": "*",
+        "featureClass": "*",
+        "featureType": "*",
+        "fromDate": "2017-01-01",
+        "itemsPerPage": "20",
+        "outputFormat": "json",
+        "outputSRS": "4326",
+        "outputStyle": "summary",
+        "sortBy": "name",
+        "startIndex": "1",
+        "toDate": "2017-06-30"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-type-mismatch",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /names/changes",
+      "part": "parameter",
+      "name": "query:fromDate"
+    },
+    "message": "query parameter fromDate: expected \"integer\" but got string",
+    "fix": {
+      "implementation": "Reject a string value in the query parameter fromDate.",
+      "spec": "Change the type at paths[\"/names/changes\"].get.parameters[fromDate].schema to allow what is sent."
+    },
+    "observation": 6,
+    "expected": [
+      "integer"
+    ],
+    "actual": "string",
+    "request": {
+      "method": "GET",
+      "path": "/names/changes",
+      "query": {
+        "featureCategory": "*",
+        "featureClass": "*",
+        "featureType": "*",
+        "fromDate": "2017-01-01",
+        "itemsPerPage": "20",
+        "outputFormat": "json",
+        "outputSRS": "4326",
+        "outputStyle": "summary",
+        "sortBy": "name",
+        "startIndex": "1",
+        "toDate": "2017-06-30"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-type-mismatch",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /names/changes",
+      "part": "parameter",
+      "name": "query:toDate"
+    },
+    "message": "query parameter toDate: expected \"integer\" but got string",
+    "fix": {
+      "implementation": "Reject a string value in the query parameter toDate.",
+      "spec": "Change the type at paths[\"/names/changes\"].get.parameters[toDate].schema to allow what is sent."
+    },
+    "observation": 6,
+    "expected": [
+      "integer"
+    ],
+    "actual": "string",
+    "request": {
+      "method": "GET",
+      "path": "/names/changes",
+      "query": {
+        "featureCategory": "*",
+        "featureClass": "*",
+        "featureType": "*",
+        "fromDate": "2017-01-01",
+        "itemsPerPage": "20",
+        "outputFormat": "json",
+        "outputSRS": "4326",
+        "outputStyle": "summary",
+        "sortBy": "name",
+        "startIndex": "1",
+        "toDate": "2017-06-30"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  }
+]
