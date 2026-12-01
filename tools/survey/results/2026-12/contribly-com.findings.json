@@ -1,0 +1,1655 @@
+[
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/contribution/0/height"
+    },
+    "message": "response body at /contribution/0/height: property \"height\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"height\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"height\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"contribution\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "height",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/contribution/0/width"
+    },
+    "message": "response body at /contribution/0/width: property \"width\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"width\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"width\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"contribution\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "width",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/cover/0/height"
+    },
+    "message": "response body at /cover/0/height: property \"height\" is not documented (and 4 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"height\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"height\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"cover\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "height",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/cover/0/width"
+    },
+    "message": "response body at /cover/0/width: property \"width\" is not documented (and 4 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"width\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"width\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"cover\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "width",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/profileImage/0/height"
+    },
+    "message": "response body at /profileImage/0/height: property \"height\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"height\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"height\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"profileImage\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "height",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /artifact-formats",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/profileImage/0/width"
+    },
+    "message": "response body at /profileImage/0/width: property \"width\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"width\" from GET /artifact-formats if it is not part of the contract.",
+      "spec": "Add \"width\" to paths[\"/artifact-formats\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"profileImage\"].items.properties."
+    },
+    "observation": 0,
+    "actual": "width",
+    "request": {
+      "method": "GET",
+      "path": "/artifact-formats",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/additionalFields"
+    },
+    "message": "response body at /0/additionalFields: property \"additionalFields\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"additionalFields\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"additionalFields\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "additionalFields",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/callToAction"
+    },
+    "message": "response body at /0/callToAction: value is null but the schema does not allow null (and 19 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/callToAction.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"callToAction\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/description"
+    },
+    "message": "response body at /0/description: value is null but the schema does not allow null (and 2 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/description.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"description\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/embargo"
+    },
+    "message": "response body at /0/embargo: value is null but the schema does not allow null (and 19 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/embargo.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"embargo\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/ends"
+    },
+    "message": "response body at /0/ends: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/ends.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"ends\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/form"
+    },
+    "message": "response body at /0/form: property \"form\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"form\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"form\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "form",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/geoResolution"
+    },
+    "message": "response body at /0/geoResolution: property \"geoResolution\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"geoResolution\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"geoResolution\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "geoResolution",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/hidden"
+    },
+    "message": "response body at /0/hidden: property \"hidden\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"hidden\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"hidden\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "hidden",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/moderated"
+    },
+    "message": "response body at /0/moderated: property \"moderated\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"moderated\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"moderated\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "moderated",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/moderator"
+    },
+    "message": "response body at /0/moderator: value is null but the schema does not allow null (and 19 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/moderator.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"moderator\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/owner"
+    },
+    "message": "response body at /0/owner: property \"owner\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/pollSummary"
+    },
+    "message": "response body at /0/pollSummary: property \"pollSummary\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"pollSummary\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"pollSummary\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 1,
+    "actual": "pollSummary",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/receiptMessage"
+    },
+    "message": "response body at /0/receiptMessage: value is null but the schema does not allow null (and 3 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/receiptMessage.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"receiptMessage\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/starts"
+    },
+    "message": "response body at /0/starts: value is null but the schema does not allow null (and 18 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/starts.",
+      "spec": "Allow null at paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"starts\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/11/tags/0/owner"
+    },
+    "message": "response body at /11/tags/0/owner: property \"owner\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"tags\"].items.properties."
+    },
+    "observation": 1,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/11/tags/0/tagSet/owner"
+    },
+    "message": "response body at /11/tags/0/tagSet/owner: property \"owner\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"tags\"].items.properties[\"tagSet\"].properties."
+    },
+    "observation": 1,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/11/tags/0/tagSet/urlWords"
+    },
+    "message": "response body at /11/tags/0/tagSet/urlWords: property \"urlWords\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"urlWords\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"urlWords\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"tags\"].items.properties[\"tagSet\"].properties."
+    },
+    "observation": 1,
+    "actual": "urlWords",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/artifacts/0/id"
+    },
+    "message": "response body at /8/cover/artifacts/0/id: property \"id\" is not documented (and 29 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"id\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"id\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"artifacts\"].items.properties."
+    },
+    "observation": 1,
+    "actual": "id",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/artifacts/0/mediaUsage"
+    },
+    "message": "response body at /8/cover/artifacts/0/mediaUsage: property \"mediaUsage\" is not documented (and 29 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"mediaUsage\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"mediaUsage\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"artifacts\"].items.properties."
+    },
+    "observation": 1,
+    "actual": "mediaUsage",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/authorityId"
+    },
+    "message": "response body at /8/cover/media/authorityId: property \"authorityId\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"authorityId\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"authorityId\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "authorityId",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/contentLength"
+    },
+    "message": "response body at /8/cover/media/contentLength: property \"contentLength\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"contentLength\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"contentLength\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "contentLength",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/contentType"
+    },
+    "message": "response body at /8/cover/media/contentType: property \"contentType\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"contentType\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"contentType\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "contentType",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/fileExtension"
+    },
+    "message": "response body at /8/cover/media/fileExtension: property \"fileExtension\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"fileExtension\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"fileExtension\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "fileExtension",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/md5"
+    },
+    "message": "response body at /8/cover/media/md5: property \"md5\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"md5\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"md5\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "md5",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/orientation"
+    },
+    "message": "response body at /8/cover/media/orientation: property \"orientation\" is not documented (and 2 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"orientation\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"orientation\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "orientation",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/ownedBy"
+    },
+    "message": "response body at /8/cover/media/ownedBy: property \"ownedBy\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"ownedBy\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"ownedBy\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "ownedBy",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assignments",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/8/cover/media/user"
+    },
+    "message": "response body at /8/cover/media/user: property \"user\" is not documented (and 5 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"user\" from GET /assignments if it is not part of the contract.",
+      "spec": "Add \"user\" to paths[\"/assignments\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"cover\"].properties[\"media\"].properties."
+    },
+    "observation": 1,
+    "actual": "user",
+    "request": {
+      "method": "GET",
+      "path": "/assignments",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "server",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /change-log",
+      "part": "response",
+      "name": "500"
+    },
+    "message": "status 500 is not documented for \"GET /change-log\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /change-log.",
+      "spec": "Add a \"500\" response under paths[\"/change-log\"].get.responses."
+    },
+    "observation": 2,
+    "expected": [
+      "200"
+    ],
+    "actual": 500,
+    "request": {
+      "method": "GET",
+      "path": "/change-log",
+      "query": {},
+      "status": 500,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/allLikes"
+    },
+    "message": "response body at /0/allLikes: property \"allLikes\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"allLikes\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"allLikes\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 5,
+    "actual": "allLikes",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/firstName"
+    },
+    "message": "response body at /0/firstName: property \"firstName\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"firstName\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"firstName\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 5,
+    "actual": "firstName",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/headline"
+    },
+    "message": "response body at /0/headline: value is null but the schema does not allow null (and 10 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/headline.",
+      "spec": "Allow null at paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"headline\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 5,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/journalistResponse"
+    },
+    "message": "response body at /0/journalistResponse: property \"journalistResponse\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"journalistResponse\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"journalistResponse\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 5,
+    "actual": "journalistResponse",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/lastName"
+    },
+    "message": "response body at /0/lastName: property \"lastName\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"lastName\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"lastName\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 5,
+    "actual": "lastName",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/mediaUsages/0/artifacts/0/id"
+    },
+    "message": "response body at /0/mediaUsages/0/artifacts/0/id: property \"id\" is not documented (and 62 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"id\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"id\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"mediaUsages\"].items.properties[\"artifacts\"].items.properties."
+    },
+    "observation": 5,
+    "actual": "id",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/mediaUsages/0/artifacts/0/mediaUsage"
+    },
+    "message": "response body at /0/mediaUsages/0/artifacts/0/mediaUsage: property \"mediaUsage\" is not documented (and 62 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"mediaUsage\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"mediaUsage\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"mediaUsages\"].items.properties[\"artifacts\"].items.properties."
+    },
+    "observation": 5,
+    "actual": "mediaUsage",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/mediaUsages/0/media/orientation"
+    },
+    "message": "response body at /0/mediaUsages/0/media/orientation: property \"orientation\" is not documented (and 6 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"orientation\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"orientation\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"mediaUsages\"].items.properties[\"media\"].properties."
+    },
+    "observation": 5,
+    "actual": "orientation",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/place/id"
+    },
+    "message": "response body at /0/place/id: property \"id\" is not documented (and 18 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"id\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"id\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"place\"].properties."
+    },
+    "observation": 5,
+    "actual": "id",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/tags"
+    },
+    "message": "response body at /0/tags: property \"tags\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"tags\" from GET /contributions if it is not part of the contract.",
+      "spec": "Add \"tags\" to paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 5,
+    "actual": "tags",
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /contributions",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/19/place"
+    },
+    "message": "response body at /19/place: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /19/place.",
+      "spec": "Allow null at paths[\"/contributions\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"place\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 5,
+    "expected": [
+      "object"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/contributions",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /form-responses",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /form-responses\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /form-responses.",
+      "spec": "Add a \"401\" response under paths[\"/form-responses\"].get.responses."
+    },
+    "observation": 8,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/form-responses",
+      "query": {},
+      "status": 401,
+      "mediaType": "text/plain; charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/owner"
+    },
+    "message": "response body at /0/owner: property \"owner\" is not documented (and 811 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /tags if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 11,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/tags",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/tagSet/owner"
+    },
+    "message": "response body at /0/tagSet/owner: property \"owner\" is not documented (and 792 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /tags if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"tagSet\"].properties."
+    },
+    "observation": 11,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/tags",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/tagSet/urlWords"
+    },
+    "message": "response body at /0/tagSet/urlWords: property \"urlWords\" is not documented (and 792 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"urlWords\" from GET /tags if it is not part of the contract.",
+      "spec": "Add \"urlWords\" to paths[\"/tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"tagSet\"].properties."
+    },
+    "observation": 11,
+    "actual": "urlWords",
+    "request": {
+      "method": "GET",
+      "path": "/tags",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/12/description"
+    },
+    "message": "response body at /12/description: property \"description\" is not documented (and 24 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"description\" from GET /tags if it is not part of the contract.",
+      "spec": "Add \"description\" to paths[\"/tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 11,
+    "actual": "description",
+    "request": {
+      "method": "GET",
+      "path": "/tags",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tagsets",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/owner"
+    },
+    "message": "response body at /0/owner: property \"owner\" is not documented (and 166 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"owner\" from GET /tagsets if it is not part of the contract.",
+      "spec": "Add \"owner\" to paths[\"/tagsets\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 12,
+    "actual": "owner",
+    "request": {
+      "method": "GET",
+      "path": "/tagsets",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /tagsets",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/urlWords"
+    },
+    "message": "response body at /0/urlWords: property \"urlWords\" is not documented (and 166 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"urlWords\" from GET /tagsets if it is not part of the contract.",
+      "spec": "Add \"urlWords\" to paths[\"/tagsets\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 12,
+    "actual": "urlWords",
+    "request": {
+      "method": "GET",
+      "path": "/tagsets",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /users",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/isMemberOfBetaProgram"
+    },
+    "message": "response body at /0/isMemberOfBetaProgram: property \"isMemberOfBetaProgram\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"isMemberOfBetaProgram\" from GET /users if it is not part of the contract.",
+      "spec": "Add \"isMemberOfBetaProgram\" to paths[\"/users\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 13,
+    "actual": "isMemberOfBetaProgram",
+    "request": {
+      "method": "GET",
+      "path": "/users",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /users",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/via"
+    },
+    "message": "response body at /0/via: property \"via\" is not documented (and 11 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"via\" from GET /users if it is not part of the contract.",
+      "spec": "Add \"via\" to paths[\"/users\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 13,
+    "actual": "via",
+    "request": {
+      "method": "GET",
+      "path": "/users",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /users",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/widgetLanguage"
+    },
+    "message": "response body at /0/widgetLanguage: property \"widgetLanguage\" is not documented (and 19 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"widgetLanguage\" from GET /users if it is not part of the contract.",
+      "spec": "Add \"widgetLanguage\" to paths[\"/users\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 13,
+    "actual": "widgetLanguage",
+    "request": {
+      "method": "GET",
+      "path": "/users",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /users",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/6/lastContributed"
+    },
+    "message": "response body at /6/lastContributed: property \"lastContributed\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"lastContributed\" from GET /users if it is not part of the contract.",
+      "spec": "Add \"lastContributed\" to paths[\"/users\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 13,
+    "actual": "lastContributed",
+    "request": {
+      "method": "GET",
+      "path": "/users",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  }
+]
