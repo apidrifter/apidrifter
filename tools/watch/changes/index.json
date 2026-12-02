@@ -1,7 +1,108 @@
 {
-  "generatedAt": "2026-12-01T08:09:40.636Z",
+  "generatedAt": "2026-12-02T08:04:14.953Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-02",
+      "apis": [
+        {
+          "id": "gitea",
+          "name": "Gitea API",
+          "breaking": 1048,
+          "warning": 6,
+          "info": 918,
+          "total": 1972
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 95,
+          "warning": 5,
+          "info": 154,
+          "total": 254
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 9,
+          "warning": 0,
+          "info": 72,
+          "total": 81
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 4,
+          "warning": 0,
+          "info": 76,
+          "total": 80
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 1,
+          "info": 2,
+          "total": 3
+        },
+        {
+          "id": "box",
+          "name": "Box API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 20,
+          "total": 20
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 20,
+          "total": 20
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 8,
+          "total": 8
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "supabase",
+          "name": "Supabase Management API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 10,
+          "total": 10
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "apis": [
