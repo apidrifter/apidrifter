@@ -1,11 +1,11 @@
 {
   "id": "cloudflare",
   "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
-  "fetchedAt": "2026-12-01T08:08:45.803Z",
-  "checkedAt": "2026-12-01T08:08:45.803Z",
-  "sha256": "644ec61a8f679f5383434a6036942587cc89043603fc7c981e16ccec38bbfc40",
-  "bytes": 29887643,
-  "etag": "W/\"350d029e0b5d14bce85fc8c06d9314297e9f862a5ab8d0ec2765f67bdd2f33b5\"",
+  "fetchedAt": "2026-12-02T08:03:42.243Z",
+  "checkedAt": "2026-12-02T08:03:42.243Z",
+  "sha256": "f9638c904666c68a5f94af24580757aebd3cd1d2671a62e9157dc123b627e66a",
+  "bytes": 29897748,
+  "etag": "W/\"3b11ff49709649bbc4e3ed2f9c5b4e8e909dfa06ee181fb4ba704fde59438fcf\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.3",
   "version": "4.0.0"
