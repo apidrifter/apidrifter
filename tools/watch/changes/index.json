@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-02T08:04:14.953Z",
+  "generatedAt": "2026-12-03T08:08:36.001Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-03",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1460,
+          "warning": 54,
+          "info": 1577,
+          "total": 3091
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 30,
+          "warning": 27,
+          "info": 348,
+          "total": 405
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 2,
+          "warning": 0,
+          "info": 106,
+          "total": 108
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        },
+        {
+          "id": "gitea",
+          "name": "Gitea API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "apis": [
