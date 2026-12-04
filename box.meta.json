@@ -1,11 +1,11 @@
 {
   "id": "box",
   "url": "https://raw.githubusercontent.com/box/box-openapi/main/openapi.json",
-  "fetchedAt": "2026-12-02T08:03:51.559Z",
-  "checkedAt": "2026-12-03T08:08:17.406Z",
-  "sha256": "16aa296a6f9acd61980e0f0506d49469bf59a73d1f9214acd7efc3658b79e020",
-  "bytes": 1821975,
-  "etag": "W/\"494daf6b87e5aa9ee6a4fcb7c74dced297bddfa51099dd91632effbb0cc2dedb\"",
+  "fetchedAt": "2026-12-04T14:14:14.701Z",
+  "checkedAt": "2026-12-04T14:14:14.701Z",
+  "sha256": "2051af8a69f90800dd047c062e5e5881ee9a8f87695b27be9d2a7ca627d73d26",
+  "bytes": 1822060,
+  "etag": "W/\"fec1f876d8a1fe6d8d38644253ace9d44ed8f9237f3cc730b311e28f9d752b80\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.2",
   "version": "2024.0"

@@ -1,11 +1,11 @@
 {
   "id": "tailscale",
   "url": "https://api.tailscale.com/api/v2?outputOpenapiSchema=true",
-  "fetchedAt": "2026-11-26T06:58:14.557Z",
-  "checkedAt": "2026-12-03T08:08:19.412Z",
-  "sha256": "2d63650935190de58da7c3c5ef9b05b48226462c8ceba0b33a1273c18e066eec",
-  "bytes": 251436,
-  "etag": "\"2d63650935190de58da7c3c5ef9b05b48226462c8ceba0b33a1273c18e066eec\"",
+  "fetchedAt": "2026-12-04T14:14:16.420Z",
+  "checkedAt": "2026-12-04T14:14:16.420Z",
+  "sha256": "406cf38b97f5d251409c8dea9924affb83b13db52536063274318eda2d005ce8",
+  "bytes": 251742,
+  "etag": "\"406cf38b97f5d251409c8dea9924affb83b13db52536063274318eda2d005ce8\"",
   "contentType": "application/yaml",
   "sourceFormat": "openapi-3.1.0",
   "version": "v2"

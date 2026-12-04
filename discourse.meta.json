@@ -1,12 +1,12 @@
 {
   "id": "discourse",
   "url": "https://docs.discourse.org/openapi.json",
-  "fetchedAt": "2026-12-02T08:03:54.295Z",
-  "checkedAt": "2026-12-03T08:08:19.777Z",
-  "sha256": "f1a9b54cd14a85ddee7c412b180ea84ed1582def5917a52b18e14661fc971575",
-  "bytes": 727727,
-  "etag": "W/\"6b0ea060-b1aaf\"",
-  "lastModified": "Tue, 01 Dec 2026 10:24:32 GMT",
+  "fetchedAt": "2026-12-04T14:14:16.495Z",
+  "checkedAt": "2026-12-04T14:14:16.495Z",
+  "sha256": "ea637f4c4e245bcbcba94eefe728b4d0e43a3dd9a86a85d7c8fbbfca305ec2ea",
+  "bytes": 729181,
+  "etag": "W/\"6b128e27-b205d\"",
+  "lastModified": "Fri, 04 Dec 2026 09:55:51 GMT",
   "contentType": "application/json; charset=utf-8",
   "sourceFormat": "openapi-3.1.0",
   "version": "latest"

@@ -1,11 +1,11 @@
 {
   "id": "docker-engine",
   "url": "https://raw.githubusercontent.com/moby/moby/master/api/swagger.yaml",
-  "fetchedAt": "2026-11-28T06:54:39.195Z",
-  "checkedAt": "2026-12-03T08:08:10.795Z",
-  "sha256": "11a4ef3cd5955b4ff1053c20c6b49976800fe8b972b1561059b1c196345f6252",
-  "bytes": 474532,
-  "etag": "W/\"d35320e6b1cbe47df00cd35047f18a464a902db6efff04d90eb2d9f08719cc49\"",
+  "fetchedAt": "2026-12-04T14:14:09.047Z",
+  "checkedAt": "2026-12-04T14:14:09.047Z",
+  "sha256": "13283bc49b2e2549fbd238f22d1512ef94b6218f7bcf4e2008b59aa5b5a1fefa",
+  "bytes": 474445,
+  "etag": "W/\"effab09062e33e55717092287849f74e062c240374b3364ab5b9fdffa8d275c1\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "swagger-2.0",
   "version": "1.57"
