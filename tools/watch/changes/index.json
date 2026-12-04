@@ -1,7 +1,116 @@
 {
-  "generatedAt": "2026-12-03T08:08:36.001Z",
+  "generatedAt": "2026-12-04T14:15:05.942Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-04",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1140,
+          "warning": 145,
+          "info": 1257,
+          "total": 2542
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 18,
+          "warning": 8,
+          "info": 88,
+          "total": 114
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 4,
+          "warning": 16,
+          "info": 20,
+          "total": 40
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 2,
+          "warning": 7,
+          "info": 16,
+          "total": 25
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 8,
+          "info": 4,
+          "total": 12
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 31,
+          "total": 31
+        },
+        {
+          "id": "box",
+          "name": "Box API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 46,
+          "total": 46
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 8,
+          "total": 8
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 4,
+          "total": 4
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "tailscale",
+          "name": "Tailscale API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 3,
+          "total": 3
+        },
+        {
+          "id": "twilio",
+          "name": "Twilio API (2010-04-01)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "apis": [
