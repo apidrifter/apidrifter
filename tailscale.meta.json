@@ -2,7 +2,7 @@
   "id": "tailscale",
   "url": "https://api.tailscale.com/api/v2?outputOpenapiSchema=true",
   "fetchedAt": "2026-12-04T14:14:16.420Z",
-  "checkedAt": "2026-12-04T14:14:16.420Z",
+  "checkedAt": "2026-12-05T15:04:47.702Z",
   "sha256": "406cf38b97f5d251409c8dea9924affb83b13db52536063274318eda2d005ce8",
   "bytes": 251742,
   "etag": "\"406cf38b97f5d251409c8dea9924affb83b13db52536063274318eda2d005ce8\"",

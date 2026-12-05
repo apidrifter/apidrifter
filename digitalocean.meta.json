@@ -2,7 +2,7 @@
   "id": "digitalocean",
   "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
   "fetchedAt": "2026-12-04T14:14:07.921Z",
-  "checkedAt": "2026-12-04T14:14:07.921Z",
+  "checkedAt": "2026-12-05T15:04:36.687Z",
   "sha256": "5946fd463478a5cab85216cf304de93198cdffbe70c3c7b611ba39fb0fa9a7ad",
   "bytes": 4823591,
   "etag": "\"132f877312588795e7a80c0adc281dda\"",
