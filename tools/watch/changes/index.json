@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-04T14:15:05.942Z",
+  "generatedAt": "2026-12-05T15:05:05.809Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-05",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 2216,
+          "warning": 37,
+          "info": 2221,
+          "total": 4474
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 46,
+          "warning": 1,
+          "info": 113,
+          "total": 160
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 1,
+          "warning": 0,
+          "info": 0,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 1626,
+          "info": 2,
+          "total": 1628
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 76,
+          "info": 35,
+          "total": 111
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 8,
+          "info": 59,
+          "total": 67
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 8,
+          "total": 8
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo API (Codeberg)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 8,
+          "total": 8
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "apis": [
