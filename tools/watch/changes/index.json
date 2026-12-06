@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-05T15:05:05.809Z",
+  "generatedAt": "2026-12-06T15:05:31.550Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 2075,
+          "warning": 7,
+          "info": 2109,
+          "total": 4191
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 1,
+          "warning": 1,
+          "info": 18,
+          "total": 20
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 15,
+          "total": 15
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "apis": [
