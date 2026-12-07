@@ -1,0 +1,1811 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T18:14:32.657Z",
+  "entries": [
+    {
+      "id": "jira",
+      "name": "Jira Cloud platform REST API",
+      "homepage": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "specUrl": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "fetchedAt": "2026-12-07T18:14:17.147Z",
+      "before": {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+        "fetchedAt": "2026-12-04T14:14:15.629Z",
+        "version": "1001.0.0-SNAPSHOT-46831ff5698f6e11eac9cb4841e4f2b84df2f950"
+      },
+      "after": {
+        "version": "1001.0.0-SNAPSHOT-63fefbc9da6c9245a85fdfca56684b1509b2449a"
+      },
+      "summary": {
+        "breaking": 33,
+        "warning": 5,
+        "info": 58
+      },
+      "total": 96,
+      "distinct": 95,
+      "changes": [
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /rest/api/3/workflow/rule/config",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /rest/atlassian-connect/1/migration/workflow/rule/search",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueCascadingOption\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueMultipleOption\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueProject\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueFloat\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueLabels\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueTextField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueTextArea\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueLongText\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueReadOnly\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueSingleVersionPicker\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueMultipleVersionPicker\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeStringField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueSingleOption\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeMultiStringField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeObjectField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeDateTimeField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeGroupField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeMultiGroupField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeNumberField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeUserField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueForgeMultiUserField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextSingleUserPickerDefaults\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueMultiUserPicker\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueSingleGroupPicker\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueMultipleGroupPicker\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueDate\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueDateTime\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueURL\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/workflow/rule/config",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PUT /rest/api/3/workflow/rule/config/delete",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "response-property-additional-properties-allowed",
+          "severity": "warning",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "unknown properties are now allowed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/IssueTypeDefaultValuePayload\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-removed",
+          "severity": "warning",
+          "subject": "GET /rest/api/3/workflow/rule/config",
+          "message": "query parameter \"draft\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PUT /rest/api/3/workflow/rule/config",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PUT /rest/api/3/workflow/rule/config/delete",
+          "message": "property \"draft\" was removed and unknown properties are rejected",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueCascadingOption\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueMultipleOption\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueProject\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueFloat\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueLabels\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueTextField\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueTextArea\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-removed",
+          "severity": "info",
+          "subject": "GET /rest/api/3/field/{fieldId}/context/defaultValues",
+          "message": "oneOf alternative \"ref:#/components/schemas/CustomFieldContextDefaultValueLongText\" was removed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog API (v2)",
+      "homepage": "https://docs.datadoghq.com/api/latest/",
+      "specUrl": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+      "fetchedAt": "2026-12-07T18:14:12.055Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+        "fetchedAt": "2026-12-05T15:04:40.418Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 26,
+        "warning": 4,
+        "info": 106
+      },
+      "total": 136,
+      "distinct": 94,
+      "changes": [
+        {
+          "id": "response-property-type-changed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "type changed from \"string\" to \"object\"",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-became-optional",
+          "severity": "breaking",
+          "subject": "POST /api/v2/product-analytics/journey/funnel",
+          "message": "property \"elapsed_time_to_next_step\" became optional",
+          "count": 2
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "DELETE /api/v2/dem/journeys/inferred/ignored/{journey_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "DELETE /api/v2/dem/journeys/variants/{variant_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "DELETE /api/v2/dem/journeys/{journey_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/dem/journeys/inferred/search",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/dem/journeys/search",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/dem/journeys/{journey_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/dem/journeys/{journey_id}/recommended-tests",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/rum/applications",
+          "message": "response \"404\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-type-changed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/security/siem/ioc-explorer",
+          "message": "type changed from \"string\" to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/dem/journeys",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/dem/journeys/inferred/{journey_id}/ignore",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/dem/journeys/suites/batch",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/dem/journeys/{journey_id}/variants",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/dem/journeys/{public_journey_id}/suite",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-became-optional",
+          "severity": "breaking",
+          "subject": "POST /api/v2/product-analytics/journey/funnel",
+          "message": "property \"end_to_end_elapsed_time\" became optional",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-became-optional",
+          "severity": "breaking",
+          "subject": "POST /api/v2/product-analytics/journey/funnel",
+          "message": "property \"groups\" became optional",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-became-optional",
+          "severity": "breaking",
+          "subject": "POST /api/v2/product-analytics/journey/funnel",
+          "message": "property \"initial_count\" became optional",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/rum/applications",
+          "message": "response \"409\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/rum/config/teams-ownership/mappings/operations",
+          "message": "response \"409\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-type-changed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/siem/ioc-explorer/triage",
+          "message": "type changed from \"string\" to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/dem/journeys/variants/{variant_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/dem/journeys/{journey_id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/error-tracking/issues/{issue_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IssueStateChange\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /api/v2/error-tracking/issues/{issue_id}/snooze",
+          "message": "oneOf alternative \"ref:#/components/schemas/IssueStateChange\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "PUT /api/v2/error-tracking/issues/{issue_id}/assignee",
+          "message": "oneOf alternative \"ref:#/components/schemas/IssueStateChange\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "PUT /api/v2/error-tracking/issues/{issue_id}/state",
+          "message": "oneOf alternative \"ref:#/components/schemas/IssueStateChange\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/retention/grid",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/retention/scalar",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/retention/timeseries",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/journey/funnel",
+          "message": "the description changed",
+          "count": 5
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/users/event_filtered_query",
+          "message": "the description changed",
+          "count": 5
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/retention/list",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/product-analytics/sankey",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /api/v2/cost/gcp_uc_config",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /api/v2/cost/gcp_uc_config/{cloud_account_id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"code\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"detail\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"meta\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"source\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"status\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /api/v2/security/siem/ioc-explorer/indicator",
+          "message": "property \"title\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /api/v2/cost/gcp_uc_config/{cloud_account_id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /api/v2/cost/gcp_uc_config/{cloud_account_id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/cost/gcp_uc_config",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/rum/analytics/aggregate",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /api/v2/product-analytics/users/{user_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /api/v2/error-tracking/issues/{issue_id}",
+          "message": "enum value \"\\\"lifecycle\\\"\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2026-12-07T18:14:07.690Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-05T15:04:35.862Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 13,
+        "warning": 2,
+        "info": 92
+      },
+      "total": 107,
+      "distinct": 59,
+      "changes": [
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/stream",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/stream/live_inputs",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/stream/live_inputs/{live_input_identifier}",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/stream/{identifier}",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/clip",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/copy",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/direct_upload",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/live_inputs",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/live_inputs/{live_input_identifier}/disable",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/live_inputs/{live_input_identifier}/enable",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/live_inputs/{live_input_identifier}/rotate_keys",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "POST /accounts/{account_id}/stream/{identifier}",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "PUT /accounts/{account_id}/stream/live_inputs/{live_input_identifier}",
+          "message": "the value may now be null",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-default-removed",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/analytics/sql/introspection",
+          "message": "the default value was removed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-default-removed",
+          "severity": "warning",
+          "subject": "GET /analytics/sql/introspection",
+          "message": "the default value was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/rules",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/rules/tenant",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/rules/{rule_id}",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /accounts/{account_id}/gateway/rules",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /accounts/{account_id}/gateway/rules/{rule_id}",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/gateway/rules",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/gateway/rules/{rule_id}/reset_expiration",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/gateway/rules/{rule_id}",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/gateway/rules",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/gateway/rules/{rule_id}",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /radar/search/global",
+          "message": "enum value \"\\\"CVES\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /radar/search/global",
+          "message": "enum value \"\\\"ZERO_WIRE_BRIEFINGS\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-nullable-added",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/stream/live_inputs",
+          "message": "the value may now be null",
+          "count": 2
+        },
+        {
+          "id": "request-property-nullable-added",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/stream/live_inputs/{live_input_identifier}",
+          "message": "the value may now be null",
+          "count": 2
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/gateway/profiles/{profile_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/r2/buckets/{bucket_name}/custom_domains/{domain}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/analytics/sql/introspection",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/profiles",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/profiles/{profile_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/gateway/profiles/{profile_id}/references",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/settings/transformations/workers/{script_name}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /analytics/sql/introspection",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /analytics/sql/introspection",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/capecs/{capec_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/cwes/{cwe_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/summary/{dimension}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/timeseries",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/timeseries_groups/{dimension}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/{cve_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/cves/{cve_id}/epss",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /radar/search/global",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/zero_wire/briefings",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /radar/zero_wire/briefings/{slug}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/gateway/profiles",
+          "message": "operation was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-07T18:14:09.782Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-06T15:05:19.693Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 1,
+        "warning": 19,
+        "info": 3
+      },
+      "total": 23,
+      "distinct": 13,
+      "changes": [
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v1/microfrontends/groups/{groupId}/projects",
+          "message": "property \"env\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v10/projects",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "DELETE /v1/projects/{idOrName}/avatar",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v1/microfrontends/groups/{groupId}/projects",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v9/projects/{idOrName}",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "PATCH /v1/projects/{projectId}/microfrontends",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "PATCH /v9/projects/{idOrName}",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /v1/projects/{idOrName}/avatar",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /v11/projects",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v3/events",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-added",
+          "severity": "info",
+          "subject": "PATCH /v9/projects/{idOrName}",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/storage/stores/integration/direct",
+          "message": "property \"multipleConnectedAccounts\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-added",
+          "severity": "info",
+          "subject": "POST /v11/projects",
+          "message": "enum value \"\\\"low-utilization\\\"\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asana",
+      "name": "Asana API",
+      "homepage": "https://developers.asana.com/reference/rest-api-reference",
+      "specUrl": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+      "fetchedAt": "2026-12-07T18:14:16.184Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+        "fetchedAt": "2026-12-04T14:14:14.889Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 50
+      },
+      "total": 50,
+      "distinct": 50,
+      "changes": [
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/dependencies/add",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/dependencies/remove",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/dependents/add",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/dependents/remove",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/add",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/teamspaces/remove",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/add",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/releases/{release_gid}/tickets/remove",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependencies.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependencies\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependents.name\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "enum value \"\\\"dependents\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "property \"dependencies\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /command/releases/{release_gid}",
+          "message": "property \"dependents\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean API",
+      "homepage": "https://docs.digitalocean.com/reference/api/",
+      "specUrl": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+      "fetchedAt": "2026-12-07T18:14:08.381Z",
+      "before": {
+        "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+        "fetchedAt": "2026-12-06T15:05:18.199Z",
+        "version": "2.0"
+      },
+      "after": {
+        "version": "2.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 34
+      },
+      "total": 34,
+      "distinct": 14,
+      "changes": [
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/harness-runtime/sessions/{session_id}",
+          "message": "the description changed",
+          "count": 6
+        },
+        {
+          "id": "response-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/harness-runtime/sessions/{session_id}",
+          "message": "response description changed",
+          "count": 4
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/harness-runtime/configs/{config_id}/sessions",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/harness-runtime/sessions",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/harness-runtime/sessions/{session_id}",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/harness-runtime/sessions",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/harness-runtime/sessions/{session_id}/checkpoints/{checkpoint_id}/rollback",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/harness-runtime/sessions/{session_id}/fork",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes/{sandbox_id}/ingress",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/harness-runtime/sessions/{session_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /v2/harness-runtime/sessions/{session_id}",
+          "message": "property \"keep_warm\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /v2/harness-runtime/sessions/{session_id}",
+          "message": "property \"name\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "the description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X API (v2)",
+      "homepage": "https://developer.x.com/en/docs/x-api",
+      "specUrl": "https://api.twitter.com/2/openapi.json",
+      "fetchedAt": "2026-12-07T18:14:16.955Z",
+      "before": {
+        "url": "https://api.twitter.com/2/openapi.json",
+        "fetchedAt": "2026-12-06T15:05:22.684Z",
+        "version": "2.175"
+      },
+      "after": {
+        "version": "2.175"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 7
+      },
+      "total": 7,
+      "distinct": 7,
+      "changes": [
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /2/chat/conversations/{id}/events",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-became-optional",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "property \"public_key_version\" became optional",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-became-optional",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "property \"signature\" became optional",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-became-optional",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "property \"signature_version\" became optional",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /2/chat/conversations/{id}/read",
+          "message": "property \"third_party_app_signature\" was added",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
