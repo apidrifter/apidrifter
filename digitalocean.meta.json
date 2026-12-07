@@ -1,12 +1,12 @@
 {
   "id": "digitalocean",
   "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
-  "fetchedAt": "2026-12-06T15:05:18.199Z",
-  "checkedAt": "2026-12-06T15:05:18.199Z",
-  "sha256": "06181a60c65d1ad9b515c46e65ec1a755c5970d3828d9a88930db57fad7d0711",
-  "bytes": 4840478,
-  "etag": "\"3b7c1c2be9545d171b4d2047141b0f5c\"",
-  "lastModified": "Sun, 06 Dec 2026 07:41:03 GMT",
+  "fetchedAt": "2026-12-07T18:14:08.381Z",
+  "checkedAt": "2026-12-07T18:14:08.381Z",
+  "sha256": "0c3c94c54039e88dbe03abd847b6ab3a69f58e001cec382ab41d35d3102e2762",
+  "bytes": 4853480,
+  "etag": "\"9e92afd4b5a55ed92dfbbfdf2fbc133e\"",
+  "lastModified": "Mon, 07 Dec 2026 17:25:02 GMT",
   "contentType": "application/yaml",
   "sourceFormat": "openapi-3.0.0",
   "version": "2.0"
