@@ -1,7 +1,92 @@
 {
-  "generatedAt": "2026-12-07T18:14:32.667Z",
+  "generatedAt": "2026-12-08T17:34:38.529Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-08",
+      "apis": [
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 1843,
+          "warning": 1668,
+          "info": 247,
+          "total": 3758
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 801,
+          "warning": 57,
+          "info": 877,
+          "total": 1735
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 37,
+          "warning": 0,
+          "info": 13,
+          "total": 50
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 8,
+          "warning": 8,
+          "info": 118,
+          "total": 134
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 8,
+          "info": 77,
+          "total": 85
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 25,
+          "total": 25
+        },
+        {
+          "id": "box",
+          "name": "Box API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 21,
+          "total": 21
+        },
+        {
+          "id": "docker-engine",
+          "name": "Docker Engine API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 4,
+          "total": 4
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "apis": [
