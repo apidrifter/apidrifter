@@ -1,7 +1,108 @@
 {
-  "generatedAt": "2026-12-08T17:34:38.529Z",
+  "generatedAt": "2026-12-09T19:53:25.164Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-09",
+      "apis": [
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 1886,
+          "warning": 22,
+          "info": 13469,
+          "total": 15377
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1002,
+          "warning": 71,
+          "info": 1039,
+          "total": 2112
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 57,
+          "warning": 32,
+          "info": 160,
+          "total": 249
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 37,
+          "warning": 0,
+          "info": 339,
+          "total": 376
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 12,
+          "warning": 0,
+          "info": 159,
+          "total": 171
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 9,
+          "warning": 3,
+          "info": 35,
+          "total": 47
+        },
+        {
+          "id": "docker-engine",
+          "name": "Docker Engine API",
+          "breaking": 0,
+          "warning": 12,
+          "info": 0,
+          "total": 12
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 5,
+          "info": 13,
+          "total": 18
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 7,
+          "total": 7
+        },
+        {
+          "id": "box",
+          "name": "Box API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 14,
+          "total": 14
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo API (Codeberg)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 3,
+          "total": 3
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "apis": [
