@@ -1,11 +1,11 @@
 {
   "id": "openai",
   "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
-  "fetchedAt": "2026-12-08T17:34:03.217Z",
-  "checkedAt": "2026-12-08T17:34:03.217Z",
-  "sha256": "04af7ec693d26c9c393ab852e9de99551557ecd1c0bfcca4d20fa2890d519226",
-  "bytes": 4463755,
-  "etag": "W/\"7ade42964b890b2ea53122994a6314f3c637ebacbaef8b8879a2c124bd13a310\"",
+  "fetchedAt": "2026-12-09T19:52:45.712Z",
+  "checkedAt": "2026-12-09T19:52:45.712Z",
+  "sha256": "8e809de2c6ade424829eb6cd6e042b2efb60d09dff55e6b34a56c771a6cc35b0",
+  "bytes": 4454980,
+  "etag": "W/\"df71d8bacbea93c7a6708752b14f821715de7868df4a7f2e7a594651a9f4f4a5\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.1.0",
   "version": "2.3.0"
