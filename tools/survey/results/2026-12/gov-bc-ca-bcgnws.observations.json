@@ -1,0 +1,221 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /featureCategories",
+    "method": "GET",
+    "path": "/featureCategories",
+    "query": {
+      "outputFormat": "json"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:05.915Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /featureClasses",
+    "method": "GET",
+    "path": "/featureClasses",
+    "query": {
+      "outputFormat": "json"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:07.000Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /features/{}",
+    "method": "GET",
+    "path": "/features/8879",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/xml;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:08.157Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /featureTypes",
+    "method": "GET",
+    "path": "/featureTypes",
+    "query": {
+      "outputFormat": "json"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:09.244Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /nameAuthorities",
+    "method": "GET",
+    "path": "/nameAuthorities",
+    "query": {
+      "outputFormat": "json"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:10.322Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /names/{}.{}",
+    "method": "GET",
+    "path": "/names/22474.json",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:11.573Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /names/changes",
+    "method": "GET",
+    "path": "/names/changes",
+    "query": {
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "fromDate": "2017-01-01",
+      "itemsPerPage": "20",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "name",
+      "startIndex": "1",
+      "toDate": "2017-06-30"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:12.672Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /names/decisions/recent",
+    "method": "GET",
+    "path": "/names/decisions/recent",
+    "query": {
+      "days": "30",
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "name",
+      "startIndex": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:13.761Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /names/decisions/year",
+    "method": "GET",
+    "path": "/names/decisions/year",
+    "query": {
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "name",
+      "startIndex": "1",
+      "year": "2007"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:14.849Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /names/inside",
+    "method": "GET",
+    "path": "/names/inside",
+    "query": {
+      "bbox": "-119,49,-118,50",
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "name",
+      "startIndex": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:15.944Z"
+  },
+  {
+    "index": 10,
+    "operationKey": "GET /names/notOfficial/search",
+    "method": "GET",
+    "path": "/names/notOfficial/search",
+    "query": {
+      "exactSpelling": "0",
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "name": "Victoria",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "relevance",
+      "startIndex": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:17.025Z"
+  },
+  {
+    "index": 11,
+    "operationKey": "GET /names/official/search",
+    "method": "GET",
+    "path": "/names/official/search",
+    "query": {
+      "exactSpelling": "0",
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "name": "Victoria",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "relevance",
+      "startIndex": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:18.121Z"
+  },
+  {
+    "index": 12,
+    "operationKey": "GET /names/search",
+    "method": "GET",
+    "path": "/names/search",
+    "query": {
+      "exactSpelling": "0",
+      "featureCategory": "*",
+      "featureClass": "*",
+      "featureType": "*",
+      "itemsPerPage": "20",
+      "name": "Victoria",
+      "outputFormat": "json",
+      "outputSRS": "4326",
+      "outputStyle": "summary",
+      "sortBy": "relevance",
+      "startIndex": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json;charset=UTF-8",
+    "capturedAt": "2026-12-01T08:44:19.214Z"
+  }
+]

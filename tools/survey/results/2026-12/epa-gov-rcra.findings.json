@@ -1,0 +1,472 @@
+[
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/BadSystemIDs"
+    },
+    "message": "response body at /Results/BadSystemIDs: required property \"BadSystemIDs\" is missing",
+    "fix": {
+      "implementation": "Include \"BadSystemIDs\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"BadSystemIDs\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "BadSystemIDs",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/CVRows"
+    },
+    "message": "response body at /Results/CVRows: required property \"CVRows\" is missing",
+    "fix": {
+      "implementation": "Include \"CVRows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"CVRows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "CVRows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/Error"
+    },
+    "message": "response body at /Results/Error: property \"Error\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"Error\" from GET /rcra_rest_services.get_facilities if it is not part of the contract.",
+      "spec": "Add \"Error\" to paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"].properties."
+    },
+    "observation": 0,
+    "actual": "Error",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/FEARows"
+    },
+    "message": "response body at /Results/FEARows: required property \"FEARows\" is missing",
+    "fix": {
+      "implementation": "Include \"FEARows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"FEARows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "FEARows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/INSPRows"
+    },
+    "message": "response body at /Results/INSPRows: required property \"INSPRows\" is missing",
+    "fix": {
+      "implementation": "Include \"INSPRows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"INSPRows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "INSPRows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/IndianCountryRows"
+    },
+    "message": "response body at /Results/IndianCountryRows: required property \"IndianCountryRows\" is missing",
+    "fix": {
+      "implementation": "Include \"IndianCountryRows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"IndianCountryRows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "IndianCountryRows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/InfFEARows"
+    },
+    "message": "response body at /Results/InfFEARows: required property \"InfFEARows\" is missing",
+    "fix": {
+      "implementation": "Include \"InfFEARows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"InfFEARows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "InfFEARows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/Message"
+    },
+    "message": "response body at /Results/Message: required property \"Message\" is missing",
+    "fix": {
+      "implementation": "Include \"Message\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"Message\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "Message",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/PageNo"
+    },
+    "message": "response body at /Results/PageNo: required property \"PageNo\" is missing",
+    "fix": {
+      "implementation": "Include \"PageNo\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"PageNo\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "PageNo",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/QueryID"
+    },
+    "message": "response body at /Results/QueryID: required property \"QueryID\" is missing",
+    "fix": {
+      "implementation": "Include \"QueryID\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"QueryID\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "QueryID",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/QueryRows"
+    },
+    "message": "response body at /Results/QueryRows: required property \"QueryRows\" is missing",
+    "fix": {
+      "implementation": "Include \"QueryRows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"QueryRows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "QueryRows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/SVRows"
+    },
+    "message": "response body at /Results/SVRows: required property \"SVRows\" is missing",
+    "fix": {
+      "implementation": "Include \"SVRows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"SVRows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "SVRows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/TotalPenalties"
+    },
+    "message": "response body at /Results/TotalPenalties: required property \"TotalPenalties\" is missing",
+    "fix": {
+      "implementation": "Include \"TotalPenalties\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"TotalPenalties\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "TotalPenalties",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facilities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/V3Rows"
+    },
+    "message": "response body at /Results/V3Rows: required property \"V3Rows\" is missing",
+    "fix": {
+      "implementation": "Include \"V3Rows\" in the 200 response of GET /rcra_rest_services.get_facilities.",
+      "spec": "Remove \"V3Rows\" from required at paths[\"/rcra_rest_services.get_facilities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"]."
+    },
+    "observation": 0,
+    "expected": "V3Rows",
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facilities",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.get_facility_info",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/BadSystemIDs"
+    },
+    "message": "response body at /Results/BadSystemIDs: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /Results/BadSystemIDs.",
+      "spec": "Allow null at paths[\"/rcra_rest_services.get_facility_info\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"].properties[\"BadSystemIDs\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.get_facility_info",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /rcra_rest_services.metadata",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/Results/ResultColumns/0/Description"
+    },
+    "message": "response body at /Results/ResultColumns/0/Description: value is null but the schema does not allow null (and 112 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /Results/ResultColumns/0/Description.",
+      "spec": "Allow null at paths[\"/rcra_rest_services.metadata\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"Results\"].properties[\"ResultColumns\"].items.properties[\"Description\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/rcra_rest_services.metadata",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  }
+]
