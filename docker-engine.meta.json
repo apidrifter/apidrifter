@@ -2,7 +2,7 @@
   "id": "docker-engine",
   "url": "https://raw.githubusercontent.com/moby/moby/master/api/swagger.yaml",
   "fetchedAt": "2026-12-09T19:52:51.245Z",
-  "checkedAt": "2026-12-09T19:52:51.245Z",
+  "checkedAt": "2026-12-10T21:51:36.038Z",
   "sha256": "14263c8a9287f14a961ae361d51711a769f5f7066452fad00d58f04af2ccee4b",
   "bytes": 474920,
   "etag": "W/\"edae5beb702ad5fed12d669b0f832076096baf86dc526adc8389dd10ea93453b\"",

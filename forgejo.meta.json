@@ -1,11 +1,11 @@
 {
   "id": "forgejo",
   "url": "https://codeberg.org/swagger.v1.json",
-  "fetchedAt": "2026-12-09T19:53:04.504Z",
-  "checkedAt": "2026-12-09T19:53:04.504Z",
-  "sha256": "2e046876db92a6bd00fe271cec8bb44e471cb7f9cf909175b4825b1c501f2bb1",
+  "fetchedAt": "2026-12-10T21:51:46.047Z",
+  "checkedAt": "2026-12-10T21:51:46.047Z",
+  "sha256": "f9f5e680e6d9113ecce036a4d80c2128c7bbc1a7422ce5a7df13684b7a2852ec",
   "bytes": 878958,
   "contentType": "application/json",
   "sourceFormat": "swagger-2.0",
-  "version": "17.0.0-128-0e5e0de+gitea-1.22.0"
+  "version": "17.0.0-166-9de2751+gitea-1.22.0"
 }
