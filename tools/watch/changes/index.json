@@ -1,7 +1,100 @@
 {
-  "generatedAt": "2026-12-09T19:53:25.164Z",
+  "generatedAt": "2026-12-10T21:52:06.616Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-10",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 837,
+          "warning": 68,
+          "info": 1008,
+          "total": 1913
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 33,
+          "warning": 53,
+          "info": 278,
+          "total": 364
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 18,
+          "warning": 22,
+          "info": 99,
+          "total": 139
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 4,
+          "warning": 0,
+          "info": 51,
+          "total": 55
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 1,
+          "warning": 0,
+          "info": 2,
+          "total": 3
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 3,
+          "info": 5,
+          "total": 8
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 19,
+          "total": 19
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo API (Codeberg)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "hetzner-cloud",
+          "name": "Hetzner Cloud API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "apis": [

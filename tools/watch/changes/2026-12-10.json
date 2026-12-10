@@ -1,0 +1,1948 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T21:52:06.600Z",
+  "entries": [
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-10T21:51:36.162Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-09T19:52:52.020Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 837,
+        "warning": 68,
+        "info": 1008
+      },
+      "total": 1913,
+      "distinct": 1051,
+      "changes": [
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"projectId\" was removed",
+          "count": 22
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"projectName\" was removed",
+          "count": 22
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"enabled\" was removed",
+          "count": 11
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"scope\" was removed",
+          "count": 10
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"next\" was removed",
+          "count": 10
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"previous\" was removed",
+          "count": 10
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"name\" was removed",
+          "count": 9
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"action\" was removed",
+          "count": 9
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"expiresAt\" was removed",
+          "count": 7
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"source\" was removed",
+          "count": 7
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"userAgent\" was removed",
+          "count": 7
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"reason\" was removed",
+          "count": 7
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"severity\" was removed",
+          "count": 7
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"sessionId\" was removed",
+          "count": 6
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"teamId\" was removed",
+          "count": 6
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"teamSlug\" was removed",
+          "count": 6
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"occurredAt\" was removed",
+          "count": 6
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"appName\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"budget\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "type is no longer restricted",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"origin\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"geolocation\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"actorType\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"eventId\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"sessionKind\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"surface\" was removed",
+          "count": 5
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"changedFields\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"userId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"environment\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"slug\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"organizationId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"ssoType\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"teamName\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"actorName\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"targetId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"subscriptionId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"groupId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"alertType\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"repositoryName\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"deploymentId\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"ownerId\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"projectIds\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"title\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"team\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"endpoint\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"teamPermissions\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"teamRoles\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"directoryType\" was removed",
+          "count": 3
+        },
+        {
+          "id": "response-property-nullable-added",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "the value may now be null",
+          "count": 3
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v3/events",
+          "message": "property \"username\" was removed",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog API (v2)",
+      "homepage": "https://docs.datadoghq.com/api/latest/",
+      "specUrl": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+      "fetchedAt": "2026-12-10T21:51:38.278Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+        "fetchedAt": "2026-12-09T19:52:54.826Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 33,
+        "warning": 53,
+        "info": 278
+      },
+      "total": 364,
+      "distinct": 321,
+      "changes": [
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "DELETE /api/v2/security_monitoring/configuration/critical_assets/{critical_asset_id}",
+          "message": "scope \"security_monitoring_rules_write\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/security_monitoring/configuration/critical_assets",
+          "message": "scope \"security_monitoring_rules_read\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/security_monitoring/configuration/critical_assets/rules/{rule_id}",
+          "message": "scope \"security_monitoring_rules_read\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/security_monitoring/configuration/critical_assets/{critical_asset_id}",
+          "message": "scope \"security_monitoring_rules_read\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/security_monitoring/configuration/critical_assets/{critical_asset_id}",
+          "message": "scope \"security_monitoring_rules_write\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"bandit_id\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"created_at\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"environment_ids\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"experiment_id\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"exposure_schedule\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"guardrail_metrics\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"id\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"key\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"name\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"order_position\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"targeting_rules\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"type\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"updated_at\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "property \"variant_weights\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/disable",
+          "message": "response \"202\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/enable",
+          "message": "response \"202\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/findings/automation/due_date_rules",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/findings/automation/inbox_rules",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/findings/automation/mute_rules",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/findings/automation/severity_modifier_rules",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security/findings/automation/ticket_creation_rules",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "POST /api/v2/security_monitoring/configuration/critical_assets",
+          "message": "scope \"security_monitoring_rules_write\" is now required for \"AuthZ\"",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/feature-flags/{feature_flag_id}/environments/{environment_id}/allocations",
+          "message": "response \"202\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/security/findings/automation/due_date_rules/{rule_id}",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/security/findings/automation/inbox_rules/{rule_id}",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/security/findings/automation/mute_rules/{rule_id}",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/security/findings/automation/severity_modifier_rules/{rule_id}",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "request-property-unique-items-added",
+          "severity": "breaking",
+          "subject": "PUT /api/v2/security/findings/automation/ticket_creation_rules/{rule_id}",
+          "message": "array items must now be unique",
+          "count": 1
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 2
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications/{id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 2
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/rum/applications/{id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 2
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "POST /api/v2/rum/applications",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 2
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "DELETE /api/v2/rum/applications/{app_id}/retention_filters/exclusion/{ef_id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "DELETE /api/v2/rum/applications/{app_id}/retention_filters/{rf_id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "DELETE /api/v2/rum/applications/{id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/feature-flags/history",
+          "message": "enum value \"\\\"TF\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-deprecated",
+          "severity": "warning",
+          "subject": "GET /api/v2/feature-flags/{feature_flag_id}",
+          "message": "marked deprecated",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/metrics",
+          "message": "oneOf alternative \"ref:#/components/schemas/GeneratedMetric\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/remote_config/products/rum/configs/{config_id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/replay/heatmap/snapshots",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "response-property-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/replay/heatmap/snapshots",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications/{app_id}/retention_filters",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications/{app_id}/retention_filters/exclusion",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications/{app_id}/retention_filters/exclusion/{ef_id}",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-format-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/rum/applications/{app_id}/retention_filters/permanent",
+          "message": "format changed from \"none\" to \"uuid\"",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2026-12-10T21:51:33.833Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-09T19:52:48.082Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 18,
+        "warning": 22,
+        "info": 99
+      },
+      "total": 139,
+      "distinct": 114,
+      "changes": [
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /zones/{zone_id}/bot_management",
+          "message": "property \"ai_bots_migration_opt_out\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PUT /zones/{zone_id}/bot_management",
+          "message": "property \"ai_bots_migration_opt_out\" was removed",
+          "count": 4
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/access/gateway_ca/{certificate_id}",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "DELETE /zones/{zone_id}/content-upload-scan/payloads/{expression_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "DELETE /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-type-changed",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "type changed from \"array\" to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "property \"result_info\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "GET /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "PATCH /zones/{zone_id}/content-upload-scan/payloads/{expression_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "POST /zones/{zone_id}/leaked-credential-checks/detections",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "PUT /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-all-of-branch-added",
+          "severity": "breaking",
+          "subject": "PUT /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_identifier\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PUT /zones/{zone_id}/bot_management",
+          "message": "property \"ai_bots_migration_opt_out\" was removed",
+          "count": 4
+        },
+        {
+          "id": "response-property-all-of-branch-removed",
+          "severity": "warning",
+          "subject": "DELETE /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_messages\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-removed",
+          "severity": "warning",
+          "subject": "GET /zones/{zone_id}/content-upload-scan/settings",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_messages\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-removed",
+          "severity": "warning",
+          "subject": "POST /zones/{zone_id}/content-upload-scan/disable",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_messages\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-removed",
+          "severity": "warning",
+          "subject": "POST /zones/{zone_id}/content-upload-scan/enable",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_messages\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-removed",
+          "severity": "warning",
+          "subject": "PUT /zones/{zone_id}/content-upload-scan/settings",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_messages\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-items-removed",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "array items are no longer constrained",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"alias\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"default_config\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"provider_slug\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"rate_limit\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"rate_limit_period\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"secret\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "property \"secret_id\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-added",
+          "severity": "info",
+          "subject": "DELETE /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_messages\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "response description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/ai-gateway/gateways",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/ai-gateway/gateways/{id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-added",
+          "severity": "info",
+          "subject": "GET /zones/{zone_id}/content-upload-scan/settings",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_messages\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-added",
+          "severity": "info",
+          "subject": "POST /zones/{zone_id}/content-upload-scan/disable",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_messages\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-added",
+          "severity": "info",
+          "subject": "POST /zones/{zone_id}/content-upload-scan/enable",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_messages\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-all-of-branch-added",
+          "severity": "info",
+          "subject": "PUT /zones/{zone_id}/content-upload-scan/settings",
+          "message": "allOf alternative \"ref:#/components/schemas/wad-public_messages\" was added",
+          "count": 2
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/access/gateway_ca",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/access/organizations/trust_settings",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "property \"aws_role\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "property \"secret_name\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{id}",
+          "message": "property \"secret_name_prefix\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-removed",
+          "severity": "info",
+          "subject": "DELETE /zones/{zone_id}/content-upload-scan/payloads/{expression_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_identifier\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-all-of-branch-removed",
+          "severity": "info",
+          "subject": "DELETE /zones/{zone_id}/leaked-credential-checks/detections/{detection_id}",
+          "message": "allOf alternative \"ref:#/components/schemas/waf-product-api-bundle_identifier\" was removed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-summary-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "summary changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "property \"id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/gateway_ca",
+          "message": "property \"public_key\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/access/organizations/trust_settings",
+          "message": "description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean API",
+      "homepage": "https://docs.digitalocean.com/reference/api/",
+      "specUrl": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+      "fetchedAt": "2026-12-10T21:51:34.551Z",
+      "before": {
+        "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+        "fetchedAt": "2026-12-09T19:52:49.381Z",
+        "version": "2.0"
+      },
+      "after": {
+        "version": "2.0"
+      },
+      "summary": {
+        "breaking": 4,
+        "warning": 0,
+        "info": 51
+      },
+      "total": 55,
+      "distinct": 55,
+      "changes": [
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "DELETE /v2/sandboxes/snapshots/{snapshot_id}",
+          "message": "response \"200\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "DELETE /v2/sandboxes/templates/{template_id}",
+          "message": "response \"200\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "DELETE /v2/sandboxes/workspaces/{workspace_id}",
+          "message": "response \"200\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-removed",
+          "severity": "breaking",
+          "subject": "DELETE /v2/sandboxes/{sandbox_id}",
+          "message": "response \"200\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "DELETE /v2/monitoring/sinks/destinations/{destination_uuid}",
+          "message": "response \"403\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/snapshots/{snapshot_id}",
+          "message": "response \"204\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/templates/{template_id}",
+          "message": "response \"204\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/workspaces/{workspace_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/workspaces/{workspace_id}",
+          "message": "response \"204\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/{sandbox_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "DELETE /v2/sandboxes/{sandbox_id}",
+          "message": "response \"204\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/apps/{app_id}/deployments",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/microvms",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/microvms/{microvm_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/reports/droplet_pending_reclaim",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes",
+          "message": "property \"restored_from_snapshot_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes",
+          "message": "property \"workspace_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes/{sandbox_id}",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes/{sandbox_id}",
+          "message": "property \"restored_from_snapshot_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/sandboxes/{sandbox_id}",
+          "message": "property \"workspace_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/microvms/{microvm_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/microvms/{microvm_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /v2/microvms/{microvm_id}",
+          "message": "property \"auto_pause\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /v2/microvms/{microvm_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/microvms",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/microvms",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/microvms",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/microvms/{microvm_id}/pause",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/microvms/{microvm_id}/resume",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "POST /v2/monitoring/sinks/destinations/{destination_uuid}",
+          "message": "response \"403\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "property \"mounts\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "property \"restored_from_snapshot_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes",
+          "message": "property \"workspace_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "query parameter \"wait\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "response description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"exit_code\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"stderr\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"stderr_truncated\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"stdout\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"stdout_truncated\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/commands",
+          "message": "property \"timed_out\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/pause",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/pause",
+          "message": "property \"restored_from_snapshot_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/pause",
+          "message": "property \"workspace_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/sandboxes/{sandbox_id}/resume",
+          "message": "property \"ingress_ports\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "jira",
+      "name": "Jira Cloud platform REST API",
+      "homepage": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "specUrl": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "fetchedAt": "2026-12-10T21:51:43.341Z",
+      "before": {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+        "fetchedAt": "2026-12-09T19:53:01.272Z",
+        "version": "1001.0.0-SNAPSHOT-e82c897d1065a0bb38977931bb0b8397a55cf28f"
+      },
+      "after": {
+        "version": "1001.0.0-SNAPSHOT-851d4e59a0fc30bcc1981527cc7e310d79ba5c65"
+      },
+      "summary": {
+        "breaking": 1,
+        "warning": 0,
+        "info": 2
+      },
+      "total": 3,
+      "distinct": 3,
+      "changes": [
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "POST /rest/api/3/project",
+          "message": "enum value \"\\\"com.atlassian.servicedesk:simplified-it-service-management-operations\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /rest/api/3/agents/sessions/search",
+          "message": "operation was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "homepage": "https://platform.openai.com/docs/api-reference",
+      "specUrl": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+      "fetchedAt": "2026-12-10T21:51:32.251Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+        "fetchedAt": "2026-12-09T19:52:45.712Z",
+        "version": "2.3.0"
+      },
+      "after": {
+        "version": "2.3.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 3,
+        "info": 5
+      },
+      "total": 8,
+      "distinct": 8,
+      "changes": [
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "property \"content\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "property \"role\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "property \"type\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-additional-properties-allowed",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "unknown properties are now allowed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-added",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionMessageParam\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-added",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionFunctionParamFunctionCall\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-added",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionFunctionParamFunctionCallOutput\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asana",
+      "name": "Asana API",
+      "homepage": "https://developers.asana.com/reference/rest-api-reference",
+      "specUrl": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+      "fetchedAt": "2026-12-10T21:51:42.345Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+        "fetchedAt": "2026-12-09T19:52:59.954Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 19
+      },
+      "total": 19,
+      "distinct": 19,
+      "changes": [
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "DELETE /command/memberships/{membership_gid}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /command/memberships",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /command/memberships/{membership_gid}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/releases/{release_gid}/tickets",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/teamspaces/{teamspace_gid}/tickets",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /command/tickets/{ticket_gid}",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /command/tickets/{ticket_gid}",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /command/memberships",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/tickets",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/tickets",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/tickets",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/tickets/{ticket_gid}/labels/add",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/tickets/{ticket_gid}/labels/add",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /command/tickets/{ticket_gid}/labels/remove",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /command/tickets/{ticket_gid}/labels/remove",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "PUT /command/memberships/{membership_gid}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /command/tickets/{ticket_gid}",
+          "message": "enum value \"\\\"due_on\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /command/tickets/{ticket_gid}",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /command/tickets/{ticket_gid}",
+          "message": "property \"due_on\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse API",
+      "homepage": "https://docs.discourse.org/",
+      "specUrl": "https://docs.discourse.org/openapi.json",
+      "fetchedAt": "2026-12-10T21:51:44.679Z",
+      "before": {
+        "url": "https://docs.discourse.org/openapi.json",
+        "fetchedAt": "2026-12-05T15:04:47.836Z",
+        "version": "latest"
+      },
+      "after": {
+        "version": "latest"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 6
+      },
+      "total": 6,
+      "distinct": 6,
+      "changes": [
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/by-external/{external_id}.json",
+          "message": "required property \"category_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/by-external/{external_id}.json",
+          "message": "required property \"like_count\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/by-external/{provider}/{external_id}.json",
+          "message": "required property \"category_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/by-external/{provider}/{external_id}.json",
+          "message": "required property \"like_count\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/{username}.json",
+          "message": "required property \"category_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /u/{username}.json",
+          "message": "required property \"like_count\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "forgejo",
+      "name": "Forgejo API (Codeberg)",
+      "homepage": "https://forgejo.org/docs/latest/user/api-usage/",
+      "specUrl": "https://codeberg.org/swagger.v1.json",
+      "fetchedAt": "2026-12-10T21:51:46.047Z",
+      "before": {
+        "url": "https://codeberg.org/swagger.v1.json",
+        "fetchedAt": "2026-12-09T19:53:04.504Z",
+        "version": "17.0.0-128-0e5e0de+gitea-1.22.0"
+      },
+      "after": {
+        "version": "17.0.0-166-9de2751+gitea-1.22.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub REST API",
+      "homepage": "https://docs.github.com/rest",
+      "specUrl": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
+      "fetchedAt": "2026-12-10T21:51:31.930Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
+        "fetchedAt": "2026-12-09T19:52:44.555Z",
+        "version": "1.1.4"
+      },
+      "after": {
+        "version": "1.1.4"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "POST /repos/{owner}/{repo}/pages/builds",
+          "message": "response \"422\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "hetzner-cloud",
+      "name": "Hetzner Cloud API",
+      "homepage": "https://docs.hetzner.cloud/",
+      "specUrl": "https://docs.hetzner.cloud/cloud.spec.json",
+      "fetchedAt": "2026-12-10T21:51:37.464Z",
+      "before": {
+        "url": "https://docs.hetzner.cloud/cloud.spec.json",
+        "fetchedAt": "2026-12-01T08:08:50.710Z",
+        "version": "1.0.0"
+      },
+      "after": {
+        "version": "1.0.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 2
+      },
+      "total": 2,
+      "distinct": 2,
+      "changes": [
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /floating_ips",
+          "message": "query parameter \"ip\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /load_balancer_types",
+          "message": "query parameter \"sort\" was added",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
