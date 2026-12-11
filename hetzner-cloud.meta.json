@@ -1,12 +1,12 @@
 {
   "id": "hetzner-cloud",
   "url": "https://docs.hetzner.cloud/cloud.spec.json",
-  "fetchedAt": "2026-12-10T21:51:37.464Z",
-  "checkedAt": "2026-12-10T21:51:37.464Z",
-  "sha256": "e660cf38723e09417b57d5204cd4394f36b4ad779427fe5d5e63e03bb89dc59a",
-  "bytes": 3538492,
-  "etag": "W/\"35fe3c-1a260253943\"",
-  "lastModified": "Thu, 10 Dec 2026 13:29:41 GMT",
+  "fetchedAt": "2026-12-11T22:46:39.632Z",
+  "checkedAt": "2026-12-11T22:46:39.632Z",
+  "sha256": "e602a317eecdadc5c10429d07959e23788f983e0d4b3c660e6d337ec011a4330",
+  "bytes": 3539890,
+  "etag": "W/\"3603b2-1a264b1229e\"",
+  "lastModified": "Fri, 11 Dec 2026 10:41:00 GMT",
   "contentType": "application/json; charset=UTF-8",
   "sourceFormat": "openapi-3.1.2",
   "version": "1.0.0"
