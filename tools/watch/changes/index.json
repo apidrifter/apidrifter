@@ -1,7 +1,108 @@
 {
-  "generatedAt": "2026-12-10T21:52:06.616Z",
+  "generatedAt": "2026-12-11T22:47:10.588Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-11",
+      "apis": [
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 13761,
+          "warning": 13818,
+          "info": 1588,
+          "total": 29167
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 884,
+          "warning": 32,
+          "info": 906,
+          "total": 1822
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 574,
+          "warning": 184,
+          "info": 394,
+          "total": 1152
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 35,
+          "warning": 58,
+          "info": 469,
+          "total": 562
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 870,
+          "info": 159,
+          "total": 1029
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 12,
+          "info": 285,
+          "total": 297
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 3,
+          "info": 85,
+          "total": 88
+        },
+        {
+          "id": "plaid",
+          "name": "Plaid API",
+          "breaking": 0,
+          "warning": 1,
+          "info": 362,
+          "total": 363
+        },
+        {
+          "id": "discord",
+          "name": "Discord API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 3,
+          "total": 3
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 8,
+          "total": 8
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "apis": [
