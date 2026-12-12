@@ -1,7 +1,36 @@
 {
-  "generatedAt": "2026-12-11T22:47:10.588Z",
+  "generatedAt": "2026-12-12T21:28:13.384Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-12",
+      "apis": [
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 87,
+          "warning": 75,
+          "info": 15,
+          "total": 177
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 2,
+          "warning": 8,
+          "info": 4,
+          "total": 14
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 30,
+          "info": 0,
+          "total": 30
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "apis": [

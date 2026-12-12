@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T21:28:13.367Z",
+  "entries": [
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "homepage": "https://platform.openai.com/docs/api-reference",
+      "specUrl": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+      "fetchedAt": "2026-12-12T21:27:45.854Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+        "fetchedAt": "2026-12-11T22:46:32.819Z",
+        "version": "2.3.0"
+      },
+      "after": {
+        "version": "2.3.0"
+      },
+      "summary": {
+        "breaking": 87,
+        "warning": 75,
+        "info": 15
+      },
+      "total": 177,
+      "distinct": 45,
+      "changes": [
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /responses/{response_id}",
+          "message": "the constant value changed",
+          "count": 16
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /responses/{response_id}?beta=true",
+          "message": "the constant value changed",
+          "count": 16
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses",
+          "message": "the constant value changed",
+          "count": 16
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses?beta=true",
+          "message": "the constant value changed",
+          "count": 16
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/compact",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/compact?beta=true",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/{response_id}/cancel",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/{response_id}/cancel?beta=true",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses?beta=true",
+          "message": "the constant value changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /conversations/{conversation_id}/items",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /conversations/{conversation_id}/items/{item_id}",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /responses/{response_id}/input_items",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "GET /responses/{response_id}/input_items?beta=true",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /conversations",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /conversations/{conversation_id}/items",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /conversations/{conversation_id}/items",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/compact",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/compact?beta=true",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/input_tokens",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-const-changed",
+          "severity": "breaking",
+          "subject": "POST /responses/input_tokens?beta=true",
+          "message": "the constant value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}",
+          "message": "the value is no longer restricted to an enum",
+          "count": 16
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 16
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses",
+          "message": "the value is no longer restricted to an enum",
+          "count": 16
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 16
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses/{response_id}/cancel",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses/{response_id}/cancel?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /conversations/{conversation_id}/items",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /conversations/{conversation_id}/items/{item_id}",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}/input_items",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}/input_items?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /conversations/{conversation_id}/items",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses/compact",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-removed",
+          "severity": "warning",
+          "subject": "POST /responses/compact?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses/compact",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses/compact?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /organization/projects/{project_id}/text_watermarking",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /conversations",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /conversations/{conversation_id}/items",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /organization/projects/{project_id}/text_watermarking",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /organization/text_watermarking",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses/input_tokens",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-removed",
+          "severity": "info",
+          "subject": "POST /responses/input_tokens?beta=true",
+          "message": "the value is no longer restricted to an enum",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-12T21:27:52.485Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-11T22:46:37.754Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 2,
+        "warning": 8,
+        "info": 4
+      },
+      "total": 14,
+      "distinct": 13,
+      "changes": [
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "PATCH /v9/projects/{idOrName}",
+          "message": "type is now restricted to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "request-property-one-of-branch-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v9/projects/{idOrName}",
+          "message": "oneOf alternative \"index:0\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /ai-gateway/virtual-model-configs",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /ai-gateway/virtual-model-configs/list",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /ai-gateway/virtual-model-configs/{vmcSlug}",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v1/ai-gateway/routers",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "PATCH /ai-gateway/virtual-model-configs",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "PATCH /ai-gateway/virtual-model-configs/{vmcSlug}",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /ai-gateway/virtual-model-configs",
+          "message": "enum value \"\\\"max\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /v1/microfrontends/groups",
+          "message": "required property \"groups\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /v1/microfrontends/groups",
+          "message": "required property \"maxMicrofrontendsGroupsPerTeam\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "GET /v1/microfrontends/groups",
+          "message": "required property \"maxMicrofrontendsPerGroup\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/storage/stores/integration/direct",
+          "message": "property \"resourceTokenMetadata\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2026-12-12T21:27:49.111Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-11T22:46:35.117Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 30,
+        "info": 0
+      },
+      "total": 30,
+      "distinct": 9,
+      "changes": [
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/shared/query/{id}",
+          "message": "enum value \"\\\"connect\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/shared/query/{id}",
+          "message": "enum value \"\\\"custom\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/shared/query/{id}",
+          "message": "enum value \"\\\"hibernate\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/workers/observability/telemetry/query",
+          "message": "enum value \"\\\"connect\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/workers/observability/telemetry/query",
+          "message": "enum value \"\\\"custom\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /accounts/{account_id}/workers/observability/telemetry/query",
+          "message": "enum value \"\\\"hibernate\\\"\" was added",
+          "count": 4
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events",
+          "message": "enum value \"\\\"connect\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events",
+          "message": "enum value \"\\\"custom\\\"\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events",
+          "message": "enum value \"\\\"hibernate\\\"\" was added",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}
