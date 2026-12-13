@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-12T21:28:13.384Z",
+  "generatedAt": "2026-12-13T20:47:21.606Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-13",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 177,
+          "warning": 5,
+          "info": 194,
+          "total": 376
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "apis": [
