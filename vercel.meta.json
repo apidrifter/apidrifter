@@ -1,12 +1,12 @@
 {
   "id": "vercel",
   "url": "https://openapi.vercel.sh/",
-  "fetchedAt": "2026-12-12T21:27:52.485Z",
-  "checkedAt": "2026-12-12T21:27:52.485Z",
-  "sha256": "543c5a57d7c32ce06813c81ce6159b61bc8b90ee8060019d3c992c116fcdb491",
-  "bytes": 13114623,
-  "etag": "W/\"86db06bfe9fb34b468d45da9123d3fed\"",
-  "lastModified": "Sat, 12 Dec 2026 21:24:16 GMT",
+  "fetchedAt": "2026-12-13T20:47:07.901Z",
+  "checkedAt": "2026-12-13T20:47:07.901Z",
+  "sha256": "84a569565699bbf131abd8c4a67b87485c73878dc940caac40903c455f6228b1",
+  "bytes": 13115409,
+  "etag": "W/\"eeba005e9101dfc1adfcb5f432b157ee\"",
+  "lastModified": "Sun, 13 Dec 2026 18:49:04 GMT",
   "contentType": "application/json; charset=utf-8",
   "sourceFormat": "openapi-3.0.3",
   "version": "0.0.1"

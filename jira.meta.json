@@ -2,7 +2,7 @@
   "id": "jira",
   "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
   "fetchedAt": "2026-12-11T22:46:46.744Z",
-  "checkedAt": "2026-12-12T21:27:58.981Z",
+  "checkedAt": "2026-12-13T20:47:13.303Z",
   "sha256": "1b096ebdfd17fffde4a81546906c45d7809ce621ad8b74ea874dc38b615eccf7",
   "bytes": 2541692,
   "contentType": "application/json; charset=utf-8",
