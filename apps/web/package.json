@@ -12,10 +12,10 @@
     "verify": "node scripts/verify-seo.mjs dist"
   },
   "dependencies": {
-    "@astrojs/mdx": "8.1.2",
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.4",
-    "astro": "7.4.5"
+    "@astrojs/mdx": "8.2.0",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "astro": "7.5.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
