@@ -1,11 +1,11 @@
 {
   "id": "supabase",
   "url": "https://api.supabase.com/api/v1-json",
-  "fetchedAt": "2026-12-02T08:03:52.971Z",
-  "checkedAt": "2026-12-13T20:47:13.402Z",
-  "sha256": "a0451cbebfbc404d492707b1dd5ec4bf46f86cffba9820d94d47148dff279063",
-  "bytes": 369870,
-  "etag": "W/\"5a4ce-WvsMuy9JjfqRfrQpDe3zNNeqydY\"",
+  "fetchedAt": "2026-12-15T00:16:20.980Z",
+  "checkedAt": "2026-12-15T00:16:20.980Z",
+  "sha256": "d732afe4d1a4a0fb4321b5cfcb6a5b08271749e5da32d4e0186a0e2c6866f953",
+  "bytes": 373819,
+  "etag": "W/\"5b43b-BTK9fVFKRimljlPwYGQaW9ZNAiA\"",
   "contentType": "application/json; charset=utf-8",
   "sourceFormat": "openapi-3.0.0",
   "version": "1.0.0"
