@@ -1,7 +1,92 @@
 {
-  "generatedAt": "2026-12-13T20:47:21.606Z",
+  "generatedAt": "2026-12-15T00:16:42.464Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-15",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 193,
+          "warning": 19,
+          "info": 221,
+          "total": 433
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 52,
+          "warning": 55,
+          "info": 240,
+          "total": 347
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 41,
+          "warning": 189,
+          "info": 806,
+          "total": 1036
+        },
+        {
+          "id": "supabase",
+          "name": "Supabase Management API",
+          "breaking": 1,
+          "warning": 10,
+          "info": 25,
+          "total": 36
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 41,
+          "info": 102,
+          "total": 143
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 16,
+          "info": 57,
+          "total": 73
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 4,
+          "info": 4,
+          "total": 8
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 1,
+          "info": 2,
+          "total": 3
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 44,
+          "total": 44
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "apis": [
