@@ -1,7 +1,108 @@
 {
-  "generatedAt": "2026-12-15T00:16:42.464Z",
+  "generatedAt": "2026-12-16T01:50:59.083Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-16",
+      "apis": [
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 316,
+          "warning": 268,
+          "info": 947,
+          "total": 1531
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 153,
+          "warning": 117,
+          "info": 280,
+          "total": 550
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 43,
+          "warning": 33,
+          "info": 184,
+          "total": 260
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 1,
+          "warning": 7098,
+          "info": 1950,
+          "total": 9049
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 47,
+          "info": 70,
+          "total": 117
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 5,
+          "info": 9,
+          "total": 14
+        },
+        {
+          "id": "discord",
+          "name": "Discord API",
+          "breaking": 0,
+          "warning": 3,
+          "info": 0,
+          "total": 3
+        },
+        {
+          "id": "supabase",
+          "name": "Supabase Management API",
+          "breaking": 0,
+          "warning": 2,
+          "info": 4,
+          "total": 6
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 45,
+          "total": 45
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 16,
+          "total": 16
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "apis": [

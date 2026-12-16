@@ -1,0 +1,2477 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:50:59.074Z",
+  "entries": [
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2026-12-16T01:50:34.318Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-15T00:16:07.747Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 316,
+        "warning": 268,
+        "info": 947
+      },
+      "total": 1531,
+      "distinct": 1085,
+      "changes": [
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/alerting/v3/policies/{policy_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/alerting/v3/silences/{silence_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/cfd_tunnel/{tunnel_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/cfd_tunnel/{tunnel_id}/connections",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/teamnet/routes/network/{ip_network_encoded}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/teamnet/routes/{route_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/teamnet/virtual_networks/{virtual_network_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/warp/{tunnel_id}/hostnames/{hostname_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/warp_connector/{tunnel_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/warp_connector/{tunnel_id}/hostnames/{hostname_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/zerotrust/routes/hostname/{hostname_route_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "DELETE /accounts/{account_id}/zerotrust/subnets/warp/{subnet_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/destinations/pagerduty/connect/{token_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/destinations/webhooks",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/destinations/webhooks/{webhook_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/history",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/policies/{policy_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/silences",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/alerting/v3/silences/{silence_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/cfd_tunnel",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/cfd_tunnel/{tunnel_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/cfd_tunnel/{tunnel_id}/connections",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/cfd_tunnel/{tunnel_id}/connectors/{connector_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/cfd_tunnel/{tunnel_id}/token",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/dns_settings",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/dns_settings/views",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/dns_settings/views/{view_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/teamnet/routes",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/teamnet/routes/ip/{ip}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/teamnet/routes/{route_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/teamnet/virtual_networks",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/teamnet/virtual_networks/{virtual_network_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/tunnels",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp/{tunnel_id}/hostnames",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp/{tunnel_id}/hostnames/{hostname_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}/connections",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}/connectors/{connector_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}/hostnames",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}/hostnames/{hostname_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/warp_connector/{tunnel_id}/token",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/routes/hostname",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/routes/hostname/{hostname_route_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/subnets",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/subnets/cloudflare_source/{address_family}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/subnets/initial_resolved_ip/{address_family}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /accounts/{account_id}/zerotrust/subnets/warp/{subnet_id}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /zones/{zone_id}/dns_settings",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /{account_or_zone}/{account_or_zone_id}/dns_settings",
+          "message": "type is no longer restricted",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-16T01:50:36.078Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-15T00:16:11.479Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 153,
+        "warning": 117,
+        "info": 280
+      },
+      "total": 550,
+      "distinct": 267,
+      "changes": [
+        {
+          "id": "request-property-enum-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "the value is now restricted to an enum",
+          "count": 15
+        },
+        {
+          "id": "request-property-type-changed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "type changed from \"object\" to \"string\"",
+          "count": 5
+        },
+        {
+          "id": "request-property-property-became-required",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "property \"value\" became required",
+          "count": 4
+        },
+        {
+          "id": "request-property-property-became-required",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "property \"id\" became required",
+          "count": 3
+        },
+        {
+          "id": "request-property-additional-properties-disallowed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "unknown properties are now rejected",
+          "count": 3
+        },
+        {
+          "id": "request-property-required-property-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "required property \"active\" was added",
+          "count": 3
+        },
+        {
+          "id": "request-property-required-property-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "required property \"action\" was added",
+          "count": 3
+        },
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "POST /v1/security/page-integrity/resources/approve",
+          "message": "type is now restricted to \"object\"",
+          "count": 3
+        },
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "POST /v1/security/page-integrity/resources/approve/batch",
+          "message": "type is now restricted to \"object\"",
+          "count": 3
+        },
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "POST /v1/security/page-integrity/resources/delete/batch",
+          "message": "type is now restricted to \"object\"",
+          "count": 3
+        },
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "POST /v1/security/page-integrity/resources/reject",
+          "message": "type is now restricted to \"object\"",
+          "count": 3
+        },
+        {
+          "id": "request-property-type-narrowed",
+          "severity": "breaking",
+          "subject": "POST /v1/security/page-integrity/resources/reject/batch",
+          "message": "type is now restricted to \"object\"",
+          "count": 3
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/attempts",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/attempts",
+          "message": "property \"userId\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}",
+          "message": "property \"userId\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/tree",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v1/vercel-ci/invocations/{invocationId}/tree",
+          "message": "property \"userId\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-type-widened",
+          "severity": "breaking",
+          "subject": "GET /v2/vercel-ci/invocations",
+          "message": "type is no longer restricted",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /v2/vercel-ci/invocations",
+          "message": "property \"userId\" was removed",
+          "count": 2
+        },
+        {
+          "id": "request-property-max-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "maxLength 180 was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-required-property-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "required property \"hostname\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-required-property-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "required property \"ip\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-type-changed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "type changed from \"number\" to \"object\"",
+          "count": 2
+        },
+        {
+          "id": "request-property-max-added",
+          "severity": "breaking",
+          "subject": "POST /v1/perimeters",
+          "message": "maxItems 20 was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-max-added",
+          "severity": "breaking",
+          "subject": "PUT /v1/perimeters/{perimeterId}",
+          "message": "maxItems 20 was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-enum-added",
+          "severity": "breaking",
+          "subject": "PUT /v1/security/firewall/config",
+          "message": "the value is now restricted to an enum",
+          "count": 2
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "DELETE /storage/stores/blob/{id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "request-body-became-required",
+          "severity": "breaking",
+          "subject": "DELETE /v1/security/firewall/bypass",
+          "message": "request body became required",
+          "count": 1
+        },
+        {
+          "id": "security-added",
+          "severity": "breaking",
+          "subject": "GET /storage/stores/{id}",
+          "message": "authentication is now required",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rulesets.insert\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-became-required",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "property \"action\" became required",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rulesets.update\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rules.insert\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rules.update\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rules.remove\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-type-changed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "type changed from \"string\" to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rules.priority\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-schema-added",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "unknown properties are now constrained",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"crs.update\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"gen\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"java\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"lfi\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"ma\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"php\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rce\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"rfi\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"sd\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"sf\\\"\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-enum-value-removed",
+          "severity": "breaking",
+          "subject": "PATCH /v1/security/firewall/config",
+          "message": "enum value \"\\\"sqli\\\"\" was removed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog API (v2)",
+      "homepage": "https://docs.datadoghq.com/api/latest/",
+      "specUrl": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+      "fetchedAt": "2026-12-16T01:50:38.039Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+        "fetchedAt": "2026-12-15T00:16:14.513Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 43,
+        "warning": 33,
+        "info": 184
+      },
+      "total": 260,
+      "distinct": 231,
+      "changes": [
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"auto_creation\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"enabled\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"auto_creation\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"enabled\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"auto_creation\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"enabled\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"auto_creation\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"enabled\" was removed",
+          "count": 2
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "DELETE /api/v2/change-management/change-request/{change_request_id}/decisions/{decision_id}",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"metadata\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"sync\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"assignment_group\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"instance_name\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects",
+          "message": "property \"sync_config\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"metadata\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"sync\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"assignment_group\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"instance_name\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases/projects/{project_id}",
+          "message": "property \"sync_config\" was removed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "GET /api/v2/change-management/change-request/{change_request_id}",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "response-property-type-changed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/budgets/{id}",
+          "message": "type changed from \"string\" to \"object\"",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"metadata\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"sync\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"assignment_group\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"instance_name\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"sync_config\" was removed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/change-management/change-request/{change_request_id}",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "PATCH /api/v2/change-management/change-request/{change_request_id}/decisions/{decision_id}",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"metadata\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"sync\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"assignment_group\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"instance_name\" was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/cases/projects",
+          "message": "property \"sync_config\" was removed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/change-management/change-request",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "endpoint-removed",
+          "severity": "breaking",
+          "subject": "POST /api/v2/change-management/change-request/{change_request_id}/branch",
+          "message": "operation was removed without prior deprecation",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"auto_creation\" was removed",
+          "count": 2
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"enabled\" was removed",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/api_keys",
+          "message": "oneOf alternative \"ref:#/components/schemas/APIKeyIncludedHost\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/api_keys/{api_key_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/APIKeyIncludedHost\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules",
+          "message": "enum value \"\\\"ROUTE_TO_INTEGRATION\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules",
+          "message": "enum value \"\\\"CASE_MOVED_TO_PROJECT\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules",
+          "message": "enum value \"\\\"CASE_UPDATED\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules/{rule_id}",
+          "message": "enum value \"\\\"ROUTE_TO_INTEGRATION\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules/{rule_id}",
+          "message": "enum value \"\\\"CASE_MOVED_TO_PROJECT\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases/projects/{project_id}/rules/{rule_id}",
+          "message": "enum value \"\\\"CASE_UPDATED\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/sensitive-data-scanner/groups",
+          "message": "enum value \"\\\"code\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /api/v2/sensitive-data-scanner/groups/{group_id}",
+          "message": "enum value \"\\\"code\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/api_keys/{api_key_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/APIKeyIncludedHost\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"metadata\" was removed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-removed",
+          "severity": "warning",
+          "subject": "PATCH /api/v2/cases/projects/{project_id}",
+          "message": "property \"sync\" was removed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X API (v2)",
+      "homepage": "https://developer.x.com/en/docs/x-api",
+      "specUrl": "https://api.twitter.com/2/openapi.json",
+      "fetchedAt": "2026-12-16T01:50:42.048Z",
+      "before": {
+        "url": "https://api.twitter.com/2/openapi.json",
+        "fetchedAt": "2026-12-15T00:16:20.598Z",
+        "version": "2.175"
+      },
+      "after": {
+        "version": "2.175"
+      },
+      "summary": {
+        "breaking": 1,
+        "warning": 7098,
+        "info": 1950
+      },
+      "total": 9049,
+      "distinct": 4712,
+      "changes": [
+        {
+          "id": "request-required-body-added",
+          "severity": "breaking",
+          "subject": "POST /2/calls/{id}/leave",
+          "message": "required request body was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/MissingScopesProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/UnsupportedAuthenticationProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/ClientForbiddenProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/CreditsDepletedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/SpendCapReachedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/UsageCappedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserSuspendedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserDeactivatedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/ResponseTooLargeProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyKeyMismatchProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyConflictProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyResponseUnavailableProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/account_activity/webhooks/{webhook_id}/subscriptions/{user_id}/all",
+          "message": "oneOf alternative \"ref:#/components/schemas/GenericProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/MissingScopesProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UnsupportedAuthenticationProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/ClientForbiddenProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/CreditsDepletedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/SpendCapReachedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UsageCappedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserSuspendedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserDeactivatedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/ResponseTooLargeProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyKeyMismatchProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyConflictProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyResponseUnavailableProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/activity/subscriptions/{subscription_id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/GenericProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/MissingScopesProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UnsupportedAuthenticationProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/ClientForbiddenProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/CreditsDepletedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/SpendCapReachedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UsageCappedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserSuspendedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserDeactivatedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/ResponseTooLargeProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyKeyMismatchProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyConflictProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyResponseUnavailableProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}",
+          "message": "oneOf alternative \"ref:#/components/schemas/GenericProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/MissingScopesProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/UnsupportedAuthenticationProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/ClientForbiddenProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/CreditsDepletedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/SpendCapReachedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/UsageCappedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserSuspendedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/UserDeactivatedProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/ResponseTooLargeProblem\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "DELETE /2/bots/{id}/token",
+          "message": "oneOf alternative \"ref:#/components/schemas/IdempotencyKeyMismatchProblem\" was added",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "homepage": "https://platform.openai.com/docs/api-reference",
+      "specUrl": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+      "fetchedAt": "2026-12-16T01:50:33.261Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+        "fetchedAt": "2026-12-15T00:16:05.151Z",
+        "version": "2.3.0"
+      },
+      "after": {
+        "version": "2.3.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 47,
+        "info": 70
+      },
+      "total": 117,
+      "distinct": 67,
+      "changes": [
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 7
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /responses/{response_id}?beta=true",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 7
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /responses",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 7
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /responses?beta=true",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 7
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeSet\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeCleared\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationStarted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationHeartbeat\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationCompleted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationFailed\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationInterrupted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionBudgetConsumedPercentage\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeSet\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeCleared\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationStarted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationHeartbeat\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationCompleted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationFailed\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionOutcomeEvaluationInterrupted\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "POST /agents/sessions",
+          "message": "oneOf alternative \"ref:#/components/schemas/SessionEventAgentSessionBudgetConsumedPercentage\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-default-removed",
+          "severity": "warning",
+          "subject": "POST /chat/completions",
+          "message": "the default value was removed",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /responses/{response_id}/cancel",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "POST /responses/{response_id}/cancel?beta=true",
+          "message": "enum value \"\\\"gpt-6.3-astra-law\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "property \"outcome\" was added",
+          "count": 8
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "the description changed",
+          "count": 8
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "property \"outcome\" was added",
+          "count": 7
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /agents/sessions/{session_id}/events",
+          "message": "the description changed",
+          "count": 7
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /chat/completions/{completion_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "DELETE /organization/webhook_endpoints/{webhook_endpoint_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /agents/history_stores/{store_id}/sessions",
+          "message": "property \"outcome\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /agents/history_stores/{store_id}/sessions",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /agents/sessions",
+          "message": "query parameter \"fleet_id\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /agents/sessions",
+          "message": "property \"outcome\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /agents/sessions",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /agents/sessions/{session_id}",
+          "message": "property \"outcome\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /agents/sessions/{session_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /chat/completions",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /chat/completions/{completion_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /chat/completions/{completion_id}/messages",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /organization/api_key_expiry_policy",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /organization/costs",
+          "message": "query parameter \"api_source\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /organization/costs",
+          "message": "enum value \"\\\"model_family\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /organization/costs",
+          "message": "query parameter \"model_families\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /organization/costs",
+          "message": "property \"model_family\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /organization/projects/{project_id}/api_key_expiry_policy",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /organization/usage/completions",
+          "message": "query parameter \"api_source\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /organization/webhook_endpoints",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /organization/webhook_endpoints/{webhook_endpoint_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /organization/webhook_event_types",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /agents/sessions",
+          "message": "property \"events\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub REST API",
+      "homepage": "https://docs.github.com/rest",
+      "specUrl": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
+      "fetchedAt": "2026-12-16T01:50:32.810Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
+        "fetchedAt": "2026-12-15T00:16:04.018Z",
+        "version": "1.1.4"
+      },
+      "after": {
+        "version": "1.1.4"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 5,
+        "info": 9
+      },
+      "total": 14,
+      "distinct": 10,
+      "changes": [
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /enterprises/{enterprise}/dependabot/alerts",
+          "message": "enum value \"\\\"potentially_reachable_minified_files_function\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /orgs/{org}/dependabot/alerts",
+          "message": "enum value \"\\\"potentially_reachable_minified_files_function\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /repos/{owner}/{repo}/dependabot/alerts",
+          "message": "enum value \"\\\"potentially_reachable_minified_files_function\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /repos/{owner}/{repo}/dependabot/alerts/{alert_number}",
+          "message": "enum value \"\\\"potentially_reachable_minified_files_function\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "PATCH /repos/{owner}/{repo}/dependabot/alerts/{alert_number}",
+          "message": "enum value \"\\\"potentially_reachable_minified_files_function\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /repos/{owner}/{repo}/secret-scanning/scan-history",
+          "message": "the description changed",
+          "count": 5
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /repos/{owner}/{repo}/secret-scanning/scan-history",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /repos/{owner}/{repo}/dependabot/updates",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}",
+          "message": "operation was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord API",
+      "homepage": "https://discord.com/developers/docs/reference",
+      "specUrl": "https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json",
+      "fetchedAt": "2026-12-16T01:50:35.912Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json",
+        "fetchedAt": "2026-12-11T22:46:37.376Z",
+        "version": "10"
+      },
+      "after": {
+        "version": "10"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 3,
+        "info": 0
+      },
+      "total": 3,
+      "distinct": 3,
+      "changes": [
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /users/@me/connections",
+          "message": "oneOf alternative \"title:BATTLENET\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /users/@me/connections",
+          "message": "oneOf alternative \"title:LEAGUE_OF_LEGENDS\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-one-of-branch-added",
+          "severity": "warning",
+          "subject": "GET /users/@me/connections",
+          "message": "oneOf alternative \"title:RIOT_GAMES\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase Management API",
+      "homepage": "https://supabase.com/docs/reference/api/introduction",
+      "specUrl": "https://api.supabase.com/api/v1-json",
+      "fetchedAt": "2026-12-16T01:50:42.297Z",
+      "before": {
+        "url": "https://api.supabase.com/api/v1-json",
+        "fetchedAt": "2026-12-15T00:16:20.980Z",
+        "version": "1.0.0"
+      },
+      "after": {
+        "version": "1.0.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 2,
+        "info": 4
+      },
+      "total": 6,
+      "distinct": 6,
+      "changes": [
+        {
+          "id": "endpoint-deprecated",
+          "severity": "warning",
+          "subject": "GET /v1/projects/{ref}/analytics/endpoints/metrics",
+          "message": "operation was marked deprecated",
+          "count": 1
+        },
+        {
+          "id": "endpoint-operation-id-changed",
+          "severity": "warning",
+          "subject": "GET /v1/projects/{ref}/analytics/endpoints/metrics",
+          "message": "operationId changed from \"v1-scrape-project-metrics\" to \"v1-scrape-project-metrics-legacy\"",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "GET /v1/oauth/authorize",
+          "message": "query parameter \"idp_hint\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /v1/projects/{ref}/analytics/endpoints/metrics",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-summary-changed",
+          "severity": "info",
+          "subject": "GET /v1/projects/{ref}/analytics/endpoints/metrics",
+          "message": "summary changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v1/projects/{ref}/analytics/metrics",
+          "message": "operation was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean API",
+      "homepage": "https://docs.digitalocean.com/reference/api/",
+      "specUrl": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+      "fetchedAt": "2026-12-16T01:50:34.905Z",
+      "before": {
+        "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml",
+        "fetchedAt": "2026-12-15T00:16:09.094Z",
+        "version": "2.0"
+      },
+      "after": {
+        "version": "2.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 45
+      },
+      "total": 45,
+      "distinct": 25,
+      "changes": [
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/mcp-servers/{server_ref}/resync",
+          "message": "the description changed",
+          "count": 8
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections",
+          "message": "the description changed",
+          "count": 5
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/action-gateway/connections/{id}",
+          "message": "the description changed",
+          "count": 4
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/databases",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /v2/databases/{database_cluster_uuid}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/mcp-servers/{server_ref}/resync",
+          "message": "property \"authorization_url\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/mcp-servers/{server_ref}/resync",
+          "message": "property \"state\" was added",
+          "count": 2
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/databases",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/databases",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/action-gateway/connections/{id}",
+          "message": "property \"authorization_url\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v2/action-gateway/connections/{id}",
+          "message": "property \"state\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/catalog/product-groups",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/catalog/product-groups/{group_id}/skus",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/catalog/products",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "GET /v2/catalog/skus",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections",
+          "message": "property \"authorization_url\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections",
+          "message": "property \"state\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections/{id}/authorization/complete",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections/{id}/authorization/start",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/connections/{id}/reconnect",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/provider-credentials",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/action-gateway/provider-credentials",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /v2/databases",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /v2/databases/{database_cluster_uuid}/resize",
+          "message": "the description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse API",
+      "homepage": "https://docs.discourse.org/",
+      "specUrl": "https://docs.discourse.org/openapi.json",
+      "fetchedAt": "2026-12-16T01:50:42.858Z",
+      "before": {
+        "url": "https://docs.discourse.org/openapi.json",
+        "fetchedAt": "2026-12-11T22:46:48.420Z",
+        "version": "latest"
+      },
+      "after": {
+        "version": "latest"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /discourse-post-event/events.json",
+          "message": "property \"recurrence_anchor_starts_at\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "fly-machines",
+      "name": "Fly.io Machines API",
+      "homepage": "https://docs.machines.dev/",
+      "specUrl": "https://docs.machines.dev/openapi.json",
+      "fetchedAt": "2026-12-16T01:50:42.512Z",
+      "before": {
+        "url": "https://docs.machines.dev/openapi.json",
+        "fetchedAt": "2026-12-05T15:04:47.230Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 16
+      },
+      "total": 16,
+      "distinct": 16,
+      "changes": [
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /v1/apps/{app_name}/certificates/{hostname}/acme",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /v1/apps/{app_name}/certificates/{hostname}/acme",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /v1/apps/{app_name}/certificates/{hostname}/custom",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "DELETE /v1/apps/{app_name}/certificates/{hostname}/custom",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v1/apps/{app_name}/certificates",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v1/apps/{app_name}/certificates/{hostname}",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v1/apps/{app_name}/certificates/{hostname}",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "PATCH /v1/apps/{app_name}/certificates/{hostname}",
+          "message": "operation was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/acme",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/acme",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/acme",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/custom",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/custom",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/{hostname}/check",
+          "message": "property \"key_type\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/certificates/{hostname}/check",
+          "message": "property \"key_types\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-added",
+          "severity": "info",
+          "subject": "POST /v1/apps/{app_name}/secrets/{secret_name}/create",
+          "message": "operation was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "jira",
+      "name": "Jira Cloud platform REST API",
+      "homepage": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "specUrl": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "fetchedAt": "2026-12-16T01:50:42.200Z",
+      "before": {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+        "fetchedAt": "2026-12-15T00:16:20.846Z",
+        "version": "1001.0.0-SNAPSHOT-153130df4812b415874c199c8a4f6a5fe0d9f354"
+      },
+      "after": {
+        "version": "1001.0.0-SNAPSHOT-3bcbcbb6576d9bb8f6a626d60bec944c91499363"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
