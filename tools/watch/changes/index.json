@@ -1,7 +1,116 @@
 {
-  "generatedAt": "2026-12-16T16:38:22.434Z",
+  "generatedAt": "2026-12-17T12:15:39.770Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-17",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1607,
+          "warning": 71,
+          "info": 1665,
+          "total": 3343
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 552,
+          "warning": 171,
+          "info": 943,
+          "total": 1666
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 11,
+          "warning": 8,
+          "info": 54,
+          "total": 73
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 1,
+          "warning": 0,
+          "info": 12,
+          "total": 13
+        },
+        {
+          "id": "supabase",
+          "name": "Supabase Management API",
+          "breaking": 0,
+          "warning": 1,
+          "info": 0,
+          "total": 1
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "box",
+          "name": "Box API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 13,
+          "total": 13
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 10,
+          "total": 10
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 4,
+          "total": 4
+        },
+        {
+          "id": "kubernetes",
+          "name": "Kubernetes API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 136,
+          "total": 136
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 3,
+          "total": 3
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "apis": [
