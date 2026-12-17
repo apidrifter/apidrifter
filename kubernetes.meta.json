@@ -1,11 +1,11 @@
 {
   "id": "kubernetes",
   "url": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/api/openapi-spec/swagger.json",
-  "fetchedAt": "2026-11-21T06:53:16.392Z",
-  "checkedAt": "2026-12-16T16:37:56.169Z",
-  "sha256": "a5ffd0509edb2be823776fd0432bd480de8d0783038331a8087435c8ac1de66f",
-  "bytes": 4381165,
-  "etag": "W/\"f2dac9c20fdc338a66a948cd27fba8f235e6728f6a0df0d0f77182c49c10552f\"",
+  "fetchedAt": "2026-12-17T12:15:09.970Z",
+  "checkedAt": "2026-12-17T12:15:09.970Z",
+  "sha256": "88c9b5183df1b30fab28bd297011144de14b26e43ee9f80edfbee43a6b1b0a02",
+  "bytes": 4381083,
+  "etag": "W/\"aa5a5fe80e1818970bf87f47323af7837de26b078f24a7fec6b78246bf9e9d98\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "swagger-2.0",
   "version": "unversioned"

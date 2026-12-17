@@ -2,7 +2,7 @@
   "id": "discord",
   "url": "https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json",
   "fetchedAt": "2026-12-16T01:50:35.912Z",
-  "checkedAt": "2026-12-16T16:37:56.034Z",
+  "checkedAt": "2026-12-17T12:15:09.866Z",
   "sha256": "33be28e715283003426be4666c0b558a53ce2e9a54f13217666304a2865048ba",
   "bytes": 1208925,
   "etag": "W/\"3dd217b4a22029740ca7519f51d5d69383f227765b9ed2debed3695a0b4229ee\"",
