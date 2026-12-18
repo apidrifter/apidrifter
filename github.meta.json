@@ -1,11 +1,11 @@
 {
   "id": "github",
   "url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
-  "fetchedAt": "2026-12-17T12:15:05.758Z",
-  "checkedAt": "2026-12-17T12:15:05.758Z",
-  "sha256": "95d7f839c076b8cf60aff9b9718b5b0f9c8103a6f9c2bc406dcf7668db12223d",
-  "bytes": 14680193,
-  "etag": "W/\"a6818c18169880b87e4ec2e6c7ffa816eac858f8e504ec15f5e2ef1fde511707\"",
+  "fetchedAt": "2026-12-18T11:53:56.532Z",
+  "checkedAt": "2026-12-18T11:53:56.532Z",
+  "sha256": "c6a9be5da106f8ccedfac5cec05f3a42fa4b37f8b5a47d1a55732e9eabbe5edc",
+  "bytes": 14690147,
+  "etag": "W/\"b7bec57301067b792706cab513df5f2828e6563a77250b9c92bb2a0aeb403cd4\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.3",
   "version": "1.1.4"

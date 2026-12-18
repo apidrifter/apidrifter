@@ -1,11 +1,11 @@
 {
   "id": "discord",
   "url": "https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json",
-  "fetchedAt": "2026-12-16T01:50:35.912Z",
-  "checkedAt": "2026-12-17T12:15:09.866Z",
-  "sha256": "33be28e715283003426be4666c0b558a53ce2e9a54f13217666304a2865048ba",
-  "bytes": 1208925,
-  "etag": "W/\"3dd217b4a22029740ca7519f51d5d69383f227765b9ed2debed3695a0b4229ee\"",
+  "fetchedAt": "2026-12-18T11:54:01.159Z",
+  "checkedAt": "2026-12-18T11:54:01.159Z",
+  "sha256": "4a9e152b0603f11a78c1fb7234f62718ca9b7a59baa01089c4c991306637cc9c",
+  "bytes": 1220505,
+  "etag": "W/\"3932520259ba1681f53e614fb4ea1051d07bbe655af0be2ef7ac290ebe997c25\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.1.0",
   "version": "10"

@@ -1,12 +1,12 @@
 {
   "id": "fly-machines",
   "url": "https://docs.machines.dev/openapi.json",
-  "fetchedAt": "2026-12-16T01:50:42.512Z",
-  "checkedAt": "2026-12-17T12:15:17.595Z",
-  "sha256": "e7f175d6c39157c0ac1083e1b69ee8152a5ee21d97e7e8618e0431831842564b",
-  "bytes": 392492,
-  "etag": "W/\"56htQToDC1A98OvI\"",
-  "lastModified": "Tue, 15 Dec 2026 16:17:36 GMT",
+  "fetchedAt": "2026-12-18T11:54:10.475Z",
+  "checkedAt": "2026-12-18T11:54:10.475Z",
+  "sha256": "ef42a372f99ab3bfe0897610ef0ffd3b0ea624619ea826d1becef0e2ea32bba6",
+  "bytes": 392612,
+  "etag": "W/\"XlswgRsnNr4A0x3w\"",
+  "lastModified": "Fri, 18 Dec 2026 00:07:58 GMT",
   "contentType": "application/json",
   "sourceFormat": "openapi-3.1.0",
   "version": "1.0"
