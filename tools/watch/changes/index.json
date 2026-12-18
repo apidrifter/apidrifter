@@ -1,7 +1,100 @@
 {
-  "generatedAt": "2026-12-17T12:15:39.770Z",
+  "generatedAt": "2026-12-18T11:54:34.889Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-18",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1780,
+          "warning": 74,
+          "info": 2403,
+          "total": 4257
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 233,
+          "warning": 316,
+          "info": 2619,
+          "total": 3168
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 30,
+          "warning": 32,
+          "info": 196,
+          "total": 258
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 3,
+          "warning": 7,
+          "info": 217,
+          "total": 227
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 3,
+          "warning": 0,
+          "info": 127,
+          "total": 130
+        },
+        {
+          "id": "discord",
+          "name": "Discord API",
+          "breaking": 0,
+          "warning": 17556,
+          "info": 4131,
+          "total": 21687
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo API (Codeberg)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "apis": [
