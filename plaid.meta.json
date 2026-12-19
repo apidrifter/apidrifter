@@ -1,12 +1,12 @@
 {
   "id": "plaid",
   "url": "https://raw.githubusercontent.com/plaid/plaid-openapi/master/2020-09-14.yml",
-  "fetchedAt": "2026-12-11T22:46:39.952Z",
-  "checkedAt": "2026-12-18T11:54:04.020Z",
-  "sha256": "0d5e8abbd7313b46efcaded06f302c8fbac5fbad443c0ec11b07418d65da2801",
-  "bytes": 3454385,
-  "etag": "W/\"28632842bb68257914014efa536c7840ebd573e26734a8acf5dbb04c36183093\"",
+  "fetchedAt": "2026-12-19T11:23:47.704Z",
+  "checkedAt": "2026-12-19T11:23:47.704Z",
+  "sha256": "bd162695493dc8faf3a020229ae4c683c10ddc471f706d026a1b1e8d1c158c8b",
+  "bytes": 3553422,
+  "etag": "W/\"6ae9c7256d9f02cf093e100a74a7d215f0634931f462ad4e71d58d176a48008c\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.0",
-  "version": "2020-09-14_1.822.3"
+  "version": "2020-09-14_1.851.3"
 }

@@ -1,11 +1,11 @@
 {
   "id": "gitea",
   "url": "https://gitea.com/swagger.v1.json",
-  "fetchedAt": "2026-12-03T08:08:20.314Z",
-  "checkedAt": "2026-12-18T11:54:11.637Z",
-  "sha256": "4b1a15bab8ecf49a9b745dd3004987ab2b0c0c03d1f6edd1a27ef085767a4b18",
-  "bytes": 949227,
+  "fetchedAt": "2026-12-19T11:23:57.395Z",
+  "checkedAt": "2026-12-19T11:23:57.395Z",
+  "sha256": "d3bbe85d9e6f33322ef1d1c0d2f11e62fe50c41c334c284be5b71fd9ce11e22f",
+  "bytes": 995529,
   "contentType": "application/json",
   "sourceFormat": "swagger-2.0",
-  "version": "29.0.0+dev-444-gb6f232087a"
+  "version": "29.0.0+dev-661-gf2968818eb"
 }
