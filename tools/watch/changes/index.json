@@ -1,7 +1,116 @@
 {
-  "generatedAt": "2026-12-18T11:54:34.889Z",
+  "generatedAt": "2026-12-19T11:24:17.908Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-19",
+      "apis": [
+        {
+          "id": "gitea",
+          "name": "Gitea API",
+          "breaking": 998,
+          "warning": 5,
+          "info": 635,
+          "total": 1638
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 965,
+          "warning": 53,
+          "info": 1045,
+          "total": 2063
+        },
+        {
+          "id": "plaid",
+          "name": "Plaid API",
+          "breaking": 232,
+          "warning": 460,
+          "info": 980,
+          "total": 1672
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 223,
+          "warning": 1,
+          "info": 249,
+          "total": 473
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 50,
+          "warning": 5,
+          "info": 84,
+          "total": 139
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 3,
+          "warning": 37,
+          "info": 749,
+          "total": 789
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 3,
+          "warning": 0,
+          "info": 74,
+          "total": 77
+        },
+        {
+          "id": "docker-engine",
+          "name": "Docker Engine API",
+          "breaking": 0,
+          "warning": 1,
+          "info": 2,
+          "total": 3
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 48,
+          "total": 48
+        },
+        {
+          "id": "discourse",
+          "name": "Discourse API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "github",
+          "name": "GitHub REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 24,
+          "total": 24
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 5,
+          "total": 5
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "apis": [
