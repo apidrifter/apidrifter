@@ -2,7 +2,7 @@
   "id": "cloudflare",
   "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
   "fetchedAt": "2026-12-19T11:23:41.569Z",
-  "checkedAt": "2026-12-19T11:23:41.569Z",
+  "checkedAt": "2026-12-20T11:30:35.616Z",
   "sha256": "7a0362b7e7292f5338c13a663fb4882aa662100042b7e01335859ac9951f06d3",
   "bytes": 32775498,
   "etag": "W/\"03e6c237341642f61061b861c737ba6777604b808654da687e9a57a42eb1be31\"",
