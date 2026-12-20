@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:30:48.087Z",
+  "entries": [
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-20T11:30:36.970Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-19T11:23:45.554Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 1,
+        "warning": 0,
+        "info": 3
+      },
+      "total": 4,
+      "distinct": 4,
+      "changes": [
+        {
+          "id": "request-parameter-max-added",
+          "severity": "breaking",
+          "subject": "GET /v1/vcr/repository/{idOrName}/tags",
+          "message": "maxLength 1024 was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-description-changed",
+          "severity": "info",
+          "subject": "GET /v1/vcr/repository/{idOrName}/tags",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "GET /v8/deployments/{id}/files/{fileId}",
+          "message": "response \"500\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-added",
+          "severity": "info",
+          "subject": "GET /v8/deployments/{id}/files/{fileId}",
+          "message": "response \"503\" was added",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
