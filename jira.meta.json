@@ -1,11 +1,11 @@
 {
   "id": "jira",
   "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
-  "fetchedAt": "2026-12-18T11:54:09.596Z",
-  "checkedAt": "2026-12-20T11:30:41.624Z",
-  "sha256": "4dc45b1f69309717eca18fb0fd1ce02620e1584118147c0901d81610ca2e10bf",
-  "bytes": 2543291,
+  "fetchedAt": "2026-12-21T14:01:00.391Z",
+  "checkedAt": "2026-12-21T14:01:00.391Z",
+  "sha256": "bf6ff5701f28b40e3c3e99559a1a7f1118457363890f636f61b9f8ae5827c036",
+  "bytes": 2553830,
   "contentType": "application/json; charset=utf-8",
   "sourceFormat": "openapi-3.0.1",
-  "version": "1001.0.0-SNAPSHOT-aebacedd6b5678d08dddba39aac08a187f629b5c"
+  "version": "1001.0.0-SNAPSHOT-7575c251c2f22ef449a67110e804b5c6d3542680"
 }

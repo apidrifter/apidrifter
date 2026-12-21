@@ -1,11 +1,11 @@
 {
   "id": "pokeapi",
   "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/openapi.yml",
-  "fetchedAt": "2026-11-19T06:57:33.510Z",
-  "checkedAt": "2026-12-20T11:30:44.432Z",
-  "sha256": "497e8c4aec10e259a93c5c61f79daf418cee65c1f5e1c748ce1e4cc7c4a7805c",
-  "bytes": 325402,
-  "etag": "W/\"c5e43822475ee0befb4f67d5211fa29a27a860c290ff14c1184f857f262c8a57\"",
+  "fetchedAt": "2026-12-21T14:01:04.069Z",
+  "checkedAt": "2026-12-21T14:01:04.069Z",
+  "sha256": "777e4cb08f04d0383f7353b100e19973b42bef81d8120af9ef4f79799e847617",
+  "bytes": 325218,
+  "etag": "W/\"7152ff6f96ff38bd220b481b70206552e8d2e7619a33aae827349b99be6c1fe5\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.1.0",
   "version": "2.10.0"
