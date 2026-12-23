@@ -1,11 +1,11 @@
 {
   "id": "datadog",
   "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
-  "fetchedAt": "2026-12-22T13:22:15.725Z",
-  "checkedAt": "2026-12-22T13:22:15.725Z",
-  "sha256": "b6e3796c9d615ae71fcaf8088a5a562662ab6b698b3af7659063d1f761052fec",
-  "bytes": 11923080,
-  "etag": "W/\"3a295951962767914fcbe90387df668da8fabe20ee9d2651a8732aa6cc0db6d8\"",
+  "fetchedAt": "2026-12-23T12:59:40.246Z",
+  "checkedAt": "2026-12-23T12:59:40.246Z",
+  "sha256": "5ab24594f699624b7cce847efded318430c5652a74d4ae8647eb50b9bc680b9e",
+  "bytes": 12073223,
+  "etag": "W/\"5ae6e60577ac266e649444c466b51806f87f72d689388f855cf5d92e7aca55bf\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.0",
   "version": "1.0"
