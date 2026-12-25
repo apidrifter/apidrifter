@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T12:57:39.391Z",
+  "entries": [
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2026-12-25T12:57:27.056Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-24T13:06:57.570Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 14
+      },
+      "total": 14,
+      "distinct": 11,
+      "changes": [
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v3/events",
+          "message": "property \"organizationId\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v3/events",
+          "message": "property \"organizationSlug\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v6/user/tokens",
+          "message": "property \"organizationId\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v1/organizations/{organizationId}/teams",
+          "message": "property \"dsyncExitStartedAt\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v3/events",
+          "message": "property \"startedExit\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /v5/user/tokens/{tokenId}",
+          "message": "property \"organizationId\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v1/organizations/{organizationId}/teams",
+          "message": "property \"dsyncExitStartedAt\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /v3/user/tokens",
+          "message": "property \"organizationId\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync",
+          "message": "property \"replaceLocalDirectory\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-required-property-added",
+          "severity": "info",
+          "subject": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync",
+          "message": "required property \"dsyncExitStartedAt\" was added",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
