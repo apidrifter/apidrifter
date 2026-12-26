@@ -2,7 +2,7 @@
   "id": "datadog",
   "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
   "fetchedAt": "2026-12-23T12:59:40.246Z",
-  "checkedAt": "2026-12-25T12:57:29.760Z",
+  "checkedAt": "2026-12-26T12:18:47.672Z",
   "sha256": "5ab24594f699624b7cce847efded318430c5652a74d4ae8647eb50b9bc680b9e",
   "bytes": 12073223,
   "etag": "W/\"5ae6e60577ac266e649444c466b51806f87f72d689388f855cf5d92e7aca55bf\"",

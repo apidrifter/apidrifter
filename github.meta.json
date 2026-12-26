@@ -2,7 +2,7 @@
   "id": "github",
   "url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
   "fetchedAt": "2026-12-22T13:22:05.307Z",
-  "checkedAt": "2026-12-25T12:57:24.516Z",
+  "checkedAt": "2026-12-26T12:18:37.809Z",
   "sha256": "4dce9e1717057156657c7206ad42bff60f6ca1e6982a4525d75ad5fcc2f1ceb3",
   "bytes": 14695085,
   "etag": "W/\"0af02406c2ba7587cc80d0437124e8593634dbca2deb0eb3277810b4a7331e17\"",
