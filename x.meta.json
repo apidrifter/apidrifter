@@ -1,9 +1,9 @@
 {
   "id": "x",
   "url": "https://api.twitter.com/2/openapi.json",
-  "fetchedAt": "2026-12-27T12:32:57.421Z",
-  "checkedAt": "2026-12-27T12:32:57.421Z",
-  "sha256": "2cc6ee8df8847f9f347ab23d9a8f26e86f6d3547a8ec2e3d63a0dad5baa567d8",
+  "fetchedAt": "2026-12-28T15:24:28.469Z",
+  "checkedAt": "2026-12-28T15:24:28.469Z",
+  "sha256": "ce657ab37e0a9291749c8503016ff1261f4616c9d6209e062fde892bae9833c5",
   "bytes": 1724002,
   "contentType": "application/json; charset=utf-8",
   "sourceFormat": "openapi-3.0.0",
