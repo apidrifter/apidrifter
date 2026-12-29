@@ -1,0 +1,639 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T14:26:46.422Z",
+  "entries": [
+    {
+      "id": "datadog",
+      "name": "Datadog API (v2)",
+      "homepage": "https://docs.datadoghq.com/api/latest/",
+      "specUrl": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+      "fetchedAt": "2026-12-29T14:26:23.638Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+        "fetchedAt": "2026-12-23T12:59:40.246Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 1,
+        "warning": 1,
+        "info": 6
+      },
+      "total": 8,
+      "distinct": 8,
+      "changes": [
+        {
+          "id": "request-parameter-min-added",
+          "severity": "breaking",
+          "subject": "GET /api/v2/cases",
+          "message": "minimum 1 was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-default-changed",
+          "severity": "warning",
+          "subject": "GET /api/v2/cases",
+          "message": "the default value changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /api/v2/cost/arbitrary_rule",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /api/v2/cost/arbitrary_rule/{rule_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /api/v2/cost/arbitrary_rule/{rule_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PATCH /api/v2/cost/arbitrary_rule/{rule_id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/cost/arbitrary_rule",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /api/v2/cost/arbitrary_rule",
+          "message": "the description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asana",
+      "name": "Asana API",
+      "homepage": "https://developers.asana.com/reference/rest-api-reference",
+      "specUrl": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+      "fetchedAt": "2026-12-29T14:26:29.232Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+        "fetchedAt": "2026-12-22T13:22:21.319Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 18
+      },
+      "total": 18,
+      "distinct": 18,
+      "changes": [
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /roles",
+          "message": "enum value \"\\\"permissions.project_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /roles",
+          "message": "enum value \"\\\"permissions.team_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /roles/{role_gid}",
+          "message": "enum value \"\\\"permissions.project_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "GET /roles/{role_gid}",
+          "message": "enum value \"\\\"permissions.team_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /roles/{role_gid}",
+          "message": "property \"project_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /roles/{role_gid}",
+          "message": "property \"team_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "enum value \"\\\"permissions.project_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "enum value \"\\\"permissions.team_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "property \"project_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "property \"team_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "property \"project_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /roles",
+          "message": "property \"team_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "enum value \"\\\"permissions.project_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-enum-value-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "enum value \"\\\"permissions.team_deletion_policy\\\"\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "property \"project_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "property \"team_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "property \"project_deletion_policy\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /roles/{role_gid}",
+          "message": "property \"team_deletion_policy\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2026-12-29T14:26:17.914Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-28T15:24:23.012Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 54
+      },
+      "total": 54,
+      "distinct": 35,
+      "changes": [
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/analytics/sql/introspection",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /analytics/sql/introspection",
+          "message": "the description changed",
+          "count": 3
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/basin-catalog",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/basin-catalog/{bucket_name}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/basin-catalog/{bucket_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/basin-catalog/{bucket_name}/namespaces/{namespace}/tables/{table_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/r2-catalog",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/r2-catalog/{bucket_name}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/r2-catalog/{bucket_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/r2-catalog/{bucket_name}/namespaces/{namespace}/tables/{table_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/basin-catalog/{bucket_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/basin-catalog/{bucket_name}/namespaces/{namespace}/tables/{table_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/hyperdrive/configs",
+          "message": "property \"startup_options\" was added",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/r2-catalog/{bucket_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/r2-catalog/{bucket_name}/namespaces/{namespace}/tables/{table_name}/maintenance-configs",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "the description changed",
+          "count": 2
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/hyperdrive/configs",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-summary-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "summary changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/hyperdrive/configs",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "POST /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}/restart",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "property \"role_arn\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "property \"sts_region\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id}",
+          "message": "the description changed",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        },
+        {
+          "id": "response-property-property-added",
+          "severity": "info",
+          "subject": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}",
+          "message": "property \"startup_options\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "jira",
+      "name": "Jira Cloud platform REST API",
+      "homepage": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "specUrl": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+      "fetchedAt": "2026-12-29T14:26:30.407Z",
+      "before": {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
+        "fetchedAt": "2026-12-22T13:22:22.524Z",
+        "version": "1001.0.0-SNAPSHOT-b645a4b125af27868e93be51f0205cb9f3c1026d"
+      },
+      "after": {
+        "version": "1001.0.0-SNAPSHOT-e44322fa1a6ab6b451efafd75c8c47a99396b723"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 6
+      },
+      "total": 6,
+      "distinct": 6,
+      "changes": [
+        {
+          "id": "api-version-changed",
+          "severity": "info",
+          "message": "the API version changed",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "DELETE /rest/api/3/issue/{issueIdOrKey}",
+          "message": "query parameter \"notifyUsers\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "POST /rest/api/3/issue",
+          "message": "query parameter \"notifyUsers\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "POST /rest/api/3/issue/bulk",
+          "message": "query parameter \"notifyUsers\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "POST /rest/api/3/issue/{issueIdOrKey}/transitions",
+          "message": "query parameter \"notifyUsers\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-parameter-added",
+          "severity": "info",
+          "subject": "PUT /rest/api/3/issue/{issueIdOrKey}/assignee",
+          "message": "query parameter \"notifyUsers\" was added",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "homepage": "https://platform.openai.com/docs/api-reference",
+      "specUrl": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+      "fetchedAt": "2026-12-29T14:26:15.091Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+        "fetchedAt": "2026-12-24T13:06:47.382Z",
+        "version": "2.3.0"
+      },
+      "after": {
+        "version": "2.3.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 1
+      },
+      "total": 1,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "request-property-description-changed",
+          "severity": "info",
+          "subject": "POST /audio/translations",
+          "message": "the description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X API (v2)",
+      "homepage": "https://developer.x.com/en/docs/x-api",
+      "specUrl": "https://api.twitter.com/2/openapi.json",
+      "fetchedAt": "2026-12-29T14:26:29.966Z",
+      "before": {
+        "url": "https://api.twitter.com/2/openapi.json",
+        "fetchedAt": "2026-12-28T15:24:28.469Z",
+        "version": "2.175"
+      },
+      "after": {
+        "version": "2.175"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 2
+      },
+      "total": 2,
+      "distinct": 2,
+      "changes": [
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "DELETE /2/users/{source_user_id}/following/{target_user_id}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "POST /2/users/{id}/following",
+          "message": "description changed",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

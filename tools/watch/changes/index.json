@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-27T12:33:05.184Z",
+  "generatedAt": "2026-12-29T14:26:46.439Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-29",
+      "apis": [
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 1,
+          "warning": 1,
+          "info": 6,
+          "total": 8
+        },
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 18,
+          "total": 18
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 54,
+          "total": 54
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "x",
+          "name": "X API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "apis": [
