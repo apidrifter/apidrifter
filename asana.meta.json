@@ -1,11 +1,11 @@
 {
   "id": "asana",
   "url": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
-  "fetchedAt": "2026-12-22T13:22:21.319Z",
-  "checkedAt": "2026-12-28T15:24:28.233Z",
-  "sha256": "7cb6df72f2261dc74a5d8b73ac0ccccfff04bad01c507cce996539eff6cb0824",
-  "bytes": 3697956,
-  "etag": "W/\"705dfbda579bed6a1bdc1fc20b6119ede9a2f2be6e67aee51b7f6fa779682b6b\"",
+  "fetchedAt": "2026-12-29T14:26:29.232Z",
+  "checkedAt": "2026-12-29T14:26:29.232Z",
+  "sha256": "97155926f3b8fafc27147eb698ae96c06df52a21c963b4324d796c399c162033",
+  "bytes": 3699412,
+  "etag": "W/\"66f68b01356de810bac73a990ddfe37310b2735942a7475a62da0854955d864f\"",
   "contentType": "text/plain; charset=utf-8",
   "sourceFormat": "openapi-3.0.0",
   "version": "1.0"
