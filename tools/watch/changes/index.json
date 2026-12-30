@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-29T14:26:46.439Z",
+  "generatedAt": "2026-12-30T13:33:45.654Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-30",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1467,
+          "warning": 35,
+          "info": 1608,
+          "total": 3110
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 2,
+          "info": 38,
+          "total": 40
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 7,
+          "total": 7
+        },
+        {
+          "id": "digitalocean",
+          "name": "DigitalOcean API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 62,
+          "total": 62
+        },
+        {
+          "id": "fly-machines",
+          "name": "Fly.io Machines API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "jira",
+          "name": "Jira Cloud platform REST API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "apis": [
