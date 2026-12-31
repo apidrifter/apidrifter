@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-30T13:33:45.654Z",
+  "generatedAt": "2026-12-31T13:48:21.058Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2026-12-31",
+      "apis": [
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 1618,
+          "warning": 35,
+          "info": 1688,
+          "total": 3341
+        },
+        {
+          "id": "gitea",
+          "name": "Gitea API",
+          "breaking": 1,
+          "warning": 2,
+          "info": 249,
+          "total": 252
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 6,
+          "total": 6
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo API (Codeberg)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 1,
+          "total": 1
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "apis": [
