@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /artifact-formats",
+    "method": "GET",
+    "path": "/artifact-formats",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:33.099Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /assignments",
+    "method": "GET",
+    "path": "/assignments",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:34.337Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /change-log",
+    "method": "GET",
+    "path": "/change-log",
+    "query": {},
+    "status": 500,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:35.693Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /contribution-refinement-types",
+    "method": "GET",
+    "path": "/contribution-refinement-types",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:37.254Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /contribution-refinements",
+    "method": "GET",
+    "path": "/contribution-refinements",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:38.514Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /contributions",
+    "method": "GET",
+    "path": "/contributions",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:39.783Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /credentials",
+    "method": "GET",
+    "path": "/credentials",
+    "query": {},
+    "status": 401,
+    "mediaType": "text/plain; charset=UTF-8",
+    "capturedAt": "2027-01-01T07:33:40.939Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /event-types",
+    "method": "GET",
+    "path": "/event-types",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:42.091Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /form-responses",
+    "method": "GET",
+    "path": "/form-responses",
+    "query": {},
+    "status": 401,
+    "mediaType": "text/plain; charset=UTF-8",
+    "capturedAt": "2027-01-01T07:33:43.244Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /scopes",
+    "method": "GET",
+    "path": "/scopes",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:44.397Z"
+  },
+  {
+    "index": 10,
+    "operationKey": "GET /subscription-types",
+    "method": "GET",
+    "path": "/subscription-types",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:45.725Z"
+  },
+  {
+    "index": 11,
+    "operationKey": "GET /tags",
+    "method": "GET",
+    "path": "/tags",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:47.626Z"
+  },
+  {
+    "index": 12,
+    "operationKey": "GET /tagsets",
+    "method": "GET",
+    "path": "/tagsets",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:48.850Z"
+  },
+  {
+    "index": 13,
+    "operationKey": "GET /users",
+    "method": "GET",
+    "path": "/users",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:33:50.040Z"
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /check_for_update",
+    "method": "GET",
+    "path": "/check_for_update",
+    "query": {
+      "is_testflight": "1"
+    },
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:32.909Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /get_actionable_notifications",
+    "method": "GET",
+    "path": "/get_actionable_notifications",
+    "query": {},
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:34.017Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /get_all_topics",
+    "method": "GET",
+    "path": "/get_all_topics",
+    "query": {},
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:35.116Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /get_channels",
+    "method": "GET",
+    "path": "/get_channels",
+    "query": {},
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:36.214Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /get_events",
+    "method": "GET",
+    "path": "/get_events",
+    "query": {
+      "is_filtered": "true",
+      "page": "1",
+      "page_size": "25"
+    },
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:37.343Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /get_notifications",
+    "method": "GET",
+    "path": "/get_notifications",
+    "query": {
+      "page": "1",
+      "page_size": "20"
+    },
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:38.452Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /get_settings",
+    "method": "GET",
+    "path": "/get_settings",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:39.552Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /get_suggested_follows_all",
+    "method": "GET",
+    "path": "/get_suggested_follows_all",
+    "query": {
+      "in_onboarding": "true",
+      "page": "1",
+      "page_size": "50"
+    },
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:40.657Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /get_users_for_topic",
+    "method": "GET",
+    "path": "/get_users_for_topic",
+    "query": {
+      "page": "1",
+      "page_size": "25",
+      "topic_id": "140"
+    },
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:41.768Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /get_welcome_channel",
+    "method": "GET",
+    "path": "/get_welcome_channel",
+    "query": {},
+    "status": 404,
+    "mediaType": "text/html; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:42.869Z"
+  }
+]

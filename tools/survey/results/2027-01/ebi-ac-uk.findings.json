@@ -1,0 +1,1717 @@
+[
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /activities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/activities/0/data_validity_comment"
+    },
+    "message": "response body at /activities/0/data_validity_comment: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /activities/0/data_validity_comment.",
+      "spec": "Allow null at paths[\"/activities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"activities\"].items.properties[\"data_validity_comment\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 0,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/activities",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /activities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/activities/0/pchembl_value"
+    },
+    "message": "response body at /activities/0/pchembl_value: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /activities/0/pchembl_value.",
+      "spec": "Allow null at paths[\"/activities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"activities\"].items.properties[\"pchembl_value\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 0,
+    "expected": [
+      "number"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/activities",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /activities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/activities/7/standard_relation"
+    },
+    "message": "response body at /activities/7/standard_relation: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /activities/7/standard_relation.",
+      "spec": "Allow null at paths[\"/activities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"activities\"].items.properties[\"standard_relation\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 0,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/activities",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /activities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/activities/7/standard_units"
+    },
+    "message": "response body at /activities/7/standard_units: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /activities/7/standard_units.",
+      "spec": "Allow null at paths[\"/activities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"activities\"].items.properties[\"standard_units\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 0,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/activities",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /activities",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/activities/7/standard_value"
+    },
+    "message": "response body at /activities/7/standard_value: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /activities/7/standard_value.",
+      "spec": "Allow null at paths[\"/activities\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"activities\"].items.properties[\"standard_value\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 0,
+    "expected": [
+      "number"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/activities",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /assays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/assays/0/assay_id"
+    },
+    "message": "response body at /assays/0/assay_id: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /assays/0/assay_id.",
+      "spec": "Allow null at paths[\"/assays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"assays\"].items.properties[\"assay_id\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/assays",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/alogp"
+    },
+    "message": "response body at /drugs/0/alogp: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/alogp.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"alogp\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "number"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/canonical_smiles"
+    },
+    "message": "response body at /drugs/0/canonical_smiles: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/canonical_smiles.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"canonical_smiles\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/full_mwt"
+    },
+    "message": "response body at /drugs/0/full_mwt: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/full_mwt.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"full_mwt\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "number"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/inchi_key"
+    },
+    "message": "response body at /drugs/0/inchi_key: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/inchi_key.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"inchi_key\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/kegg_cid"
+    },
+    "message": "response body at /drugs/0/kegg_cid: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/kegg_cid.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"kegg_cid\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/polar_surface_area"
+    },
+    "message": "response body at /drugs/0/polar_surface_area: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/polar_surface_area.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"polar_surface_area\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "number"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/pubchem_cid"
+    },
+    "message": "response body at /drugs/0/pubchem_cid: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/pubchem_cid.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"pubchem_cid\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/0/standard_inchi"
+    },
+    "message": "response body at /drugs/0/standard_inchi: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/0/standard_inchi.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"standard_inchi\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/1/uniprot_accession"
+    },
+    "message": "response body at /drugs/1/uniprot_accession: value is null but the schema does not allow null (and 3 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/1/uniprot_accession.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"uniprot_accession\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /drugs",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/drugs/9/chembl_id"
+    },
+    "message": "response body at /drugs/9/chembl_id: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /drugs/9/chembl_id.",
+      "spec": "Allow null at paths[\"/drugs\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"drugs\"].items.properties[\"chembl_id\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/drugs",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/description"
+    },
+    "message": "response body at /diseases/0/description: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/description.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"description\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/doid"
+    },
+    "message": "response body at /diseases/0/doid: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/doid.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"doid\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/icd9"
+    },
+    "message": "response body at /diseases/0/icd9: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/icd9.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"icd9\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/mesh"
+    },
+    "message": "response body at /diseases/0/mesh: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/mesh.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"mesh\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/ncit"
+    },
+    "message": "response body at /diseases/0/ncit: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/ncit.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"ncit\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/obo_id"
+    },
+    "message": "response body at /diseases/0/obo_id: value is null but the schema does not allow null (and 5 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/obo_id.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"obo_id\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/omim"
+    },
+    "message": "response body at /diseases/0/omim: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/omim.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"omim\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/snowmed"
+    },
+    "message": "response body at /diseases/0/snowmed: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/snowmed.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"snowmed\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/synonyms"
+    },
+    "message": "response body at /diseases/0/synonyms: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/synonyms.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"synonyms\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /efo",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/diseases/0/umls"
+    },
+    "message": "response body at /diseases/0/umls: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /diseases/0/umls.",
+      "spec": "Allow null at paths[\"/efo\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"diseases\"].items.properties[\"umls\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 3,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/efo",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /molecules",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/molecules/0/pref_name"
+    },
+    "message": "response body at /molecules/0/pref_name: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /molecules/0/pref_name.",
+      "spec": "Allow null at paths[\"/molecules\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"molecules\"].items.properties[\"pref_name\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 6,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/molecules",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/0/chromosome"
+    },
+    "message": "response body at /proteins/0/chromosome: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/0/chromosome.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"chromosome\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/0/crossreferences/go/2/evidences"
+    },
+    "message": "response body at /proteins/0/crossreferences/go/2/evidences: value is null but the schema does not allow null (and 39 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/0/crossreferences/go/2/evidences.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"crossreferences\"].properties[\"go\"].items.properties[\"evidences\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/0/features/domain/0/ftId"
+    },
+    "message": "response body at /proteins/0/features/domain/0/ftId: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/0/features/domain/0/ftId.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"features\"].properties[\"domain\"].items.properties[\"ftId\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/0/features/region/0/ftId"
+    },
+    "message": "response body at /proteins/0/features/region/0/ftId: value is null but the schema does not allow null (and 5 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/0/features/region/0/ftId.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"features\"].properties[\"region\"].items.properties[\"ftId\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/0/full_name"
+    },
+    "message": "response body at /proteins/0/full_name: value is null but the schema does not allow null (and 2 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/0/full_name.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"full_name\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /proteins",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/proteins/5/features/binding_site/0/ftId"
+    },
+    "message": "response body at /proteins/5/features/binding_site/0/ftId: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /proteins/5/features/binding_site/0/ftId.",
+      "spec": "Allow null at paths[\"/proteins\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"proteins\"].items.properties[\"features\"].properties[\"binding_site\"].items.properties[\"ftId\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 7,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/proteins",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/assay_organisms"
+    },
+    "message": "response body at /bioassays/0/bioAssay/assay_organisms: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/assay_organisms.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"assay_organisms\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/assay_type"
+    },
+    "message": "response body at /bioassays/0/bioAssay/assay_type: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/assay_type.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"assay_type\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/chembl_xref"
+    },
+    "message": "response body at /bioassays/0/bioAssay/chembl_xref: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/chembl_xref.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"chembl_xref\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/protein_name"
+    },
+    "message": "response body at /bioassays/0/bioAssay/protein_name: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/protein_name.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"protein_name\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/target_info"
+    },
+    "message": "response body at /bioassays/0/bioAssay/target_info: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/target_info.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"target_info\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/sidRelatedData/0/assay_data/0/standard_units"
+    },
+    "message": "response body at /bioassays/0/sidRelatedData/0/assay_data/0/standard_units: value is null but the schema does not allow null (and 49250 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/sidRelatedData/0/assay_data/0/standard_units.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"sidRelatedData\"].items.properties[\"assay_data\"].items.properties[\"standard_units\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/sidRelatedData/0/standard_relation"
+    },
+    "message": "response body at /bioassays/0/sidRelatedData/0/standard_relation: value is null but the schema does not allow null (and 42489 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/sidRelatedData/0/standard_relation.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"sidRelatedData\"].items.properties[\"standard_relation\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays",
+      "query": {
+        "limit": "1",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/assay_organisms"
+    },
+    "message": "response body at /bioassays/0/bioAssay/assay_organisms: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/assay_organisms.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"assay_organisms\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/assay_type"
+    },
+    "message": "response body at /bioassays/0/bioAssay/assay_type: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/assay_type.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"assay_type\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/chembl_xref"
+    },
+    "message": "response body at /bioassays/0/bioAssay/chembl_xref: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/chembl_xref.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"chembl_xref\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/protein_name"
+    },
+    "message": "response body at /bioassays/0/bioAssay/protein_name: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/protein_name.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"protein_name\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/bioAssay/target_info"
+    },
+    "message": "response body at /bioassays/0/bioAssay/target_info: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/bioAssay/target_info.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"bioAssay\"].properties[\"target_info\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/sidRelatedData/0/assay_data/0/standard_units"
+    },
+    "message": "response body at /bioassays/0/sidRelatedData/0/assay_data/0/standard_units: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/sidRelatedData/0/assay_data/0/standard_units.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"sidRelatedData\"].items.properties[\"assay_data\"].items.properties[\"standard_units\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/bioassays/sids",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/bioassays/0/sidRelatedData/0/standard_relation"
+    },
+    "message": "response body at /bioassays/0/sidRelatedData/0/standard_relation: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /bioassays/0/sidRelatedData/0/standard_relation.",
+      "spec": "Allow null at paths[\"/pubchem/bioassays/sids\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"bioassays\"].items.properties[\"sidRelatedData\"].items.properties[\"standard_relation\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/bioassays/sids",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /pubchem/substances",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/substances/0/chembl_cmpd_xref"
+    },
+    "message": "response body at /substances/0/chembl_cmpd_xref: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /substances/0/chembl_cmpd_xref.",
+      "spec": "Allow null at paths[\"/pubchem/substances\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"substances\"].items.properties[\"chembl_cmpd_xref\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 11,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/pubchem/substances",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /targets",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/targets/0/accession"
+    },
+    "message": "response body at /targets/0/accession: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /targets/0/accession.",
+      "spec": "Allow null at paths[\"/targets\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"targets\"].items.properties[\"accession\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 12,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/targets",
+      "query": {
+        "limit": "10",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json;charset=UTF-8"
+    },
+    "review": "unreviewed"
+  }
+]

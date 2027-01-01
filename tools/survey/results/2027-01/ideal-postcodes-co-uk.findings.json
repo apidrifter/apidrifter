@@ -1,0 +1,449 @@
+[
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "request-rejected-but-valid",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /addresses"
+    },
+    "message": "request to \"GET /addresses\" conformed to the spec but was rejected with 400",
+    "fix": {
+      "implementation": "Accept requests to GET /addresses that conform to the spec; this one was rejected with 400.",
+      "spec": "Document the validation GET /addresses performs (required fields, formats, constraints) so the spec reflects what is accepted."
+    },
+    "observation": 0,
+    "actual": 400,
+    "request": {
+      "method": "GET",
+      "path": "/addresses",
+      "query": {
+        "api_key": "ak_test",
+        "bias_lonlat": "-2.095,57.15,100",
+        "bias_postcode": "/addresses?postcode=SW1A2AA&q=10",
+        "bias_postcode_area": "The postcode area of SW1A 2AA and N1 6RT are SW and N respectively",
+        "bias_postcode_sector": "SW1A 2AA is SW1A 2",
+        "box": "2.095,57.15,-2.096,57.14",
+        "country": "England",
+        "filter": "line_1,line_2,line_3",
+        "lat": "51.503541",
+        "limit": "5",
+        "lon": "-0.12767",
+        "page": "0",
+        "post_town": "London",
+        "postcode": "SW1A 2AA",
+        "postcode_area": "SW",
+        "postcode_outward": "1AA",
+        "postcode_sector": "SW1A 2",
+        "postcode_type": "L",
+        "su_organisation_indicator": "Y",
+        "uprn": "100023336956"
+      },
+      "status": 400,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/licensees",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /keys/{key}/licensees\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 400) from GET /keys/{key}/licensees.",
+      "spec": "Add a \"401\" response under paths[\"/keys/{key}/licensees\"].get.responses."
+    },
+    "observation": 6,
+    "expected": [
+      "200",
+      "400"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/licensees",
+      "query": {
+        "limit": "5",
+        "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/licensees/{licensee}",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /keys/{key}/licensees/{licensee}\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 400) from GET /keys/{key}/licensees/{licensee}.",
+      "spec": "Add a \"401\" response under paths[\"/keys/{key}/licensees/{licensee}\"].get.responses."
+    },
+    "observation": 7,
+    "expected": [
+      "200",
+      "400"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/licensees/sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+      "query": {
+        "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-constraint-violation",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/lookups",
+      "part": "parameter",
+      "name": "query:end"
+    },
+    "message": "query parameter end: 1418556477882 does not fit int32",
+    "fix": {
+      "implementation": "Enforce format in the query parameter end.",
+      "spec": "Relax format at paths[\"/keys/{key}/lookups\"].get.parameters[end].schema to cover what is sent."
+    },
+    "observation": 8,
+    "expected": "int32",
+    "actual": 1418556477882,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/lookups",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-constraint-violation",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/lookups",
+      "part": "parameter",
+      "name": "query:start"
+    },
+    "message": "query parameter start: 1418556452651 does not fit int32",
+    "fix": {
+      "implementation": "Enforce format in the query parameter start.",
+      "spec": "Relax format at paths[\"/keys/{key}/lookups\"].get.parameters[start].schema to cover what is sent."
+    },
+    "observation": 8,
+    "expected": "int32",
+    "actual": 1418556452651,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/lookups",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/lookups",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /keys/{key}/lookups\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 400) from GET /keys/{key}/lookups.",
+      "spec": "Add a \"401\" response under paths[\"/keys/{key}/lookups\"].get.responses."
+    },
+    "observation": 8,
+    "expected": [
+      "200",
+      "400"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/lookups",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-constraint-violation",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/usage",
+      "part": "parameter",
+      "name": "query:end"
+    },
+    "message": "query parameter end: 1418556477882 does not fit int32",
+    "fix": {
+      "implementation": "Enforce format in the query parameter end.",
+      "spec": "Relax format at paths[\"/keys/{key}/usage\"].get.parameters[end].schema to cover what is sent."
+    },
+    "observation": 9,
+    "expected": "int32",
+    "actual": 1418556477882,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/usage",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651",
+        "tags": "foo,bar"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "input",
+    "strict": false,
+    "id": "request-constraint-violation",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/usage",
+      "part": "parameter",
+      "name": "query:start"
+    },
+    "message": "query parameter start: 1418556452651 does not fit int32",
+    "fix": {
+      "implementation": "Enforce format in the query parameter start.",
+      "spec": "Relax format at paths[\"/keys/{key}/usage\"].get.parameters[start].schema to cover what is sent."
+    },
+    "observation": 9,
+    "expected": "int32",
+    "actual": 1418556452651,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/usage",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651",
+        "tags": "foo,bar"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /keys/{key}/usage",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /keys/{key}/usage\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 400) from GET /keys/{key}/usage.",
+      "spec": "Add a \"401\" response under paths[\"/keys/{key}/usage\"].get.responses."
+    },
+    "observation": 9,
+    "expected": [
+      "200",
+      "400"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/keys/ak_test/usage",
+      "query": {
+        "end": "1418556477882",
+        "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+        "start": "1418556452651",
+        "tags": "foo,bar"
+      },
+      "status": 401,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /postcodes/{postcode}",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/limit"
+    },
+    "message": "response body at /limit: property \"limit\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"limit\" from GET /postcodes/{postcode} if it is not part of the contract.",
+      "spec": "Add \"limit\" to paths[\"/postcodes/{postcode}\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "limit",
+    "request": {
+      "method": "GET",
+      "path": "/postcodes/SW1A%202AA",
+      "query": {
+        "api_key": "ak_test",
+        "filter": "line_1,line_2,line_3",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /postcodes/{postcode}",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/page"
+    },
+    "message": "response body at /page: property \"page\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"page\" from GET /postcodes/{postcode} if it is not part of the contract.",
+      "spec": "Add \"page\" to paths[\"/postcodes/{postcode}\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "page",
+    "request": {
+      "method": "GET",
+      "path": "/postcodes/SW1A%202AA",
+      "query": {
+        "api_key": "ak_test",
+        "filter": "line_1,line_2,line_3",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-composition-violation",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /postcodes/{postcode}",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/result/0"
+    },
+    "message": "response body at /result/0: value matches 0 oneOf alternatives, expected exactly 1",
+    "fix": {
+      "implementation": "Return a value in response body at /result/0 that matches the documented alternatives.",
+      "spec": "Adjust the oneOf, anyOf, allOf or not at paths[\"/postcodes/{postcode}\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"result\"].items to describe what is returned."
+    },
+    "observation": 11,
+    "expected": 1,
+    "actual": 0,
+    "request": {
+      "method": "GET",
+      "path": "/postcodes/SW1A%202AA",
+      "query": {
+        "api_key": "ak_test",
+        "filter": "line_1,line_2,line_3",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /postcodes/{postcode}",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/total"
+    },
+    "message": "response body at /total: property \"total\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"total\" from GET /postcodes/{postcode} if it is not part of the contract.",
+      "spec": "Add \"total\" to paths[\"/postcodes/{postcode}\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "total",
+    "request": {
+      "method": "GET",
+      "path": "/postcodes/SW1A%202AA",
+      "query": {
+        "api_key": "ak_test",
+        "filter": "line_1,line_2,line_3",
+        "page": "0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  }
+]

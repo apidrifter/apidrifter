@@ -1,0 +1,94 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /v1/history",
+    "method": "GET",
+    "path": "/v1/history",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:43.796Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /v1/history/{}/audio",
+    "method": "GET",
+    "path": "/v1/history/VW7YKqPnjY4h39yTbx2L/audio",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:44.858Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /v1/user",
+    "method": "GET",
+    "path": "/v1/user",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:45.917Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /v1/user/subscription",
+    "method": "GET",
+    "path": "/v1/user/subscription",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:46.977Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /v1/voices",
+    "method": "GET",
+    "path": "/v1/voices",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:48.055Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /v1/voices/{}",
+    "method": "GET",
+    "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM",
+    "query": {
+      "with_settings": "false"
+    },
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:49.115Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /v1/voices/{}/samples/{}/audio",
+    "method": "GET",
+    "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM/samples/VW7YKqPnjY4h39yTbx2L/audio",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:50.174Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /v1/voices/{}/settings",
+    "method": "GET",
+    "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM/settings",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:51.441Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /v1/voices/settings/default",
+    "method": "GET",
+    "path": "/v1/voices/settings/default",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:52.502Z"
+  }
+]

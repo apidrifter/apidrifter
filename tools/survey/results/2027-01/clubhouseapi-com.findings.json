@@ -1,0 +1,287 @@
+[
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_actionable_notifications",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_actionable_notifications\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_actionable_notifications.",
+      "spec": "Add a \"404\" response under paths[\"/get_actionable_notifications\"].get.responses."
+    },
+    "observation": 1,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_actionable_notifications",
+      "query": {},
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_all_topics",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_all_topics\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_all_topics.",
+      "spec": "Add a \"404\" response under paths[\"/get_all_topics\"].get.responses."
+    },
+    "observation": 2,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_all_topics",
+      "query": {},
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_channels",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_channels\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_channels.",
+      "spec": "Add a \"404\" response under paths[\"/get_channels\"].get.responses."
+    },
+    "observation": 3,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_channels",
+      "query": {},
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_events",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_events\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_events.",
+      "spec": "Add a \"404\" response under paths[\"/get_events\"].get.responses."
+    },
+    "observation": 4,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_events",
+      "query": {
+        "is_filtered": "true",
+        "page": "1",
+        "page_size": "25"
+      },
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_notifications",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_notifications\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_notifications.",
+      "spec": "Add a \"404\" response under paths[\"/get_notifications\"].get.responses."
+    },
+    "observation": 5,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_notifications",
+      "query": {
+        "page": "1",
+        "page_size": "20"
+      },
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_settings",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /get_settings\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_settings.",
+      "spec": "Add a \"401\" response under paths[\"/get_settings\"].get.responses."
+    },
+    "observation": 6,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/get_settings",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_suggested_follows_all",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /get_suggested_follows_all\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_suggested_follows_all.",
+      "spec": "Add a \"401\" response under paths[\"/get_suggested_follows_all\"].get.responses."
+    },
+    "observation": 7,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/get_suggested_follows_all",
+      "query": {
+        "in_onboarding": "true",
+        "page": "1",
+        "page_size": "50"
+      },
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_users_for_topic",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_users_for_topic\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_users_for_topic.",
+      "spec": "Add a \"404\" response under paths[\"/get_users_for_topic\"].get.responses."
+    },
+    "observation": 8,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_users_for_topic",
+      "query": {
+        "page": "1",
+        "page_size": "25",
+        "topic_id": "140"
+      },
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /get_welcome_channel",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /get_welcome_channel\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /get_welcome_channel.",
+      "spec": "Add a \"404\" response under paths[\"/get_welcome_channel\"].get.responses."
+    },
+    "observation": 9,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/get_welcome_channel",
+      "query": {},
+      "status": 404,
+      "mediaType": "text/html; charset=utf-8"
+    },
+    "review": "unreviewed"
+  }
+]

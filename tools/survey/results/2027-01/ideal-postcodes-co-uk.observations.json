@@ -1,0 +1,189 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /addresses",
+    "method": "GET",
+    "path": "/addresses",
+    "query": {
+      "api_key": "ak_test",
+      "bias_lonlat": "-2.095,57.15,100",
+      "bias_postcode": "/addresses?postcode=SW1A2AA&q=10",
+      "bias_postcode_area": "The postcode area of SW1A 2AA and N1 6RT are SW and N respectively",
+      "bias_postcode_sector": "SW1A 2AA is SW1A 2",
+      "box": "2.095,57.15,-2.096,57.14",
+      "country": "England",
+      "filter": "line_1,line_2,line_3",
+      "lat": "51.503541",
+      "limit": "5",
+      "lon": "-0.12767",
+      "page": "0",
+      "post_town": "London",
+      "postcode": "SW1A 2AA",
+      "postcode_area": "SW",
+      "postcode_outward": "1AA",
+      "postcode_sector": "SW1A 2",
+      "postcode_type": "L",
+      "su_organisation_indicator": "Y",
+      "uprn": "100023336956"
+    },
+    "status": 400,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:18.717Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /autocomplete/addresses",
+    "method": "GET",
+    "path": "/autocomplete/addresses",
+    "query": {
+      "api_key": "ak_test",
+      "bias_ip": "true",
+      "bias_lonlat": "-2.095,57.15,100",
+      "bias_postcode": "/addresses?postcode=SW1A2AA&q=10",
+      "bias_postcode_area": "The postcode area of SW1A 2AA and N1 6RT are SW and N respectively",
+      "bias_postcode_sector": "SW1A 2AA is SW1A 2",
+      "box": "2.095,57.15,-2.096,57.14",
+      "country": "England",
+      "limit": "5",
+      "post_town": "London",
+      "postcode": "SW1A 2AA",
+      "postcode_area": "SW",
+      "postcode_outward": "1AA",
+      "postcode_sector": "SW1A 2",
+      "postcode_type": "L",
+      "su_organisation_indicator": "Y",
+      "uprn": "100023336956"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:19.913Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /keys/{}",
+    "method": "GET",
+    "path": "/keys/ak_test",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:21.103Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /keys/{}/configs",
+    "method": "GET",
+    "path": "/keys/ak_test/configs",
+    "query": {
+      "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:22.260Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /keys/{}/configs/{}",
+    "method": "GET",
+    "path": "/keys/ak_test/configs/idpc-be",
+    "query": {},
+    "status": 404,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:23.415Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /keys/{}/details",
+    "method": "GET",
+    "path": "/keys/ak_test/details",
+    "query": {
+      "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:24.581Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /keys/{}/licensees",
+    "method": "GET",
+    "path": "/keys/ak_test/licensees",
+    "query": {
+      "limit": "5",
+      "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:25.732Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /keys/{}/licensees/{}",
+    "method": "GET",
+    "path": "/keys/ak_test/licensees/sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+    "query": {
+      "user_token": "uk_B59ScW1p1HHouf1VqclEPZUx"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:27.335Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /keys/{}/lookups",
+    "method": "GET",
+    "path": "/keys/ak_test/lookups",
+    "query": {
+      "end": "1418556477882",
+      "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+      "start": "1418556452651"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:28.485Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /keys/{}/usage",
+    "method": "GET",
+    "path": "/keys/ak_test/usage",
+    "query": {
+      "end": "1418556477882",
+      "licensee": "sk_hk71kco54zGSGvF9eXXrvvnMOLLNh",
+      "start": "1418556452651",
+      "tags": "foo,bar"
+    },
+    "status": 401,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:29.643Z"
+  },
+  {
+    "index": 10,
+    "operationKey": "GET /places",
+    "method": "GET",
+    "path": "/places",
+    "query": {
+      "api_key": "ak_test",
+      "bias_country_iso": "GBR",
+      "bias_ip": "true",
+      "bias_lonlat": "-2.095,57.15,100",
+      "country_iso": "GBR"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:30.799Z"
+  },
+  {
+    "index": 11,
+    "operationKey": "GET /postcodes/{}",
+    "method": "GET",
+    "path": "/postcodes/SW1A%202AA",
+    "query": {
+      "api_key": "ak_test",
+      "filter": "line_1,line_2,line_3",
+      "page": "0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:35:31.960Z"
+  }
+]

@@ -1,0 +1,66 @@
+---
+title: "We checked 9 public APIs against their own OpenAPI specs. 7 had hard mismatches."
+description: "Read-only survey, 2027-01: 9 public APIs from the apis.guru directory checked against their own OpenAPI specs. 7 had hard mismatches, all reproducible."
+date: 2027-01-01
+shortTitle: "9 public APIs vs their specs: 7 drifted (2027-01)"
+survey: true
+draft: true
+month: "2027-01"
+---
+
+Every month we pick public APIs from the [apis.guru](https://apis.guru) directory that publish their own OpenAPI document, send one read-only request per operation with no credentials, and compare what comes back to what the document says. This is the 2027-01 run: 9 APIs, 104 requests, 56 successful responses.
+
+The short answer: 7 of the 9 returned at least one successful response that a client generated from their own spec would choke on.
+
+## What we counted, and what we did not
+
+A finding only counts as **hard** when a typed client generated from the spec would break on it: a field with the wrong type, a required field missing, a field present where the schema forbids unknown fields, a null where the schema does not allow null, or a success response in a media type the spec does not list. Nothing else is in the headline number.
+
+Reported separately and kept out of it: undocumented extra fields (a documentation gap, not a violation), undocumented error statuses (we sent no credentials, so 401, 403 and 429 are expected), and our own input mistakes, which are labeled as such.
+
+## Results
+
+The table is generated from the survey data. Each row links to the full findings, where every finding carries the exact request we sent, the status we got, the location in the response body, and two suggested fixes: one if the spec is the source of truth, one if the implementation is.
+
+<SurveyTable />
+
+## The ones worth reading
+
+**CROssBAR Data API (ebi.ac.uk)**, 49 hard violations in 13 successful responses. First one: `GET /activities`, response body at /activities/0/data\_validity\_comment: value is null but the schema does not allow null (and 8 more like it). If the spec is right: Return a non-null value in response body at /activities/0/data\_validity\_comment. If the implementation is right: Allow null at paths\["/activities"\].get.responses\["200"\].content\["application/json"\].schema.properties\["activities"\].items.properties\["data\_validity\_comment"\] (add "null" to type, or nullable: true in OpenAPI 3.0).
+
+**BC Gov News API Service 1.0 (gov.bc.ca)**, 30 hard violations in 8 successful responses. First one: `GET /api/Home`, response body at /liveWebcastFlashMediaManifestUrl: value is null but the schema does not allow null. If the spec is right: Return a non-null value in response body at /liveWebcastFlashMediaManifestUrl. If the implementation is right: Allow null at paths\["/api/Home"\].get.responses\["200"\].content\["application/json"\].schema.properties\["liveWebcastFlashMediaManifestUrl"\] (add "null" to type, or nullable: true in OpenAPI 3.0).
+
+**U.S. EPA Enforcement and Compliance History Online (ECHO) - All Data (epa.gov)**, 19 hard violations in 2 successful responses. First one: `GET /echo_rest_services.get_facilities`, response body at /Results/BadSystemIDs: required property "BadSystemIDs" is missing. If the spec is right: Include "BadSystemIDs" in the 200 response of GET /echo\_rest\_services.get\_facilities. If the implementation is right: Remove "BadSystemIDs" from required at paths\["/echo\_rest\_services.get\_facilities"\].get.responses\["200"\].content\["application/json"\].schema.properties\["Results"\]. Other hard finding types: `response-null-not-allowed`.
+
+**Contribly (contribly.com)**, 9 hard violations in 11 successful responses. First one: `GET /assignments`, response body at /0/callToAction: value is null but the schema does not allow null (and 19 more like it). If the spec is right: Return a non-null value in response body at /0/callToAction. If the implementation is right: Allow null at paths\["/assignments"\].get.responses\["200"\].content\["application/json"\].schema.items.properties\["callToAction"\] (add "null" to type, or nullable: true in OpenAPI 3.0).
+
+**ElevenLabs API Documentation (elevenlabs.io)**, 7 hard violations in 2 successful responses. First one: `GET /v1/voices`, response body at /voices/0/fine\_tuning/fine\_tuning\_requested: required property "fine\_tuning\_requested" is missing (and 20 more like it). If the spec is right: Include "fine\_tuning\_requested" in the 200 response of GET /v1/voices. If the implementation is right: Remove "fine\_tuning\_requested" from required at paths\["/v1/voices"\].get.responses\["200"\].content\["application/json"\].schema.properties\["voices"\].items.properties\["fine\_tuning"\]. Other hard finding types: `response-null-not-allowed`.
+
+**Zalando Shop (zalando.com)**, 7 hard violations in 7 successful responses. First one: `GET /article-reviews`, media type "text/html" is not documented for the 200 response. If the spec is right: Return one of application/json from GET /article-reviews. If the implementation is right: Add "text/html" under paths\["/article-reviews"\].get.responses\["200"\].content.
+
+**PeerTube (cpy.re)**, 3 hard violations in 8 successful responses. First one: `GET /api/v1/accounts`, the response body: expected "array" but got object. If the spec is right: Return "array" in the response body. If the implementation is right: Change the type at paths\["/api/v1/accounts"\].get.responses\["200"\].content\["application/json"\].schema to "object".
+
+**Clubhouse API (clubhouseapi.com)** returned 1 successful responses in 10 requests and no hard violations.
+
+**API Reference - Ideal Postcodes (ideal-postcodes.co.uk)** returned 4 successful responses in 12 requests and no hard violations.
+
+## What this does and does not show
+
+It shows that published specs and live behavior disagree often enough that checking is worth automating, and that the disagreements are the kind that break real clients. It does not show a rate: 9 APIs chosen because they publish a spec, one request per operation, read-only, no credentials, is a sample, not a measurement.
+
+## Method
+
+- Candidates come from the apis.guru directory, selected deterministically for the month: a JSON spec, an https base URL, no cloud vendors, no API already surveyed, and at least three GET operations that need no credentials and whose required parameters have examples in the spec.
+- The spec checked is the apis.guru mirror of the provider's document, so a finding can reflect a stale mirror rather than a stale spec. The mirror date is in each API's reviewer note.
+- One `GET` per operation, values from the spec's own examples and defaults only, a delay between requests, a User-Agent naming the survey, one polite retry on 429, and a request budget of at most 25 per API.
+- Swagger 2.0 documents were converted to OpenAPI 3 before checking.
+- Every request, status and finding is in the repository under `tools/survey/results/2027-01/`. The tool, the runner and the candidate list are open source, so anyone can rerun it.
+
+If you maintain one of these APIs and a finding is wrong, we want to know. If it is right, a pull request on the spec is welcome.
+
+## Reviewer notes
+
+- TODO: verify the first hard finding of each API by hand with the curl command on its page; remove any API where the validator was wrong (delete its entry from `tools/survey/results/2027-01/targets.json`, its two JSON files, and its row in `summary.json`).
+- TODO: for each API that stays, replace the automated reviewer note in `summary.json` with what you confirmed.
+- TODO: rewrite the headline and the title if the numbers changed, then set `draft: false` and delete this section.
+- Dropped before the table because no request succeeded (status counts in brackets): `dnd5eapi-co` \{"301":25\}, `twitter-com-legacy` \{"400":19,"404":3,"410":3\}, `reverb-com` \{"400":15,"404":4,"406":2\}, `mermade-org-uk-openapi-converter` \{"404":4\}, `watchful-li` \{"301":14\}, `telematicssdk-com` \{"401":8,"404":1\}.

@@ -1,0 +1,1182 @@
+[
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/FacebookPosts/ByUri",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /api/FacebookPosts/ByUri\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/FacebookPosts/ByUri.",
+      "spec": "Add a \"404\" response under paths[\"/api/FacebookPosts/ByUri\"].get.responses."
+    },
+    "observation": 0,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/api/FacebookPosts/ByUri",
+      "query": {
+        "api-version": "1.0",
+        "uri": ""
+      },
+      "status": 404,
+      "mediaType": null
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Home",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/granville"
+    },
+    "message": "response body at /granville: property \"granville\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"granville\" from GET /api/Home if it is not part of the contract.",
+      "spec": "Add \"granville\" to paths[\"/api/Home\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 1,
+    "actual": "granville",
+    "request": {
+      "method": "GET",
+      "path": "/api/Home",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Home",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/liveWebcastFlashMediaManifestUrl"
+    },
+    "message": "response body at /liveWebcastFlashMediaManifestUrl: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /liveWebcastFlashMediaManifestUrl.",
+      "spec": "Allow null at paths[\"/api/Home\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"liveWebcastFlashMediaManifestUrl\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Home",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Home",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/liveWebcastM3uPlaylist"
+    },
+    "message": "response body at /liveWebcastM3uPlaylist: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /liveWebcastM3uPlaylist.",
+      "spec": "Allow null at paths[\"/api/Home\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"liveWebcastM3uPlaylist\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Home",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Home",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/name"
+    },
+    "message": "response body at /name: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /name.",
+      "spec": "Allow null at paths[\"/api/Home\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"name\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 1,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Home",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/childMinistryKey"
+    },
+    "message": "response body at /0/childMinistryKey: value is null but the schema does not allow null (and 31 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/childMinistryKey.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"childMinistryKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/childMinistryKeys"
+    },
+    "message": "response body at /0/childMinistryKeys: property \"childMinistryKeys\" is not documented (and 36 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"childMinistryKeys\" from GET /api/Ministries if it is not part of the contract.",
+      "spec": "Add \"childMinistryKeys\" to paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties."
+    },
+    "observation": 2,
+    "actual": "childMinistryKeys",
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/contactUser"
+    },
+    "message": "response body at /0/contactUser: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/contactUser.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"contactUser\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "object"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/displayAdditionalName"
+    },
+    "message": "response body at /0/displayAdditionalName: value is null but the schema does not allow null (and 36 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/displayAdditionalName.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"displayAdditionalName\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/parentMinistryKey"
+    },
+    "message": "response body at /0/parentMinistryKey: value is null but the schema does not allow null (and 30 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/parentMinistryKey.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"parentMinistryKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/secondContactUser"
+    },
+    "message": "response body at /0/secondContactUser: value is null but the schema does not allow null (and 12 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/secondContactUser.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"secondContactUser\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "object"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/audioUri"
+    },
+    "message": "response body at /3/audioUri: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/audioUri.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"audioUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/featurePostKey"
+    },
+    "message": "response body at /3/featurePostKey: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/featurePostKey.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"featurePostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/flickrUri"
+    },
+    "message": "response body at /3/flickrUri: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/flickrUri.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"flickrUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/ministryUrl"
+    },
+    "message": "response body at /3/ministryUrl: value is null but the schema does not allow null (and 9 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/ministryUrl.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"ministryUrl\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/topPostKey"
+    },
+    "message": "response body at /3/topPostKey: value is null but the schema does not allow null (and 6 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/topPostKey.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"topPostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Ministries",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/3/youtubeUri"
+    },
+    "message": "response body at /3/youtubeUri: value is null but the schema does not allow null (and 7 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /3/youtubeUri.",
+      "spec": "Allow null at paths[\"/api/Ministries\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"youtubeUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 2,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Ministries",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "server",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Posts",
+      "part": "response",
+      "name": "500"
+    },
+    "message": "status 500 is not documented for \"GET /api/Posts\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/Posts.",
+      "spec": "Add a \"500\" response under paths[\"/api/Posts\"].get.responses."
+    },
+    "observation": 4,
+    "expected": [
+      "200"
+    ],
+    "actual": 500,
+    "request": {
+      "method": "GET",
+      "path": "/api/Posts",
+      "query": {
+        "api-version": "1.0",
+        "postKeys": ""
+      },
+      "status": 500,
+      "mediaType": null
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Sectors",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/1/audioUri"
+    },
+    "message": "response body at /1/audioUri: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /1/audioUri.",
+      "spec": "Allow null at paths[\"/api/Sectors\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"audioUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 6,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Sectors",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Sectors",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/1/flickrUri"
+    },
+    "message": "response body at /1/flickrUri: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /1/flickrUri.",
+      "spec": "Allow null at paths[\"/api/Sectors\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"flickrUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 6,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Sectors",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Sectors",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/1/youtubeUri"
+    },
+    "message": "response body at /1/youtubeUri: value is null but the schema does not allow null",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /1/youtubeUri.",
+      "spec": "Allow null at paths[\"/api/Sectors\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"youtubeUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 6,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Sectors",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Services",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /api/Services\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/Services.",
+      "spec": "Add a \"404\" response under paths[\"/api/Services\"].get.responses."
+    },
+    "observation": 7,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/api/Services",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 404,
+      "mediaType": null
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Slides",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/facebookPostUri"
+    },
+    "message": "response body at /0/facebookPostUri: value is null but the schema does not allow null (and 4 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/facebookPostUri.",
+      "spec": "Allow null at paths[\"/api/Slides\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"facebookPostUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 8,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Slides",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/audioUri"
+    },
+    "message": "response body at /0/audioUri: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/audioUri.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"audioUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/featurePostKey"
+    },
+    "message": "response body at /0/featurePostKey: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/featurePostKey.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"featurePostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/flickrUri"
+    },
+    "message": "response body at /0/flickrUri: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/flickrUri.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"flickrUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/topPostKey"
+    },
+    "message": "response body at /0/topPostKey: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/topPostKey.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"topPostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/twitterFeedUsername"
+    },
+    "message": "response body at /0/twitterFeedUsername: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/twitterFeedUsername.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"twitterFeedUsername\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Tags",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/youtubeUri"
+    },
+    "message": "response body at /0/youtubeUri: value is null but the schema does not allow null (and 8 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/youtubeUri.",
+      "spec": "Allow null at paths[\"/api/Tags\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"youtubeUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 9,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Tags",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/audioUri"
+    },
+    "message": "response body at /0/audioUri: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/audioUri.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"audioUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/featurePostKey"
+    },
+    "message": "response body at /0/featurePostKey: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/featurePostKey.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"featurePostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/flickrUri"
+    },
+    "message": "response body at /0/flickrUri: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/flickrUri.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"flickrUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/topPostKey"
+    },
+    "message": "response body at /0/topPostKey: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/topPostKey.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"topPostKey\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/twitterFeedUsername"
+    },
+    "message": "response body at /0/twitterFeedUsername: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/twitterFeedUsername.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"twitterFeedUsername\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/Themes",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/0/youtubeUri"
+    },
+    "message": "response body at /0/youtubeUri: value is null but the schema does not allow null (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /0/youtubeUri.",
+      "spec": "Allow null at paths[\"/api/Themes\"].get.responses[\"200\"].content[\"application/json\"].schema.items.properties[\"youtubeUri\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 10,
+    "expected": [
+      "string"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/api/Themes",
+      "query": {
+        "api-version": "1.0"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  }
+]

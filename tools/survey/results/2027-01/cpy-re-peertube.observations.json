@@ -1,0 +1,297 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /api/v1/abuses",
+    "method": "GET",
+    "path": "/api/v1/abuses",
+    "query": {
+      "count": "15"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:34.819Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /api/v1/abuses/{}/messages",
+    "method": "GET",
+    "path": "/api/v1/abuses/42/messages",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:35.981Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /api/v1/accounts",
+    "method": "GET",
+    "path": "/api/v1/accounts",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:37.227Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /api/v1/accounts/{}",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org",
+    "query": {},
+    "status": 404,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:38.390Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /api/v1/accounts/{}/followers",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/followers",
+    "query": {
+      "count": "15"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:39.551Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /api/v1/accounts/{}/ratings",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/ratings",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:40.712Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /api/v1/accounts/{}/video-channel-syncs",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-channel-syncs",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:41.873Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /api/v1/accounts/{}/video-channels",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-channels",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 404,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:43.036Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /api/v1/accounts/{}/video-playlists",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-playlists",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 404,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:44.199Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /api/v1/accounts/{}/videos",
+    "method": "GET",
+    "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/videos",
+    "query": {
+      "count": "15",
+      "skipCount": "false"
+    },
+    "status": 404,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:45.360Z"
+  },
+  {
+    "index": 10,
+    "operationKey": "GET /api/v1/blocklist/status",
+    "method": "GET",
+    "path": "/api/v1/blocklist/status",
+    "query": {
+      "accounts": [
+        "goofy@example.com",
+        "donald@example.com"
+      ],
+      "hosts": [
+        "example.com"
+      ]
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:46.523Z"
+  },
+  {
+    "index": 11,
+    "operationKey": "GET /api/v1/config",
+    "method": "GET",
+    "path": "/api/v1/config",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:47.722Z"
+  },
+  {
+    "index": 12,
+    "operationKey": "GET /api/v1/config/about",
+    "method": "GET",
+    "path": "/api/v1/config/about",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:48.888Z"
+  },
+  {
+    "index": 13,
+    "operationKey": "GET /api/v1/config/custom",
+    "method": "GET",
+    "path": "/api/v1/config/custom",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:50.049Z"
+  },
+  {
+    "index": 14,
+    "operationKey": "GET /api/v1/custom-pages/homepage/instance",
+    "method": "GET",
+    "path": "/api/v1/custom-pages/homepage/instance",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:51.210Z"
+  },
+  {
+    "index": 15,
+    "operationKey": "GET /api/v1/oauth-clients/local",
+    "method": "GET",
+    "path": "/api/v1/oauth-clients/local",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:52.371Z"
+  },
+  {
+    "index": 16,
+    "operationKey": "GET /api/v1/plugins",
+    "method": "GET",
+    "path": "/api/v1/plugins",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:53.531Z"
+  },
+  {
+    "index": 17,
+    "operationKey": "GET /api/v1/plugins/{}",
+    "method": "GET",
+    "path": "/api/v1/plugins/peertube-plugin-auth-ldap",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:54.692Z"
+  },
+  {
+    "index": 18,
+    "operationKey": "GET /api/v1/plugins/{}/public-settings",
+    "method": "GET",
+    "path": "/api/v1/plugins/peertube-plugin-auth-ldap/public-settings",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:55.853Z"
+  },
+  {
+    "index": 19,
+    "operationKey": "GET /api/v1/plugins/{}/registered-settings",
+    "method": "GET",
+    "path": "/api/v1/plugins/peertube-plugin-auth-ldap/registered-settings",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:57.014Z"
+  },
+  {
+    "index": 20,
+    "operationKey": "GET /api/v1/plugins/available",
+    "method": "GET",
+    "path": "/api/v1/plugins/available",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:58.175Z"
+  },
+  {
+    "index": 21,
+    "operationKey": "GET /api/v1/server/audit-logs",
+    "method": "GET",
+    "path": "/api/v1/server/audit-logs",
+    "query": {},
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:31:59.335Z"
+  },
+  {
+    "index": 22,
+    "operationKey": "GET /api/v1/server/blocklist/accounts",
+    "method": "GET",
+    "path": "/api/v1/server/blocklist/accounts",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:32:00.496Z"
+  },
+  {
+    "index": 23,
+    "operationKey": "GET /api/v1/server/blocklist/servers",
+    "method": "GET",
+    "path": "/api/v1/server/blocklist/servers",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 401,
+    "mediaType": "application/problem+json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:32:01.657Z"
+  },
+  {
+    "index": 24,
+    "operationKey": "GET /api/v1/server/followers",
+    "method": "GET",
+    "path": "/api/v1/server/followers",
+    "query": {
+      "count": "15",
+      "sort": "-createdAt"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:32:02.963Z"
+  }
+]

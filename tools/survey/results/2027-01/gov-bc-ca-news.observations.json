@@ -1,0 +1,136 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /api/FacebookPosts/ByUri",
+    "method": "GET",
+    "path": "/api/FacebookPosts/ByUri",
+    "query": {
+      "api-version": "1.0",
+      "uri": ""
+    },
+    "status": 404,
+    "mediaType": null,
+    "capturedAt": "2027-01-01T07:32:57.422Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /api/Home",
+    "method": "GET",
+    "path": "/api/Home",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:32:58.475Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /api/Ministries",
+    "method": "GET",
+    "path": "/api/Ministries",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:32:59.569Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /api/Newsletters",
+    "method": "GET",
+    "path": "/api/Newsletters",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:00.611Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /api/Posts",
+    "method": "GET",
+    "path": "/api/Posts",
+    "query": {
+      "api-version": "1.0",
+      "postKeys": ""
+    },
+    "status": 500,
+    "mediaType": null,
+    "capturedAt": "2027-01-01T07:33:01.809Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /api/ResourceLinks",
+    "method": "GET",
+    "path": "/api/ResourceLinks",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:02.845Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /api/Sectors",
+    "method": "GET",
+    "path": "/api/Sectors",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:03.882Z"
+  },
+  {
+    "index": 7,
+    "operationKey": "GET /api/Services",
+    "method": "GET",
+    "path": "/api/Services",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 404,
+    "mediaType": null,
+    "capturedAt": "2027-01-01T07:33:04.917Z"
+  },
+  {
+    "index": 8,
+    "operationKey": "GET /api/Slides",
+    "method": "GET",
+    "path": "/api/Slides",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:06.140Z"
+  },
+  {
+    "index": 9,
+    "operationKey": "GET /api/Tags",
+    "method": "GET",
+    "path": "/api/Tags",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:07.267Z"
+  },
+  {
+    "index": 10,
+    "operationKey": "GET /api/Themes",
+    "method": "GET",
+    "path": "/api/Themes",
+    "query": {
+      "api-version": "1.0"
+    },
+    "status": 200,
+    "mediaType": "application/json; charset=utf-8",
+    "capturedAt": "2027-01-01T07:33:08.304Z"
+  }
+]
