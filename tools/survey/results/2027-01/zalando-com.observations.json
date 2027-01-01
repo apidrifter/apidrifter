@@ -1,0 +1,74 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /article-reviews",
+    "method": "GET",
+    "path": "/article-reviews",
+    "query": {
+      "sort": "newest"
+    },
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:04.373Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /articles",
+    "method": "GET",
+    "path": "/articles",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:05.596Z"
+  },
+  {
+    "index": 2,
+    "operationKey": "GET /brands",
+    "method": "GET",
+    "path": "/brands",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:06.602Z"
+  },
+  {
+    "index": 3,
+    "operationKey": "GET /categories",
+    "method": "GET",
+    "path": "/categories",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:07.608Z"
+  },
+  {
+    "index": 4,
+    "operationKey": "GET /domains",
+    "method": "GET",
+    "path": "/domains",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:08.612Z"
+  },
+  {
+    "index": 5,
+    "operationKey": "GET /facets",
+    "method": "GET",
+    "path": "/facets",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:09.830Z"
+  },
+  {
+    "index": 6,
+    "operationKey": "GET /filters",
+    "method": "GET",
+    "path": "/filters",
+    "query": {},
+    "status": 200,
+    "mediaType": "text/html",
+    "capturedAt": "2027-01-01T07:36:10.835Z"
+  }
+]

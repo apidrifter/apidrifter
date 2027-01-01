@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2027-01-01T07:36:11.047Z",
+  "month": "2027-01",
+  "totals": {
+    "apis": 9,
+    "withBody": 7,
+    "withHard": 7,
+    "body": 265,
+    "hard": 124,
+    "media": 7,
+    "errors": 40,
+    "server": 2,
+    "input": 4
+  },
+  "apis": [
+    {
+      "id": "cpy-re-peertube",
+      "name": "PeerTube (cpy.re)",
+      "spec": "https://api.apis.guru/v2/specs/cpy.re/peertube/5.1.0/openapi.json",
+      "baseUrl": "https://peertube2.cpy.re",
+      "specFormat": "openapi-3",
+      "operations": 186,
+      "sent": 25,
+      "ok": 8,
+      "observed": 25,
+      "counts": {
+        "body": 72,
+        "hard": 3,
+        "media": 0,
+        "errors": 16,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2023-03-06. 26 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:31:34.819Z"
+    },
+    {
+      "id": "gov-bc-ca-news",
+      "name": "BC Gov News API Service 1.0 (gov.bc.ca)",
+      "spec": "https://api.apis.guru/v2/specs/gov.bc.ca/news/1.0/openapi.json",
+      "baseUrl": "https://news.api.gov.bc.ca",
+      "specFormat": "openapi-3",
+      "operations": 27,
+      "sent": 11,
+      "ok": 8,
+      "observed": 11,
+      "counts": {
+        "body": 32,
+        "hard": 30,
+        "media": 0,
+        "errors": 2,
+        "server": 1,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-06-21. 16 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:32:57.422Z"
+    },
+    {
+      "id": "contribly-com",
+      "name": "Contribly (contribly.com)",
+      "spec": "https://api.apis.guru/v2/specs/contribly.com/1.0.0/openapi.json",
+      "baseUrl": "https://api.contribly.com/1",
+      "specFormat": "openapi-3",
+      "operations": 44,
+      "sent": 14,
+      "ok": 11,
+      "observed": 14,
+      "counts": {
+        "body": 51,
+        "hard": 9,
+        "media": 0,
+        "errors": 1,
+        "server": 1,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2023-03-06. 12 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:33:33.099Z"
+    },
+    {
+      "id": "ebi-ac-uk",
+      "name": "CROssBAR Data API (ebi.ac.uk)",
+      "spec": "https://api.apis.guru/v2/specs/ebi.ac.uk/1.0/swagger.json",
+      "baseUrl": "https://www.ebi.ac.uk/Tools/crossbar",
+      "specFormat": "swagger-2.0",
+      "operations": 13,
+      "sent": 13,
+      "ok": 13,
+      "observed": 13,
+      "counts": {
+        "body": 49,
+        "hard": 49,
+        "media": 0,
+        "errors": 0,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-06-21.",
+      "ranAt": "2027-01-01T07:34:13.887Z"
+    },
+    {
+      "id": "epa-gov-echo",
+      "name": "U.S. EPA Enforcement and Compliance History Online (ECHO) - All Data (epa.gov)",
+      "spec": "https://api.apis.guru/v2/specs/epa.gov/echo/2019.10.15/swagger.json",
+      "baseUrl": "https://echodata.epa.gov/echo",
+      "specFormat": "swagger-2.0",
+      "operations": 16,
+      "sent": 3,
+      "ok": 2,
+      "observed": 2,
+      "counts": {
+        "body": 20,
+        "hard": 19,
+        "media": 0,
+        "errors": 0,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-07-05. 5 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:34:43.658Z"
+    },
+    {
+      "id": "ideal-postcodes-co-uk",
+      "name": "API Reference - Ideal Postcodes (ideal-postcodes.co.uk)",
+      "spec": "https://api.apis.guru/v2/specs/ideal-postcodes.co.uk/3.7.0/openapi.json",
+      "baseUrl": "https://api.ideal-postcodes.co.uk/v1",
+      "specFormat": "openapi-3",
+      "operations": 26,
+      "sent": 12,
+      "ok": 4,
+      "observed": 12,
+      "counts": {
+        "body": 4,
+        "hard": 0,
+        "media": 0,
+        "errors": 5,
+        "server": 0,
+        "input": 4
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2023-03-06. 7 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:35:18.717Z"
+    },
+    {
+      "id": "clubhouseapi-com",
+      "name": "Clubhouse API (clubhouseapi.com)",
+      "spec": "https://api.apis.guru/v2/specs/clubhouseapi.com/1/openapi.json",
+      "baseUrl": "https://www.clubhouseapi.com/api",
+      "specFormat": "openapi-3",
+      "operations": 41,
+      "sent": 10,
+      "ok": 1,
+      "observed": 10,
+      "counts": {
+        "body": 0,
+        "hard": 0,
+        "media": 0,
+        "errors": 9,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2021-06-21.",
+      "ranAt": "2027-01-01T07:35:32.909Z"
+    },
+    {
+      "id": "elevenlabs-io",
+      "name": "ElevenLabs API Documentation (elevenlabs.io)",
+      "spec": "https://api.apis.guru/v2/specs/elevenlabs.io/1.0/openapi.json",
+      "baseUrl": "https://api.elevenlabs.io",
+      "specFormat": "openapi-3",
+      "operations": 19,
+      "sent": 9,
+      "ok": 2,
+      "observed": 9,
+      "counts": {
+        "body": 37,
+        "hard": 7,
+        "media": 0,
+        "errors": 7,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2023-04-12.",
+      "ranAt": "2027-01-01T07:35:43.796Z"
+    },
+    {
+      "id": "zalando-com",
+      "name": "Zalando Shop (zalando.com)",
+      "spec": "https://api.apis.guru/v2/specs/zalando.com/v1.0/swagger.json",
+      "baseUrl": "https://api.zalando.com",
+      "specFormat": "swagger-2.0",
+      "operations": 20,
+      "sent": 7,
+      "ok": 7,
+      "observed": 7,
+      "counts": {
+        "body": 0,
+        "hard": 7,
+        "media": 7,
+        "errors": 0,
+        "server": 0,
+        "input": 0
+      },
+      "note": "Unreviewed, automated run. Spec is the apis.guru mirror updated 2018-09-27. 13 operations skipped for lack of example values.",
+      "ranAt": "2027-01-01T07:36:04.373Z"
+    }
+  ]
+}

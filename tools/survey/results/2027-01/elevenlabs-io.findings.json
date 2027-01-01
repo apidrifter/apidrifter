@@ -1,0 +1,1306 @@
+[
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/history",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/history\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/history.",
+      "spec": "Add a \"401\" response under paths[\"/v1/history\"].get.responses."
+    },
+    "observation": 0,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/history",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/history/{history_item_id}/audio",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/history/{history_item_id}/audio\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/history/{history_item_id}/audio.",
+      "spec": "Add a \"401\" response under paths[\"/v1/history/{history_item_id}/audio\"].get.responses."
+    },
+    "observation": 1,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/history/VW7YKqPnjY4h39yTbx2L/audio",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/user",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/user\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/user.",
+      "spec": "Add a \"401\" response under paths[\"/v1/user\"].get.responses."
+    },
+    "observation": 2,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/user",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/user/subscription",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/user/subscription\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/user/subscription.",
+      "spec": "Add a \"401\" response under paths[\"/v1/user/subscription\"].get.responses."
+    },
+    "observation": 3,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/user/subscription",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/accent_code"
+    },
+    "message": "response body at /voices/0/accent_code: property \"accent_code\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"accent_code\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"accent_code\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "accent_code",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/collection_ids"
+    },
+    "message": "response body at /voices/0/collection_ids: property \"collection_ids\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"collection_ids\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"collection_ids\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "collection_ids",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/created_at_unix"
+    },
+    "message": "response body at /voices/0/created_at_unix: property \"created_at_unix\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"created_at_unix\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"created_at_unix\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "created_at_unix",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/favorited_at_unix"
+    },
+    "message": "response body at /voices/0/favorited_at_unix: property \"favorited_at_unix\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"favorited_at_unix\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"favorited_at_unix\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "favorited_at_unix",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/dataset_duration_seconds"
+    },
+    "message": "response body at /voices/0/fine_tuning/dataset_duration_seconds: property \"dataset_duration_seconds\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"dataset_duration_seconds\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"dataset_duration_seconds\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "dataset_duration_seconds",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/fine_tuning_requested"
+    },
+    "message": "response body at /voices/0/fine_tuning/fine_tuning_requested: required property \"fine_tuning_requested\" is missing (and 20 more like it)",
+    "fix": {
+      "implementation": "Include \"fine_tuning_requested\" in the 200 response of GET /v1/voices.",
+      "spec": "Remove \"fine_tuning_requested\" from required at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"]."
+    },
+    "observation": 4,
+    "expected": "fine_tuning_requested",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/finetuning_state"
+    },
+    "message": "response body at /voices/0/fine_tuning/finetuning_state: required property \"finetuning_state\" is missing (and 20 more like it)",
+    "fix": {
+      "implementation": "Include \"finetuning_state\" in the 200 response of GET /v1/voices.",
+      "spec": "Remove \"finetuning_state\" from required at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"]."
+    },
+    "observation": 4,
+    "expected": "finetuning_state",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/language"
+    },
+    "message": "response body at /voices/0/fine_tuning/language: property \"language\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"language\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"language\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "language",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/manual_verification"
+    },
+    "message": "response body at /voices/0/fine_tuning/manual_verification: property \"manual_verification\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"manual_verification\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"manual_verification\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "manual_verification",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/manual_verification_requested"
+    },
+    "message": "response body at /voices/0/fine_tuning/manual_verification_requested: property \"manual_verification_requested\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"manual_verification_requested\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"manual_verification_requested\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "manual_verification_requested",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/max_verification_attempts"
+    },
+    "message": "response body at /voices/0/fine_tuning/max_verification_attempts: property \"max_verification_attempts\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"max_verification_attempts\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"max_verification_attempts\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "max_verification_attempts",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/message"
+    },
+    "message": "response body at /voices/0/fine_tuning/message: property \"message\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"message\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"message\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "message",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-missing-required-property",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/model_id"
+    },
+    "message": "response body at /voices/0/fine_tuning/model_id: required property \"model_id\" is missing (and 20 more like it)",
+    "fix": {
+      "implementation": "Include \"model_id\" in the 200 response of GET /v1/voices.",
+      "spec": "Remove \"model_id\" from required at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"]."
+    },
+    "observation": 4,
+    "expected": "model_id",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/next_max_verification_attempts_reset_unix_ms"
+    },
+    "message": "response body at /voices/0/fine_tuning/next_max_verification_attempts_reset_unix_ms: property \"next_max_verification_attempts_reset_unix_ms\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"next_max_verification_attempts_reset_unix_ms\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"next_max_verification_attempts_reset_unix_ms\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "next_max_verification_attempts_reset_unix_ms",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/progress"
+    },
+    "message": "response body at /voices/0/fine_tuning/progress: property \"progress\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"progress\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"progress\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "progress",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/slice_ids"
+    },
+    "message": "response body at /voices/0/fine_tuning/slice_ids: value is null but the schema does not allow null (and 20 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /voices/0/fine_tuning/slice_ids.",
+      "spec": "Allow null at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties[\"slice_ids\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 4,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/state"
+    },
+    "message": "response body at /voices/0/fine_tuning/state: property \"state\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"state\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"state\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties."
+    },
+    "observation": 4,
+    "actual": "state",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/fine_tuning/verification_attempts"
+    },
+    "message": "response body at /voices/0/fine_tuning/verification_attempts: value is null but the schema does not allow null (and 20 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /voices/0/fine_tuning/verification_attempts.",
+      "spec": "Allow null at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"fine_tuning\"].properties[\"verification_attempts\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 4,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/high_quality_base_model_ids"
+    },
+    "message": "response body at /voices/0/high_quality_base_model_ids: property \"high_quality_base_model_ids\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"high_quality_base_model_ids\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"high_quality_base_model_ids\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "high_quality_base_model_ids",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/is_bookmarked"
+    },
+    "message": "response body at /voices/0/is_bookmarked: property \"is_bookmarked\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"is_bookmarked\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"is_bookmarked\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "is_bookmarked",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/is_legacy"
+    },
+    "message": "response body at /voices/0/is_legacy: property \"is_legacy\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"is_legacy\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"is_legacy\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "is_legacy",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/is_mixed"
+    },
+    "message": "response body at /voices/0/is_mixed: property \"is_mixed\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"is_mixed\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"is_mixed\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "is_mixed",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/is_owner"
+    },
+    "message": "response body at /voices/0/is_owner: property \"is_owner\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"is_owner\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"is_owner\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "is_owner",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/labelling_status"
+    },
+    "message": "response body at /voices/0/labelling_status: property \"labelling_status\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"labelling_status\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"labelling_status\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "labelling_status",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/orb_thumbnail_signed_urls"
+    },
+    "message": "response body at /voices/0/orb_thumbnail_signed_urls: property \"orb_thumbnail_signed_urls\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"orb_thumbnail_signed_urls\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"orb_thumbnail_signed_urls\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "orb_thumbnail_signed_urls",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/permission_on_resource"
+    },
+    "message": "response body at /voices/0/permission_on_resource: property \"permission_on_resource\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"permission_on_resource\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"permission_on_resource\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "permission_on_resource",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/recording_quality"
+    },
+    "message": "response body at /voices/0/recording_quality: property \"recording_quality\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"recording_quality\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"recording_quality\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "recording_quality",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/recording_quality_reason"
+    },
+    "message": "response body at /voices/0/recording_quality_reason: property \"recording_quality_reason\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"recording_quality_reason\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"recording_quality_reason\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "recording_quality_reason",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/safety_control"
+    },
+    "message": "response body at /voices/0/safety_control: property \"safety_control\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"safety_control\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"safety_control\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "safety_control",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/samples"
+    },
+    "message": "response body at /voices/0/samples: value is null but the schema does not allow null (and 20 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /voices/0/samples.",
+      "spec": "Allow null at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"samples\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 4,
+    "expected": [
+      "array"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-null-not-allowed",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/settings"
+    },
+    "message": "response body at /voices/0/settings: value is null but the schema does not allow null (and 20 more like it)",
+    "fix": {
+      "implementation": "Return a non-null value in response body at /voices/0/settings.",
+      "spec": "Allow null at paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties[\"settings\"] (add \"null\" to type, or nullable: true in OpenAPI 3.0)."
+    },
+    "observation": 4,
+    "expected": [
+      "object"
+    ],
+    "actual": null,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/sharing"
+    },
+    "message": "response body at /voices/0/sharing: property \"sharing\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"sharing\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"sharing\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "sharing",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/verified_languages"
+    },
+    "message": "response body at /voices/0/verified_languages: property \"verified_languages\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"verified_languages\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"verified_languages\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "verified_languages",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/voices/0/voice_verification"
+    },
+    "message": "response body at /voices/0/voice_verification: property \"voice_verification\" is not documented (and 20 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"voice_verification\" from GET /v1/voices if it is not part of the contract.",
+      "spec": "Add \"voice_verification\" to paths[\"/v1/voices\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"voices\"].items.properties."
+    },
+    "observation": 4,
+    "actual": "voice_verification",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/settings/default",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/speed"
+    },
+    "message": "response body at /speed: property \"speed\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"speed\" from GET /v1/voices/settings/default if it is not part of the contract.",
+      "spec": "Add \"speed\" to paths[\"/v1/voices/settings/default\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 8,
+    "actual": "speed",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/settings/default",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/settings/default",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/style"
+    },
+    "message": "response body at /style: property \"style\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"style\" from GET /v1/voices/settings/default if it is not part of the contract.",
+      "spec": "Add \"style\" to paths[\"/v1/voices/settings/default\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 8,
+    "actual": "style",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/settings/default",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/settings/default",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/use_speaker_boost"
+    },
+    "message": "response body at /use_speaker_boost: property \"use_speaker_boost\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"use_speaker_boost\" from GET /v1/voices/settings/default if it is not part of the contract.",
+      "spec": "Add \"use_speaker_boost\" to paths[\"/v1/voices/settings/default\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 8,
+    "actual": "use_speaker_boost",
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/settings/default",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/{voice_id}",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/voices/{voice_id}\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/voices/{voice_id}.",
+      "spec": "Add a \"401\" response under paths[\"/v1/voices/{voice_id}\"].get.responses."
+    },
+    "observation": 5,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM",
+      "query": {
+        "with_settings": "false"
+      },
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/{voice_id}/samples/{sample_id}/audio",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/voices/{voice_id}/samples/{sample_id}/audio\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/voices/{voice_id}/samples/{sample_id}/audio.",
+      "spec": "Add a \"401\" response under paths[\"/v1/voices/{voice_id}/samples/{sample_id}/audio\"].get.responses."
+    },
+    "observation": 6,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM/samples/VW7YKqPnjY4h39yTbx2L/audio",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /v1/voices/{voice_id}/settings",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /v1/voices/{voice_id}/settings\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 422) from GET /v1/voices/{voice_id}/settings.",
+      "spec": "Add a \"401\" response under paths[\"/v1/voices/{voice_id}/settings\"].get.responses."
+    },
+    "observation": 7,
+    "expected": [
+      "200",
+      "422"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/v1/voices/21m00Tcm4TlvDq8ikWAM/settings",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/json"
+    },
+    "review": "unreviewed"
+  }
+]

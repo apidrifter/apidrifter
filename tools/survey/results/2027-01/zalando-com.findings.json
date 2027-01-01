@@ -1,0 +1,221 @@
+[
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /article-reviews",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /article-reviews.",
+      "spec": "Add \"text/html\" under paths[\"/article-reviews\"].get.responses[\"200\"].content."
+    },
+    "observation": 0,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/article-reviews",
+      "query": {
+        "sort": "newest"
+      },
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /articles",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /articles.",
+      "spec": "Add \"text/html\" under paths[\"/articles\"].get.responses[\"200\"].content."
+    },
+    "observation": 1,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/articles",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /brands",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /brands.",
+      "spec": "Add \"text/html\" under paths[\"/brands\"].get.responses[\"200\"].content."
+    },
+    "observation": 2,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/brands",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /categories",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /categories.",
+      "spec": "Add \"text/html\" under paths[\"/categories\"].get.responses[\"200\"].content."
+    },
+    "observation": 3,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/categories",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /domains",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /domains.",
+      "spec": "Add \"text/html\" under paths[\"/domains\"].get.responses[\"200\"].content."
+    },
+    "observation": 4,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/domains",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /facets",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /facets.",
+      "spec": "Add \"text/html\" under paths[\"/facets\"].get.responses[\"200\"].content."
+    },
+    "observation": 5,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/facets",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "media",
+    "strict": true,
+    "id": "undocumented-response-media-type",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /filters",
+      "part": "response",
+      "name": "200",
+      "mediaType": "text/html"
+    },
+    "message": "media type \"text/html\" is not documented for the 200 response",
+    "fix": {
+      "implementation": "Return one of application/json from GET /filters.",
+      "spec": "Add \"text/html\" under paths[\"/filters\"].get.responses[\"200\"].content."
+    },
+    "observation": 6,
+    "expected": [
+      "application/json"
+    ],
+    "actual": "text/html",
+    "request": {
+      "method": "GET",
+      "path": "/filters",
+      "query": {},
+      "status": 200,
+      "mediaType": "text/html"
+    },
+    "review": "unreviewed"
+  }
+]

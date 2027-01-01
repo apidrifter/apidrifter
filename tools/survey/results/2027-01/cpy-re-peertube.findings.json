@@ -1,0 +1,2659 @@
+[
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/abuses",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/abuses\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/abuses.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/abuses\"].get.responses."
+    },
+    "observation": 0,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/abuses",
+      "query": {
+        "count": "15"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/abuses/{abuseId}/messages",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/abuses/{abuseId}/messages\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/abuses/{abuseId}/messages.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/abuses/{abuseId}/messages\"].get.responses."
+    },
+    "observation": 1,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/abuses/42/messages",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-type-mismatch",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json"
+    },
+    "message": "the response body: expected \"array\" but got object",
+    "fix": {
+      "implementation": "Return \"array\" in the response body.",
+      "spec": "Change the type at paths[\"/api/v1/accounts\"].get.responses[\"200\"].content[\"application/json\"].schema to \"object\"."
+    },
+    "observation": 2,
+    "expected": [
+      "array"
+    ],
+    "actual": "object",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/followers",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/accounts/{name}/followers\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/followers.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/accounts/{name}/followers\"].get.responses."
+    },
+    "observation": 4,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/followers",
+      "query": {
+        "count": "15"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/ratings",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/accounts/{name}/ratings\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/ratings.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/accounts/{name}/ratings\"].get.responses."
+    },
+    "observation": 5,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/ratings",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/video-channel-syncs",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/accounts/{name}/video-channel-syncs\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/video-channel-syncs.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/accounts/{name}/video-channel-syncs\"].get.responses."
+    },
+    "observation": 6,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-channel-syncs",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/video-channels",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /api/v1/accounts/{name}/video-channels\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/video-channels.",
+      "spec": "Add a \"404\" response under paths[\"/api/v1/accounts/{name}/video-channels\"].get.responses."
+    },
+    "observation": 7,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-channels",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 404,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/video-playlists",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /api/v1/accounts/{name}/video-playlists\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/video-playlists.",
+      "spec": "Add a \"404\" response under paths[\"/api/v1/accounts/{name}/video-playlists\"].get.responses."
+    },
+    "observation": 8,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/video-playlists",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 404,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/accounts/{name}/videos",
+      "part": "response",
+      "name": "404"
+    },
+    "message": "status 404 is not documented for \"GET /api/v1/accounts/{name}/videos\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/accounts/{name}/videos.",
+      "spec": "Add a \"404\" response under paths[\"/api/v1/accounts/{name}/videos\"].get.responses."
+    },
+    "observation": 9,
+    "expected": [
+      "200"
+    ],
+    "actual": 404,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/accounts/chocobozzz%20%7C%20chocobozzz%40example.org/videos",
+      "query": {
+        "count": "15",
+        "skipCount": "false"
+      },
+      "status": 404,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/blocklist/status",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/accounts/donald@example.com/blockedByServerSubscription"
+    },
+    "message": "response body at /accounts/donald@example.com/blockedByServerSubscription: property \"blockedByServerSubscription\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"blockedByServerSubscription\" from GET /api/v1/blocklist/status if it is not part of the contract.",
+      "spec": "Add \"blockedByServerSubscription\" to paths[\"/api/v1/blocklist/status\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"accounts\"].properties[\"donald@example.com\"].properties."
+    },
+    "observation": 10,
+    "actual": "blockedByServerSubscription",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/blocklist/status",
+      "query": {
+        "accounts": [
+          "goofy@example.com",
+          "donald@example.com"
+        ],
+        "hosts": [
+          "example.com"
+        ]
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/blocklist/status",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/accounts/goofy@example.com/blockedByServerSubscription"
+    },
+    "message": "response body at /accounts/goofy@example.com/blockedByServerSubscription: property \"blockedByServerSubscription\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"blockedByServerSubscription\" from GET /api/v1/blocklist/status if it is not part of the contract.",
+      "spec": "Add \"blockedByServerSubscription\" to paths[\"/api/v1/blocklist/status\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"accounts\"].properties[\"goofy@example.com\"].properties."
+    },
+    "observation": 10,
+    "actual": "blockedByServerSubscription",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/blocklist/status",
+      "query": {
+        "accounts": [
+          "goofy@example.com",
+          "donald@example.com"
+        ],
+        "hosts": [
+          "example.com"
+        ]
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/blocklist/status",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/hosts/example.com/blockedByServerSubscription"
+    },
+    "message": "response body at /hosts/example.com/blockedByServerSubscription: property \"blockedByServerSubscription\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"blockedByServerSubscription\" from GET /api/v1/blocklist/status if it is not part of the contract.",
+      "spec": "Add \"blockedByServerSubscription\" to paths[\"/api/v1/blocklist/status\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"hosts\"].properties[\"example.com\"].properties."
+    },
+    "observation": 10,
+    "actual": "blockedByServerSubscription",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/blocklist/status",
+      "query": {
+        "accounts": [
+          "goofy@example.com",
+          "donald@example.com"
+        ],
+        "hosts": [
+          "example.com"
+        ]
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/avatar/file/extensions"
+    },
+    "message": "response body at /avatar/file/extensions: property \"extensions\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"extensions\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"extensions\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"avatar\"].properties[\"file\"].properties."
+    },
+    "observation": 11,
+    "actual": "extensions",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/banner"
+    },
+    "message": "response body at /banner: property \"banner\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"banner\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"banner\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "banner",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/blocklist"
+    },
+    "message": "response body at /blocklist: property \"blocklist\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"blocklist\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"blocklist\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "blocklist",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/broadcastMessage"
+    },
+    "message": "response body at /broadcastMessage: property \"broadcastMessage\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"broadcastMessage\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"broadcastMessage\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "broadcastMessage",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/client"
+    },
+    "message": "response body at /client: property \"client\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"client\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"client\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "client",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/defaults"
+    },
+    "message": "response body at /defaults: property \"defaults\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"defaults\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"defaults\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "defaults",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/export"
+    },
+    "message": "response body at /export: property \"export\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"export\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"export\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "export",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/federation"
+    },
+    "message": "response body at /federation: property \"federation\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"federation\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"federation\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "federation",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/fieldsConstraints"
+    },
+    "message": "response body at /fieldsConstraints: property \"fieldsConstraints\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"fieldsConstraints\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"fieldsConstraints\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "fieldsConstraints",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/import/users"
+    },
+    "message": "response body at /import/users: property \"users\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"users\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"users\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"import\"].properties."
+    },
+    "observation": 11,
+    "actual": "users",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/avatars"
+    },
+    "message": "response body at /instance/avatars: property \"avatars\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"avatars\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"avatars\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "avatars",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/banners"
+    },
+    "message": "response body at /instance/banners: property \"banners\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"banners\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"banners\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "banners",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/defaultLanguage"
+    },
+    "message": "response body at /instance/defaultLanguage: property \"defaultLanguage\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"defaultLanguage\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"defaultLanguage\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "defaultLanguage",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/logo"
+    },
+    "message": "response body at /instance/logo: property \"logo\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"logo\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"logo\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "logo",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/serverCountry"
+    },
+    "message": "response body at /instance/serverCountry: property \"serverCountry\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"serverCountry\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"serverCountry\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "serverCountry",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/social"
+    },
+    "message": "response body at /instance/social: property \"social\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"social\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"social\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "social",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/support"
+    },
+    "message": "response body at /instance/support: property \"support\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"support\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"support\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 11,
+    "actual": "support",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/live"
+    },
+    "message": "response body at /live: property \"live\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"live\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"live\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "live",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/logo"
+    },
+    "message": "response body at /logo: property \"logo\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"logo\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"logo\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "logo",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/nsfwFlagsSettings"
+    },
+    "message": "response body at /nsfwFlagsSettings: property \"nsfwFlagsSettings\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"nsfwFlagsSettings\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"nsfwFlagsSettings\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "nsfwFlagsSettings",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/openTelemetry"
+    },
+    "message": "response body at /openTelemetry: property \"openTelemetry\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"openTelemetry\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"openTelemetry\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "openTelemetry",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-type-mismatch",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/plugin/registered/0"
+    },
+    "message": "response body at /plugin/registered/0: expected \"string\" but got object (and 6 more like it)",
+    "fix": {
+      "implementation": "Return \"string\" in response body at /plugin/registered/0.",
+      "spec": "Change the type at paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"plugin\"].properties[\"registered\"].items to \"object\"."
+    },
+    "observation": 11,
+    "expected": [
+      "string"
+    ],
+    "actual": "object",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/plugin/registeredExternalAuths"
+    },
+    "message": "response body at /plugin/registeredExternalAuths: property \"registeredExternalAuths\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"registeredExternalAuths\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"registeredExternalAuths\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"plugin\"].properties."
+    },
+    "observation": 11,
+    "actual": "registeredExternalAuths",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/plugin/registeredIdAndPassAuths"
+    },
+    "message": "response body at /plugin/registeredIdAndPassAuths: property \"registeredIdAndPassAuths\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"registeredIdAndPassAuths\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"registeredIdAndPassAuths\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"plugin\"].properties."
+    },
+    "observation": 11,
+    "actual": "registeredIdAndPassAuths",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/search/searchIndex"
+    },
+    "message": "response body at /search/searchIndex: property \"searchIndex\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"searchIndex\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"searchIndex\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"search\"].properties."
+    },
+    "observation": 11,
+    "actual": "searchIndex",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/security"
+    },
+    "message": "response body at /security: property \"security\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"security\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"security\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "security",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/signup/minimumAge"
+    },
+    "message": "response body at /signup/minimumAge: property \"minimumAge\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"minimumAge\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"minimumAge\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"signup\"].properties."
+    },
+    "observation": 11,
+    "actual": "minimumAge",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/signup/requiresApproval"
+    },
+    "message": "response body at /signup/requiresApproval: property \"requiresApproval\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"requiresApproval\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"requiresApproval\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"signup\"].properties."
+    },
+    "observation": 11,
+    "actual": "requiresApproval",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/storyboards"
+    },
+    "message": "response body at /storyboards: property \"storyboards\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"storyboards\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"storyboards\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "storyboards",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/theme/builtIn"
+    },
+    "message": "response body at /theme/builtIn: property \"builtIn\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"builtIn\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"builtIn\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"theme\"].properties."
+    },
+    "observation": 11,
+    "actual": "builtIn",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/theme/customization"
+    },
+    "message": "response body at /theme/customization: property \"customization\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"customization\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"customization\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"theme\"].properties."
+    },
+    "observation": 11,
+    "actual": "customization",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/theme/default"
+    },
+    "message": "response body at /theme/default: property \"default\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"default\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"default\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"theme\"].properties."
+    },
+    "observation": 11,
+    "actual": "default",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": true,
+    "id": "response-type-mismatch",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/theme/registered/0"
+    },
+    "message": "response body at /theme/registered/0: expected \"string\" but got object (and 1 more like it)",
+    "fix": {
+      "implementation": "Return \"string\" in response body at /theme/registered/0.",
+      "spec": "Change the type at paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"theme\"].properties[\"registered\"].items to \"object\"."
+    },
+    "observation": 11,
+    "expected": [
+      "string"
+    ],
+    "actual": "object",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/alwaysTranscodeOriginalResolution"
+    },
+    "message": "response body at /transcoding/alwaysTranscodeOriginalResolution: property \"alwaysTranscodeOriginalResolution\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"alwaysTranscodeOriginalResolution\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"alwaysTranscodeOriginalResolution\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "alwaysTranscodeOriginalResolution",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/alwaysTranscodePodcastOptimizedAudio"
+    },
+    "message": "response body at /transcoding/alwaysTranscodePodcastOptimizedAudio: property \"alwaysTranscodePodcastOptimizedAudio\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"alwaysTranscodePodcastOptimizedAudio\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"alwaysTranscodePodcastOptimizedAudio\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "alwaysTranscodePodcastOptimizedAudio",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/availableProfiles"
+    },
+    "message": "response body at /transcoding/availableProfiles: property \"availableProfiles\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"availableProfiles\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"availableProfiles\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "availableProfiles",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/hls/splitAudioAndVideo"
+    },
+    "message": "response body at /transcoding/hls/splitAudioAndVideo: property \"splitAudioAndVideo\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"splitAudioAndVideo\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"splitAudioAndVideo\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties[\"hls\"].properties."
+    },
+    "observation": 11,
+    "actual": "splitAudioAndVideo",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/profile"
+    },
+    "message": "response body at /transcoding/profile: property \"profile\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"profile\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"profile\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "profile",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/remoteRunners"
+    },
+    "message": "response body at /transcoding/remoteRunners: property \"remoteRunners\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"remoteRunners\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"remoteRunners\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "remoteRunners",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/transcoding/web_videos"
+    },
+    "message": "response body at /transcoding/web_videos: property \"web_videos\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"web_videos\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"web_videos\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"transcoding\"].properties."
+    },
+    "observation": 11,
+    "actual": "web_videos",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/trending/videos/algorithms"
+    },
+    "message": "response body at /trending/videos/algorithms: property \"algorithms\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"algorithms\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"algorithms\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"trending\"].properties[\"videos\"].properties."
+    },
+    "observation": 11,
+    "actual": "algorithms",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/videoChannels"
+    },
+    "message": "response body at /videoChannels: property \"videoChannels\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"videoChannels\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"videoChannels\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "videoChannels",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/videoFile"
+    },
+    "message": "response body at /videoFile: property \"videoFile\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"videoFile\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"videoFile\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "videoFile",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/videoStudio"
+    },
+    "message": "response body at /videoStudio: property \"videoStudio\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"videoStudio\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"videoStudio\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "videoStudio",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/videoTranscription"
+    },
+    "message": "response body at /videoTranscription: property \"videoTranscription\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"videoTranscription\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"videoTranscription\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "videoTranscription",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/views"
+    },
+    "message": "response body at /views: property \"views\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"views\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"views\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "views",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/webadmin"
+    },
+    "message": "response body at /webadmin: property \"webadmin\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"webadmin\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"webadmin\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "webadmin",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/webrtc"
+    },
+    "message": "response body at /webrtc: property \"webrtc\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"webrtc\" from GET /api/v1/config if it is not part of the contract.",
+      "spec": "Add \"webrtc\" to paths[\"/api/v1/config\"].get.responses[\"200\"].content[\"application/json\"].schema.properties."
+    },
+    "observation": 11,
+    "actual": "webrtc",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/administrator"
+    },
+    "message": "response body at /instance/administrator: property \"administrator\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"administrator\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"administrator\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "administrator",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/avatars"
+    },
+    "message": "response body at /instance/avatars: property \"avatars\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"avatars\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"avatars\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "avatars",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/banners"
+    },
+    "message": "response body at /instance/banners: property \"banners\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"banners\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"banners\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "banners",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/businessModel"
+    },
+    "message": "response body at /instance/businessModel: property \"businessModel\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"businessModel\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"businessModel\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "businessModel",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/categories"
+    },
+    "message": "response body at /instance/categories: property \"categories\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"categories\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"categories\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "categories",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/codeOfConduct"
+    },
+    "message": "response body at /instance/codeOfConduct: property \"codeOfConduct\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"codeOfConduct\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"codeOfConduct\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "codeOfConduct",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/creationReason"
+    },
+    "message": "response body at /instance/creationReason: property \"creationReason\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"creationReason\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"creationReason\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "creationReason",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/hardwareInformation"
+    },
+    "message": "response body at /instance/hardwareInformation: property \"hardwareInformation\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"hardwareInformation\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"hardwareInformation\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "hardwareInformation",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/languages"
+    },
+    "message": "response body at /instance/languages: property \"languages\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"languages\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"languages\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "languages",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/maintenanceLifetime"
+    },
+    "message": "response body at /instance/maintenanceLifetime: property \"maintenanceLifetime\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"maintenanceLifetime\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"maintenanceLifetime\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "maintenanceLifetime",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/moderationInformation"
+    },
+    "message": "response body at /instance/moderationInformation: property \"moderationInformation\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"moderationInformation\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"moderationInformation\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "moderationInformation",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/about",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/instance/support"
+    },
+    "message": "response body at /instance/support: property \"support\" is not documented",
+    "fix": {
+      "implementation": "Stop returning \"support\" from GET /api/v1/config/about if it is not part of the contract.",
+      "spec": "Add \"support\" to paths[\"/api/v1/config/about\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"instance\"].properties."
+    },
+    "observation": 12,
+    "actual": "support",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/about",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/config/custom",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/config/custom\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/config/custom.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/config/custom\"].get.responses."
+    },
+    "observation": 13,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/config/custom",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-constraint-violation",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/oauth-clients/local",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/client_id"
+    },
+    "message": "response body at /client_id: value does not match pattern \"/^[a-z0-9]$/\"",
+    "fix": {
+      "implementation": "Make response body at /client_id satisfy pattern \"/^[a-z0-9]$/\".",
+      "spec": "Relax pattern at paths[\"/api/v1/oauth-clients/local\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"client_id\"] to cover what is returned."
+    },
+    "observation": 15,
+    "expected": "/^[a-z0-9]$/",
+    "actual": "qzm7wydyyiqzg2q5yxe83dysbw66393k",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/oauth-clients/local",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-constraint-violation",
+    "severity": "warning",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/oauth-clients/local",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/client_secret"
+    },
+    "message": "response body at /client_secret: value does not match pattern \"/^[a-zA-Z0-9]$/\"",
+    "fix": {
+      "implementation": "Make response body at /client_secret satisfy pattern \"/^[a-zA-Z0-9]$/\".",
+      "spec": "Relax pattern at paths[\"/api/v1/oauth-clients/local\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"client_secret\"] to cover what is returned."
+    },
+    "observation": 15,
+    "expected": "/^[a-zA-Z0-9]$/",
+    "actual": "kjumT7Jg5pcykE8yvr5oDCVRxH44f6WC",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/oauth-clients/local",
+      "query": {},
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/plugins",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/plugins\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/plugins.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/plugins\"].get.responses."
+    },
+    "observation": 16,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/plugins",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/plugins/available",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/plugins/available\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 503) from GET /api/v1/plugins/available.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/plugins/available\"].get.responses."
+    },
+    "observation": 20,
+    "expected": [
+      "200",
+      "503"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/plugins/available",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/plugins/{npmName}",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/plugins/{npmName}\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 404) from GET /api/v1/plugins/{npmName}.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/plugins/{npmName}\"].get.responses."
+    },
+    "observation": 17,
+    "expected": [
+      "200",
+      "404"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/plugins/peertube-plugin-auth-ldap",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/plugins/{npmName}/registered-settings",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/plugins/{npmName}/registered-settings\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200, 404) from GET /api/v1/plugins/{npmName}/registered-settings.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/plugins/{npmName}/registered-settings\"].get.responses."
+    },
+    "observation": 19,
+    "expected": [
+      "200",
+      "404"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/plugins/peertube-plugin-auth-ldap/registered-settings",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/audit-logs",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/server/audit-logs\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/server/audit-logs.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/server/audit-logs\"].get.responses."
+    },
+    "observation": 21,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/audit-logs",
+      "query": {},
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/blocklist/accounts",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/server/blocklist/accounts\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/server/blocklist/accounts.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/server/blocklist/accounts\"].get.responses."
+    },
+    "observation": 22,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/blocklist/accounts",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "errors",
+    "strict": false,
+    "id": "undocumented-status",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/blocklist/servers",
+      "part": "response",
+      "name": "401"
+    },
+    "message": "status 401 is not documented for \"GET /api/v1/server/blocklist/servers\"",
+    "fix": {
+      "implementation": "Return one of the documented statuses (200) from GET /api/v1/server/blocklist/servers.",
+      "spec": "Add a \"401\" response under paths[\"/api/v1/server/blocklist/servers\"].get.responses."
+    },
+    "observation": 23,
+    "expected": [
+      "200"
+    ],
+    "actual": 401,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/blocklist/servers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 401,
+      "mediaType": "application/problem+json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/follower/avatars"
+    },
+    "message": "response body at /data/0/follower/avatars: property \"avatars\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"avatars\" from GET /api/v1/server/followers if it is not part of the contract.",
+      "spec": "Add \"avatars\" to paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"follower\"].properties."
+    },
+    "observation": 24,
+    "actual": "avatars",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/follower/banners"
+    },
+    "message": "response body at /data/0/follower/banners: property \"banners\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"banners\" from GET /api/v1/server/followers if it is not part of the contract.",
+      "spec": "Add \"banners\" to paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"follower\"].properties."
+    },
+    "observation": 24,
+    "actual": "banners",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-composition-violation",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/follower/name"
+    },
+    "message": "response body at /data/0/follower/name: value does not satisfy allOf constraint 0 (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a value in response body at /data/0/follower/name that matches the documented alternatives.",
+      "spec": "Adjust the oneOf, anyOf, allOf or not at paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"follower\"].properties[\"name\"] to describe what is returned."
+    },
+    "observation": 24,
+    "expected": 0,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/following/avatars"
+    },
+    "message": "response body at /data/0/following/avatars: property \"avatars\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"avatars\" from GET /api/v1/server/followers if it is not part of the contract.",
+      "spec": "Add \"avatars\" to paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"following\"].properties."
+    },
+    "observation": 24,
+    "actual": "avatars",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-undocumented-property",
+    "severity": "info",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/following/banners"
+    },
+    "message": "response body at /data/0/following/banners: property \"banners\" is not documented (and 14 more like it)",
+    "fix": {
+      "implementation": "Stop returning \"banners\" from GET /api/v1/server/followers if it is not part of the contract.",
+      "spec": "Add \"banners\" to paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"following\"].properties."
+    },
+    "observation": 24,
+    "actual": "banners",
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  },
+  {
+    "class": "body",
+    "strict": false,
+    "id": "response-composition-violation",
+    "severity": "breaking",
+    "location": {
+      "kind": "operation",
+      "subject": "GET /api/v1/server/followers",
+      "part": "response",
+      "name": "200",
+      "mediaType": "application/json",
+      "pointer": "/data/0/following/name"
+    },
+    "message": "response body at /data/0/following/name: value does not satisfy allOf constraint 0 (and 14 more like it)",
+    "fix": {
+      "implementation": "Return a value in response body at /data/0/following/name that matches the documented alternatives.",
+      "spec": "Adjust the oneOf, anyOf, allOf or not at paths[\"/api/v1/server/followers\"].get.responses[\"200\"].content[\"application/json\"].schema.properties[\"data\"].items.properties[\"following\"].properties[\"name\"] to describe what is returned."
+    },
+    "observation": 24,
+    "expected": 0,
+    "request": {
+      "method": "GET",
+      "path": "/api/v1/server/followers",
+      "query": {
+        "count": "15",
+        "sort": "-createdAt"
+      },
+      "status": 200,
+      "mediaType": "application/json; charset=utf-8"
+    },
+    "review": "unreviewed"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "index": 0,
+    "operationKey": "GET /echo_rest_services.get_facilities",
+    "method": "GET",
+    "path": "/echo_rest_services.get_facilities",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:34:43.658Z"
+  },
+  {
+    "index": 1,
+    "operationKey": "GET /echo_rest_services.metadata",
+    "method": "GET",
+    "path": "/echo_rest_services.metadata",
+    "query": {},
+    "status": 200,
+    "mediaType": "application/json",
+    "capturedAt": "2027-01-01T07:35:17.656Z"
+  }
+]
