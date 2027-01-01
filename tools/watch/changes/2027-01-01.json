@@ -1,0 +1,179 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T14:24:09.604Z",
+  "entries": [
+    {
+      "id": "asana",
+      "name": "Asana API",
+      "homepage": "https://developers.asana.com/reference/rest-api-reference",
+      "specUrl": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+      "fetchedAt": "2027-01-01T14:23:57.505Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml",
+        "fetchedAt": "2026-12-30T13:33:27.539Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 3,
+        "warning": 0,
+        "info": 3
+      },
+      "total": 6,
+      "distinct": 6,
+      "changes": [
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /users/{user_gid}/workspace_memberships",
+          "message": "scope \"workspace_memberships:read\" is now required for \"oauth2\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /workspace_memberships/{workspace_membership_gid}",
+          "message": "scope \"workspace_memberships:read\" is now required for \"oauth2\"",
+          "count": 1
+        },
+        {
+          "id": "security-scope-added",
+          "severity": "breaking",
+          "subject": "GET /workspaces/{workspace_gid}/workspace_memberships",
+          "message": "scope \"workspace_memberships:read\" is now required for \"oauth2\"",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /users/{user_gid}/workspace_memberships",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /workspace_memberships/{workspace_membership_gid}",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /workspaces/{workspace_gid}/workspace_memberships",
+          "message": "description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel REST API",
+      "homepage": "https://vercel.com/docs/rest-api",
+      "specUrl": "https://openapi.vercel.sh/",
+      "fetchedAt": "2027-01-01T14:23:50.526Z",
+      "before": {
+        "url": "https://openapi.vercel.sh/",
+        "fetchedAt": "2026-12-31T13:48:07.193Z",
+        "version": "0.0.1"
+      },
+      "after": {
+        "version": "0.0.1"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 6,
+        "info": 0
+      },
+      "total": 6,
+      "distinct": 1,
+      "changes": [
+        {
+          "id": "response-property-enum-value-added",
+          "severity": "warning",
+          "subject": "GET /v3/events",
+          "message": "enum value \"\\\"project-linked\\\"\" was added",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "homepage": "https://developers.cloudflare.com/api/",
+      "specUrl": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+      "fetchedAt": "2027-01-01T14:23:48.875Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/cloudflare/api-schemas/main/openapi.json",
+        "fetchedAt": "2026-12-31T13:48:06.394Z",
+        "version": "4.0.0"
+      },
+      "after": {
+        "version": "4.0.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 2
+      },
+      "total": 2,
+      "distinct": 2,
+      "changes": [
+        {
+          "id": "endpoint-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/pages/projects/{project_name}/upload-token",
+          "message": "description changed",
+          "count": 1
+        },
+        {
+          "id": "response-property-description-changed",
+          "severity": "info",
+          "subject": "GET /accounts/{account_id}/pages/projects/{project_name}/upload-token",
+          "message": "the description changed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog API (v2)",
+      "homepage": "https://docs.datadoghq.com/api/latest/",
+      "specUrl": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+      "fetchedAt": "2027-01-01T14:23:53.494Z",
+      "before": {
+        "url": "https://raw.githubusercontent.com/DataDog/datadog-api-client-typescript/master/.generator/schemas/v2/openapi.yaml",
+        "fetchedAt": "2026-12-30T13:33:24.103Z",
+        "version": "1.0"
+      },
+      "after": {
+        "version": "1.0"
+      },
+      "summary": {
+        "breaking": 0,
+        "warning": 0,
+        "info": 2
+      },
+      "total": 2,
+      "distinct": 2,
+      "changes": [
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "PATCH /api/v2/statuspages/{page_id}/maintenances/{maintenance_id}",
+          "message": "property \"meta\" was added",
+          "count": 1
+        },
+        {
+          "id": "request-property-property-added",
+          "severity": "info",
+          "subject": "POST /api/v2/statuspages/{page_id}/maintenances",
+          "message": "property \"meta\" was added",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

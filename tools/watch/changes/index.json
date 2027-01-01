@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-31T13:48:21.058Z",
+  "generatedAt": "2027-01-01T14:24:09.619Z",
   "days": 90,
   "entries": [
+    {
+      "date": "2027-01-01",
+      "apis": [
+        {
+          "id": "asana",
+          "name": "Asana API",
+          "breaking": 3,
+          "warning": 0,
+          "info": 3,
+          "total": 6
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel REST API",
+          "breaking": 0,
+          "warning": 6,
+          "info": 0,
+          "total": 6
+        },
+        {
+          "id": "cloudflare",
+          "name": "Cloudflare API",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        },
+        {
+          "id": "datadog",
+          "name": "Datadog API (v2)",
+          "breaking": 0,
+          "warning": 0,
+          "info": 2,
+          "total": 2
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "apis": [
